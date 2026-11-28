@@ -236,6 +236,24 @@ jobs:
           gh run download ${{ github.run_id }} -n pm-side -D /tmp/af/re-side && cp -a /tmp/af/re-side/. . || true
         env:
           GH_TOKEN: ${{ github.token }}
+
+      - name: apply retention on merged tree (commit deletions)
+        run: |
+          # 11-28: retention在runner本地删旧文件, 但工件合并(checkout+cp)会把旧文件
+          # 还原回worktree → 删除永不进commit → data/2026/11无限增长破1000条
+          # (contents API目录列表上限1000按字母序截断, 新文件不可见 → 本地pull永拉不到)。
+          # 此处在合并后的worktree上重放同规则retention, 让删除真正进git。
+          python3 - <<'PY'
+          import os, datetime
+          cutoff = (datetime.datetime.utcnow() - datetime.timedelta(days=7)).strftime('%Y-%m-%d')
+          n = 0
+          for root, dirs, files in os.walk('data'):
+              for fn in files:
+                  if fn.endswith('.jsonl') and fn[:10] < cutoff:
+                      p = os.path.join(root, fn)
+                      os.remove(p); n += 1
+          print('retention re-applied on merged tree, removed', n)
+          PY
       # 11-17容错化: 四步研究/守卫类脚本单步失败不再打断commit链
       # (twin scan的naive时间炸曾把全链打断半天, 09:41Z起零产出)。
       # 每步记id, 失败由下方digest步骤汇总推wecom; 数据照常commit。
