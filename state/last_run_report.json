@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T13:51:18Z",
+ "ts": "2026-11-29T14:14:31Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -153,7 +153,7 @@
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 24,
+   "events_returned": 29,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -345,13 +345,13 @@
   {
    "url": "search:TheMongolz",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 1,
    "err": null
   },
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -439,15 +439,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage ",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Butterfly vs BakS eSports (BO3) - CCT Europe Series #1",
     "closed": false
    },
    {
     "t": "Counter-Strike: GLITCH vs Ryvex (BO3) - European Pro League Series 11 ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Drama eSports vs Sökerorg (BO3) - CCT Europe Closed Qu",
     "closed": false
    }
   ],
@@ -585,10 +585,6 @@
   ],
   "search:PGL": [
    {
-    "t": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage ",
-    "closed": true
-   },
-   {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
@@ -602,6 +598,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Qualify to Playoffs",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Reach the Grand Final",
     "closed": false
    }
   ],
@@ -789,11 +789,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: aimclub vs XMETA (BO3) - CCT Europe Series #15 Group S",
+    "t": "Counter-Strike: Nordic Partners Gaming  vs Drama eSports (BO3) - CCT E",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Nordic Partners Gaming  vs Drama eSports (BO3) - CCT E",
+    "t": "Counter-Strike: aimclub vs XMETA (BO3) - CCT Europe Series #15 Group S",
     "closed": false
    }
   ],
@@ -1117,6 +1117,10 @@
   ],
   "search:Natus Vincere": [
    {
+    "t": "Counter-Strike: NIP vs Natus Vincere (BO3) - PGL Major Singapore Stage",
+    "closed": false
+   },
+   {
     "t": "Will Natus Vincere Make a Roster Change by December 31?",
     "closed": false
    },
@@ -1125,15 +1129,11 @@
     "closed": false
    },
    {
-    "t": "BLAST Slam IX: Winner",
-    "closed": false
-   },
-   {
     "t": "PGL Major Singapore 2026: Qualify to Stage 3",
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Qualify to Playoffs",
+    "t": "BLAST Slam IX: Winner",
     "closed": false
    }
   ],
@@ -1161,23 +1161,7 @@
   ],
   "search:TheMongolz": [
    {
-    "t": "PGL Major Singapore 2026: Reach the Grand Final",
-    "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Winner",
-    "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Qualify to Stage 3",
-    "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Qualify to Playoffs",
-    "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
+    "t": "Counter-Strike: Astralis vs TheMongolz (BO3) - PGL Major Singapore Sta",
     "closed": false
    }
   ],
@@ -1187,15 +1171,15 @@
     "closed": true
    },
    {
+    "t": "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
+    "closed": false
+   },
+   {
     "t": "Overwatch: Team Liquid vs Team Solo Mid (BO3) - OCS World Finals Playo",
     "closed": false
    },
    {
     "t": "PGL Major Singapore 2026: Winner",
-    "closed": false
-   },
-   {
-    "t": "BLAST Slam IX: Winner",
     "closed": false
    },
    {
@@ -1488,10 +1472,10 @@
    ]
   }
  ],
- "events": 517,
- "markets": 1752,
- "markets_dropped_by_volume_floor": 3740,
- "day_file": "data/2026/11/2026-11-29T13.jsonl",
+ "events": 523,
+ "markets": 1813,
+ "markets_dropped_by_volume_floor": 3742,
+ "day_file": "data/2026/11/2026-11-29T14.jsonl",
  "retention_removed_files": 55,
  "status": "ok"
 }
