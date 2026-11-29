@@ -234,11 +234,10 @@ def query_events(report, events):
         queries.append((f"search:{kw}",
                         "q=" + urllib.parse.quote(kw)))  # via public-search below
 
-    # 11-29: global-scan 无条件上 — tag 通道 406 全死(11-12起)且假 tag
-    # ('international-affairs')曾令 tag_cands 非空 → 兜底从未触发(当日实锤)。
-    # 它是唯一不受 406 影响的事件通道, 与 tag/search 结果 dedup 合流。
-    queries.append(("global-scan", "active=true&closed=false&order=volume24hr"
-                    "&ascending=false&limit=100"))
+    # 11-29探针二次定谳(46229218695): /events 一切带 limit/order 参数的组合
+    # 均406(global-scan同拒) → global-scan 从未产出, 删除; 发现层主通道改
+    # public-search+site式参数(见下), 钉死slug通道保期货族。
+
     n_query = 0
     tag_ok_events = 0
     for label, qs in queries:
@@ -246,8 +245,11 @@ def query_events(report, events):
             report["errors"].append("query budget exhausted; remaining sources skipped")
             break
         if label.startswith("search:"):
-            # 11-16: 默认limit只有5条; 结果被closed事件占坑 → 前置closed=false
-            url = f"{GAMMA}/public-search?{qs}&limit=100&closed=false"
+            # 11-29探针定谳(run 46229218695): site式参数是public-search唯一
+            # 有效的过滤/翻页参数 — limit/closed被406族拒, 裸limit被静默忽略
+            # (恒5条且closed占坑, 34查询n=5实锤)。events_status=active
+            # &limit_per_type=50 → n=31 open=31 vs=10, 当日Major比赛盘首屏即中。
+            url = f"{GAMMA}/public-search?{qs}&events_status=active&limit_per_type=50"
         elif label.startswith("global-scan"):
             url = (f"{GAMMA}/events?{qs}")
         else:
@@ -358,7 +360,8 @@ def query_events(report, events):
             report["winning_sources"] = sorted(merged)
 
     # tag通道全灭(如406) → 预算允许时补全局扫描
-    if TAG_FALLBACK and tag_ok_events == 0 and n_query < MAX_EVENT_QUERIES:
+    # 11-29: /events 全参数组合406(探针46229218695) → 此扫描恒失败, 删除。
+    if False and TAG_FALLBACK and tag_ok_events == 0 and n_query < MAX_EVENT_QUERIES:
         queries2 = [("global-scan", "active=true&closed=false&order=volume24hr"
                      "&ascending=false&limit=100")]
         for label, qs in queries2:
