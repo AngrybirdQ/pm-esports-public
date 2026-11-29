@@ -1,39 +1,17 @@
 {
- "ts": "2026-11-29T02:36:35Z",
+ "ts": "2026-11-29T02:47:49Z",
  "sources": [],
- "errors": [
-  "API-DEPRECATED 8 urls: 404 https://clob.polymarket.com/book?token_id=44253598139813201074769400508464951658413349138373369906394942351500"
- ],
+ "errors": [],
  "stage": "flow",
- "markets": 105,
- "trades_markets_queried": 48,
- "trades_watchlist_markets": 29,
- "trades_collected": 207,
+ "markets": 101,
+ "trades_markets_queried": 45,
+ "trades_watchlist_markets": 26,
+ "trades_collected": 132,
  "anomalies_detected": 0,
  "anomalies_new": 0,
  "history_debug": [],
  "history_conditions_new": 0,
- "books_errors": [
-  "4425359813: HTTP 404 (api deprecated)",
-  "7554452845: HTTP 404 (api deprecated)",
-  "7334090523: HTTP 404 (api deprecated)",
-  "1011890197: HTTP 404 (api deprecated)",
-  "5638574852: HTTP 404 (api deprecated)",
-  "1153212613: HTTP 404 (api deprecated)",
-  "1074153320: HTTP 404 (api deprecated)",
-  "9061143079: HTTP 404 (api deprecated)"
- ],
- "books_markets": 42,
- "books_rows": 76,
- "status": "ok",
- "api_deprecated": [
-  "404 https://clob.polymarket.com/book?token_id=44253598139813201074769400508464951658413349138373369906394942351500",
-  "404 https://clob.polymarket.com/book?token_id=75544528450948966545949279606685507315697860771222502174344621175275",
-  "404 https://clob.polymarket.com/book?token_id=73340905233230959734384551935314385809853451680927195629061311381484",
-  "404 https://clob.polymarket.com/book?token_id=10118901972384122732673918787597343996078459556914142708609479254673",
-  "404 https://clob.polymarket.com/book?token_id=56385748529969017677981944339490508919211210498818601059208452939532",
-  "404 https://clob.polymarket.com/book?token_id=11532126133240988620906622226198593818616865450384554558324705796063",
-  "404 https://clob.polymarket.com/book?token_id=10741533207322266583367938795750334076287010304856930883333351364273",
-  "404 https://clob.polymarket.com/book?token_id=90611430795434307582269322736490689902275930019559253149318646855055"
- ]
+ "books_markets": 38,
+ "books_rows": 74,
+ "status": "ok"
 }
