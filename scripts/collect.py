@@ -29,8 +29,10 @@ CANDIDATE_SLUGS = [
     "nba", "basketball",
 ]
 TAG_KEYWORDS = ("esport", "dota", "counter-strike", "cs2", "csgo", "valorant",
-                "league-of-legends", "starcraft", "rocket-league",
-                "international", "nba", "basketball")
+                "league-of-legends", "starcraft", "rocket-league")
+# 11-29: 剔除 international/nba/basketball — 'international-affairs' 等
+# 非电竞 tag 误匹配会让 tag_cands 非空 → global-scan 兜底被跳过(当日实锤),
+# 且 NBA 本就按 slug 剔除, 不该进发现通道。TI/NBA 靠 SEARCH_KEYWORDS 覆盖。
 SEARCH_KEYWORDS = ["Dota 2", "Counter-Strike", "League of Legends", "Valorant", "NBA",
                    "The International",
                    # 11-16: gamma tag_slug/tag_id 全406后(11-12起), search是主通道,
@@ -138,6 +140,19 @@ def fnum(v):
         return None
 
 
+def _iso_ts(v):
+    """gamma ISO8601('Z'尾) → epoch秒; 失败返None."""
+    if not isinstance(v, str) or not v:
+        return None
+    try:
+        return datetime.fromisoformat(v.replace("Z", "+00:00")).timestamp()
+    except Exception:  # noqa: BLE001 - 解析失败按无时间处理
+        return None
+
+
+_NOW_TS = time.time()
+
+
 def discover_tags(report):
     """Return [(slug, tag_id)] for tags that look esports-related."""
     found = []
@@ -214,10 +229,11 @@ def query_events(report, events):
         queries.append((f"search:{kw}",
                         "q=" + urllib.parse.quote(kw)))  # via public-search below
 
-    if TAG_FALLBACK and not tag_cands:
-        # /tags 都拿不到 esports tag 时直接上
-        queries.append(("global-scan", "active=true&closed=false&order=volume24hr"
-                        "&ascending=false&limit=100"))
+    # 11-29: global-scan 无条件上 — tag 通道 406 全死(11-12起)且假 tag
+    # ('international-affairs')曾令 tag_cands 非空 → 兜底从未触发(当日实锤)。
+    # 它是唯一不受 406 影响的事件通道, 与 tag/search 结果 dedup 合流。
+    queries.append(("global-scan", "active=true&closed=false&order=volume24hr"
+                    "&ascending=false&limit=100"))
     n_query = 0
     tag_ok_events = 0
     for label, qs in queries:
@@ -366,8 +382,18 @@ def build_lines(events, ts):
             vol = fnum(m.get("volume"))
             vol24 = fnum(m.get("volume24hr") or m.get("volume24Hr"))
             if not ((vol24 or 0) >= MIN_VOLUME_24H or (vol or 0) >= MIN_VOLUME_TOTAL):
-                dropped += 1
-                continue
+                # 11-29: 预比赛量地板豁免 — ' vs ' 比赛盘且临近开打(40h内)/
+                # 刚开打(2h内)必须保住, 否则新上盘场次在成量前永远隐形
+                # (11-29 PGL Stage 2 当日比赛盘缺失实锤根因之一)。
+                ttl = ev.get("title") or ""
+                ref = _iso_ts(m.get("endDate")) or _iso_ts(ev.get("endDate")) \
+                    or _iso_ts(ev.get("startDate"))
+                if ttl and " vs " in ttl and ref is not None \
+                        and (-2 * 3600) <= (ref - _NOW_TS) <= 40 * 3600:
+                    pass  # 豁免保留
+                else:
+                    dropped += 1
+                    continue
             outcomes = parse_maybe_json(m.get("outcomes")) or []
             prices = parse_maybe_json(m.get("outcomePrices")) or []
             tokens = parse_maybe_json(m.get("clobTokenIds")) or []
