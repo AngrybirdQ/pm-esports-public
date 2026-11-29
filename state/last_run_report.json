@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T14:14:31Z",
+ "ts": "2026-11-29T14:39:45Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -141,7 +141,7 @@
   {
    "url": "search:BLAST",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -261,7 +261,7 @@
   {
    "url": "search:BLAST Slam",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 17,
    "err": null
   },
   {
@@ -513,7 +513,7 @@
     "closed": false
    },
    {
-    "t": "NBA: 2026 NBA Cup Winner",
+    "t": "NBA: 2027 Western Conference Champion",
     "closed": false
    }
   ],
@@ -597,19 +597,15 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Qualify to Playoffs",
+    "t": "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Reach the Grand Final",
+    "t": "PGL Major Singapore 2026: Qualify to Playoffs",
     "closed": false
    }
   ],
   "search:Worlds 2026": [
-   {
-    "t": "Bin Worlds 2026 Skin Champion",
-    "closed": false
-   },
    {
     "t": "Knight Worlds 2026 Skin Champion",
     "closed": false
@@ -620,6 +616,10 @@
    },
    {
     "t": "Viper Worlds 2026 Skin Champion",
+    "closed": false
+   },
+   {
+    "t": "Bin Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -731,11 +731,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Falcons Force vs OLDBOYS- (BO3) - ESEA Advanced Europe",
+    "t": "Counter-Strike: eSuba vs ZOTIX (BO3) - ESEA Advanced Europe Playoffs",
     "closed": false
    },
    {
-    "t": "Counter-Strike: eSuba vs ZOTIX (BO3) - ESEA Advanced Europe Playoffs",
+    "t": "Counter-Strike: Falcons Force vs OLDBOYS- (BO3) - ESEA Advanced Europe",
     "closed": false
    },
    {
@@ -946,7 +946,7 @@
    },
    {
     "t": "Valorant: Fancy United vs SHANG (BO3) - VCT Pacific Kickoff: Vietnam C",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: Học Viện 96 vs Original Gaming (BO3) - VCT Pacific Kickoff: ",
@@ -1167,12 +1167,16 @@
   ],
   "search:Liquid": [
    {
-    "t": "Dota 2: Team Liquid vs. Team Tidebound",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
     "closed": false
+   },
+   {
+    "t": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Team Liquid vs. Team Tidebound",
+    "closed": true
    },
    {
     "t": "Overwatch: Team Liquid vs Team Solo Mid (BO3) - OCS World Finals Playo",
@@ -1180,10 +1184,6 @@
    },
    {
     "t": "PGL Major Singapore 2026: Winner",
-    "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Qualify to Stage 3",
     "closed": false
    }
   ]
@@ -1472,9 +1472,9 @@
    ]
   }
  ],
- "events": 523,
- "markets": 1813,
- "markets_dropped_by_volume_floor": 3742,
+ "events": 521,
+ "markets": 1808,
+ "markets_dropped_by_volume_floor": 3737,
  "day_file": "data/2026/11/2026-11-29T14.jsonl",
  "retention_removed_files": 55,
  "status": "ok"
