@@ -1,0 +1,55 @@
+name: gamma-param-probe2
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: probe gamma param matrix
+        run: |
+          python3 << 'PYEOF'
+          import json, urllib.request, time
+          G = "https://gamma-api.polymarket.com"
+          cases = [
+            ("ctrl-slug", "/events?slug=pgl-major-singapore-2026-winner-1793811600000"),
+            ("ev-active-closed", "/events?active=true&closed=false&limit=100"),
+            ("ev-closed-false", "/events?closed=false&limit=100"),
+            ("ev-limit100", "/events?limit=100"),
+            ("ev-order-start", "/events?closed=false&limit=100&order=startDate&ascending=false"),
+            ("ev-no-order", "/events?closed=false"),
+            ("ev-active-only", "/events?active=true&limit=100"),
+            ("markets-active", "/markets?active=true&closed=false&limit=100"),
+            ("markets-order", "/markets?closed=false&limit=100&order=volume24hr&ascending=false"),
+            ("ev-global406", "/events?active=true&closed=false&order=volume24hr&ascending=false&limit=100"),
+            ("ps-site-params", "/public-search?q=PGL&events_status=active&limit_per_type=50"),
+            ("ps-limit-only", "/public-search?q=PGL&limit=50"),
+            ("ps-per-page", "/public-search?q=PGL&page=1&limit_per_type=20&events_status=active"),
+          ]
+          for name, path in cases:
+            url = G + path + "&ts=" + str(int(time.time()))
+            try:
+              req = urllib.request.Request(url, headers={"User-Agent": "probe/1.0", "Accept": "application/json"})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                raw = r.read()
+              data = json.loads(raw.decode())
+              evs = data if isinstance(data, list) else data.get("events") or data.get("data") or []
+              n = len(evs)
+              opens = sum(1 for e in evs if isinstance(e, dict) and not e.get("closed"))
+              vs = sum(1 for e in evs if isinstance(e, dict) and " vs " in str(e.get("title") or ""))
+              sample = ""
+              for e in evs[:3]:
+                if isinstance(e, dict):
+                  sample += (str(e.get("title"))[:46] + " | ")
+              print(f"{name}: OK n={n} open={opens} vs={vs} :: {sample}")
+            except urllib.error.HTTPError as ex:
+              print(f"{name}: HTTP {ex.code}")
+            except Exception as ex:
+              print(f"{name}: ERR {type(ex).__name__} {str(ex)[:40]}")
+            time.sleep(1)
+          PYEOF
