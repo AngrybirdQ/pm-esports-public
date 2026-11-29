@@ -1,16 +1,22 @@
 {
- "ts": "2026-11-29T02:02:52Z",
+ "ts": "2026-11-29T02:20:00Z",
  "sources": [],
  "errors": [],
  "stage": "flow",
- "markets": 104,
+ "markets": 105,
  "trades_markets_queried": 47,
  "trades_watchlist_markets": 28,
- "trades_collected": 265,
- "anomalies_detected": 12,
- "anomalies_new": 12,
- "history_debug": [],
- "history_conditions_new": 0,
+ "trades_collected": 218,
+ "anomalies_detected": 10,
+ "anomalies_new": 4,
+ "history_debug": [
+  {
+   "cid": "0xca311c34",
+   "pts": 1,
+   "variant": "interval=all&fidelity=1000"
+  }
+ ],
+ "history_conditions_new": 1,
  "books_markets": 41,
  "books_rows": 74,
  "status": "ok"
