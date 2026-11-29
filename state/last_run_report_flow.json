@@ -1,17 +1,58 @@
 {
- "ts": "2026-11-29T08:48:40Z",
+ "ts": "2026-11-29T09:08:39Z",
  "sources": [],
  "errors": [],
  "stage": "flow",
- "markets": 1796,
+ "markets": 1817,
  "trades_markets_queried": 270,
- "trades_watchlist_markets": 355,
- "trades_collected": 1237,
- "anomalies_detected": 86,
- "anomalies_new": 86,
- "history_debug": [],
- "history_conditions_new": 0,
- "books_markets": 345,
- "books_rows": 614,
+ "trades_watchlist_markets": 352,
+ "trades_collected": 1306,
+ "anomalies_detected": 73,
+ "anomalies_new": 73,
+ "history_debug": [
+  {
+   "cid": "0xc6757061",
+   "pts": 3,
+   "variant": "interval=all&fidelity=1000"
+  },
+  {
+   "cid": "0x9ae8f9b3",
+   "pts": 3,
+   "variant": "interval=all&fidelity=1000"
+  },
+  {
+   "cid": "0x7e4ef98a",
+   "pts": 3,
+   "variant": "interval=all&fidelity=1000"
+  },
+  {
+   "cid": "0x74da8258",
+   "pts": 3,
+   "variant": "interval=all&fidelity=1000"
+  },
+  {
+   "cid": "0xe6f2ca9a",
+   "pts": 3,
+   "variant": "interval=all&fidelity=1000"
+  },
+  {
+   "cid": "0xecaa0e46",
+   "pts": 3,
+   "variant": "interval=all&fidelity=1000"
+  },
+  {
+   "cid": "0x709de033",
+   "pts": 3,
+   "variant": "interval=all&fidelity=1000"
+  },
+  {
+   "cid": "0x3f12fd10",
+   "pts": 0,
+   "variant": "none"
+  }
+ ],
+ "history_conditions_new": 7,
+ "books_markets": 355,
+ "books_rows": 644,
  "status": "ok"
 }
