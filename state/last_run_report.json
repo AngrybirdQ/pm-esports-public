@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T04:09:25Z",
+ "ts": "2026-11-29T04:26:36Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -98,18 +98,6 @@
   },
   {
    "url": "tag_slug=basketball",
-   "ok": false,
-   "events_returned": 0,
-   "err": "HTTP 406: HTTP Error 406: Not Acceptable"
-  },
-  {
-   "url": "tag_slug=international-affairs",
-   "ok": false,
-   "events_returned": 0,
-   "err": "HTTP 406: HTTP Error 406: Not Acceptable"
-  },
-  {
-   "url": "tag_id[international-affairs]",
    "ok": false,
    "events_returned": 0,
    "err": "HTTP 406: HTTP Error 406: Not Acceptable"
@@ -313,6 +301,12 @@
    "err": null
   },
   {
+   "url": "global-scan",
+   "ok": false,
+   "events_returned": 0,
+   "err": "HTTP 406: HTTP Error 406: Not Acceptable"
+  },
+  {
    "url": "slug:worlds-2026-winner",
    "ok": true,
    "events_returned": 1,
@@ -365,13 +359,19 @@
    "ok": true,
    "events_returned": 1,
    "err": null
+  },
+  {
+   "url": "global-scan",
+   "ok": true,
+   "events_returned": 0,
+   "err": null
   }
  ],
- "errors": [],
- "stage": "snap",
- "tags_discovered": [
-  "international-affairs"
+ "errors": [
+  "global-scan: HTTP 406: HTTP Error 406: Not Acceptable"
  ],
+ "stage": "snap",
+ "tags_discovered": [],
  "search_samples": {
   "search:Dota 2": [
    {
@@ -1116,7 +1116,7 @@
   "search:Worlds 2026",
   "slug:pgl-major-singapore-2026-winner-1793811600000"
  ],
- "n_event_queries": 51,
+ "n_event_queries": 50,
  "essential_slug_diag": [
   {
    "slug": "worlds-2026-winner",
@@ -1404,8 +1404,8 @@
   }
  ],
  "events": 29,
- "markets": 101,
- "markets_dropped_by_volume_floor": 115,
+ "markets": 146,
+ "markets_dropped_by_volume_floor": 70,
  "day_file": "data/2026/11/2026-11-29T04.jsonl",
  "retention_removed_files": 55,
  "status": "ok"
