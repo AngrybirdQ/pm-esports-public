@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T15:55:20Z",
+ "ts": "2026-11-29T16:15:21Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 26,
+   "events_returned": 25,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -440,7 +440,7 @@
    },
    {
     "t": "Counter-Strike: Butterfly vs BakS eSports (BO3) - CCT Europe Series #1",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: GLITCH vs Ryvex (BO3) - European Pro League Series 11 ",
@@ -593,25 +593,25 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: Astralis vs TheMongolz (BO3) - PGL Major Singapore Sta",
+    "closed": false
+   },
+   {
     "t": "PGL Major Singapore 2026: MVP",
     "closed": false
    },
    {
     "t": "Counter-Strike: THE ONE vs Nemiga (BO3) - PGL Major Singapore Stage 2",
     "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Qualify to Stage 3",
-    "closed": false
    }
   ],
   "search:Worlds 2026": [
    {
-    "t": "Knight Worlds 2026 Skin Champion",
+    "t": "Xun Worlds 2026 Skin Champion",
     "closed": false
    },
    {
-    "t": "Xun Worlds 2026 Skin Champion",
+    "t": "Knight Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -777,10 +777,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: Butterfly vs BakS eSports (BO3) - CCT Europe Series #1",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Nordic Partners Gaming  vs Drama eSports (BO3) - CCT E",
     "closed": false
    },
@@ -794,6 +790,10 @@
    },
    {
     "t": "Counter-Strike: aimclub vs XMETA (BO3) - CCT Europe Series #15 Group S",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Leo Team vs Spirit Academy (BO3) - CCT Europe Series #",
     "closed": false
    }
   ],
@@ -946,6 +946,10 @@
    },
    {
     "t": "Valorant: AX ESPORTS vs Original Gaming (BO3) - VCT Pacific Kickoff: V",
+    "closed": false
+   },
+   {
+    "t": "Valorant: SHANG vs Original Gaming (BO3) - VCT Pacific Kickoff: Vietna",
     "closed": false
    },
    {
@@ -1469,9 +1473,9 @@
   }
  ],
  "events": 518,
- "markets": 1809,
- "markets_dropped_by_volume_floor": 3733,
- "day_file": "data/2026/11/2026-11-29T15.jsonl",
+ "markets": 1813,
+ "markets_dropped_by_volume_floor": 3731,
+ "day_file": "data/2026/11/2026-11-29T16.jsonl",
  "retention_removed_files": 55,
  "status": "ok"
 }
