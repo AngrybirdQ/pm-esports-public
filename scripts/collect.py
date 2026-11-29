@@ -44,7 +44,12 @@ SEARCH_KEYWORDS = ["Dota 2", "Counter-Strike", "League of Legends", "Valorant", 
                    "CCT Europe", "CCT South America", "Exort Fiesta", "NODWIN",
                    "Stake Ranked", "Asgard Championship", "BLAST Slam", "Slam Group",
                    "China National Tournament", "VCT Americas", "VCT Pacific",
-                   "Challengers League", "ESL Pro League"]
+                   "Challengers League", "ESL Pro League",
+                   # 11-29: 队名直达搜索 — bare search 每词只回5条且按相关性排序,
+                   # 赛事词被已关旧场占坑(当日实锤: 'PGL'前5全是昨日closed场);
+                   # 队名搜索能把待打/在打的活跃场次顶进前5, 覆盖当日大赛
+                   "Vitality", "MOUZ", "Team Spirit", "Falcons", "FURIA",
+                   "Natus Vincere", "G2", "TheMongolz", "Liquid"]
 
 # 11-16: 关键期货盘slug钉死 — gamma tag通道406后search相关性与closed污染
 # 会漏掉低24h量的Winner盘(实测: Slam IX/Peak Viewership回流但
@@ -83,7 +88,7 @@ MOVE_FRAME_MIN, MOVE_FRAME_MAX = 45, 90
 # at >=0.97 / <=0.03 a "buy" is resolution-cleanup, not information
 DEGEN_PRICE_HIGH, DEGEN_PRICE_LOW = 0.97, 0.03
 HTTP_TIMEOUT = 25
-MAX_EVENT_QUERIES = 60
+MAX_EVENT_QUERIES = 90
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -261,9 +266,22 @@ def query_events(report, events):
             data, e = http_json(fetch_url)
             if e is not None and label.startswith("search:") and offset == 0:
                 # 11-16: closed=false/limit参数万一被拒(406族), 逐级回退
-                data, e = http_json(f"{GAMMA}/public-search?{qs}&limit=100")
-                if e is not None:
-                    data, e = http_json(f"{GAMMA}/public-search?{qs}")
+                # 11-29: 探针升级 — 先试站点式参数(events_status/limit_per_type),
+                # 哪档成功记入 report["search_variant_win"], 供下一轮收敛
+                for alt in (
+                    f"{GAMMA}/public-search?{qs}&events_status=active&limit_per_type=50",
+                    f"{GAMMA}/public-search?{qs}&limit=100&closed=false",
+                    f"{GAMMA}/public-search?{qs}&limit=100",
+                    f"{GAMMA}/public-search?{qs}",
+                ):
+                    data, e = http_json(alt)
+                    if e is None:
+                        report.setdefault("search_variant_win", []).append(
+                            {"kw": qs.split("=", 1)[-1][:20],
+                             "v": ("site" if "events_status" in alt else
+                                   "lim100cf" if "closed=false" in alt else
+                                   "lim100" if "limit=100" in alt else "bare")})
+                        break
             if e is not None:
                 ok, err = False, e
                 break
