@@ -1,17 +1,49 @@
 {
- "ts": "2026-11-30T10:37:31Z",
+ "ts": "2026-11-30T10:49:45Z",
  "sources": [],
- "errors": [],
+ "errors": [
+  "API-DEPRECATED 18 urls: 404 https://clob.polymarket.com/book?token_id=93740987573591982374912910389021710277418920068200380141626735552095"
+ ],
  "stage": "flow",
- "markets": 1857,
+ "markets": 1862,
  "trades_markets_queried": 270,
  "trades_watchlist_markets": 358,
- "trades_collected": 2201,
- "anomalies_detected": 70,
- "anomalies_new": 70,
+ "trades_collected": 1978,
+ "anomalies_detected": 88,
+ "anomalies_new": 78,
  "history_debug": [],
  "history_conditions_new": 0,
- "books_markets": 343,
- "books_rows": 612,
- "status": "ok"
+ "books_errors": [
+  "9374098757: HTTP 404 (api deprecated)",
+  "8002964990: HTTP 404 (api deprecated)",
+  "1101120761: HTTP 404 (api deprecated)",
+  "1000647795: HTTP 404 (api deprecated)",
+  "3410111909: HTTP 404 (api deprecated)",
+  "6296917057: HTTP 404 (api deprecated)",
+  "4668338472: HTTP 404 (api deprecated)",
+  "1163320246: HTTP 404 (api deprecated)",
+  "2888483829: HTTP 404 (api deprecated)",
+  "2646822638: HTTP 404 (api deprecated)",
+  "5236709103: HTTP 404 (api deprecated)",
+  "2363807571: HTTP 404 (api deprecated)",
+  "9362965499: HTTP 404 (api deprecated)",
+  "9318306965: HTTP 404 (api deprecated)",
+  "5386025530: HTTP 404 (api deprecated)",
+  "5408749643: HTTP 404 (api deprecated)",
+  "1091286351: HTTP 404 (api deprecated)",
+  "5107763159: HTTP 404 (api deprecated)"
+ ],
+ "books_markets": 347,
+ "books_rows": 584,
+ "status": "ok",
+ "api_deprecated": [
+  "404 https://clob.polymarket.com/book?token_id=93740987573591982374912910389021710277418920068200380141626735552095",
+  "404 https://clob.polymarket.com/book?token_id=80029649903323537194650641762949655477766575943011645447439221020231",
+  "404 https://clob.polymarket.com/book?token_id=11011207616506545320226962415652605572982807458593617439206877396713",
+  "404 https://clob.polymarket.com/book?token_id=10006477950607606156176454498720362123696395633796950904406540799154",
+  "404 https://clob.polymarket.com/book?token_id=34101119094445764059914977979053175108548722395169191911030575803831",
+  "404 https://clob.polymarket.com/book?token_id=62969170570338967373406951088090117826737210409584067940048318740615",
+  "404 https://clob.polymarket.com/book?token_id=46683384721892109934605127700719771088556289199846459175955584591862",
+  "404 https://clob.polymarket.com/book?token_id=11633202461162341810977229599571009113583796624700768253830954404946"
+ ]
 }
