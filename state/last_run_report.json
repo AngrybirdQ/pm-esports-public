@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T11:49:53Z",
+ "ts": "2026-11-30T12:10:40Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -153,7 +153,7 @@
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 27,
+   "events_returned": 26,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -449,11 +449,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: FlyQuest vs Eternal Fire (BO3) - PGL Major Singapore S",
-    "closed": true
+    "t": "Counter-Strike: 100 Thieves vs PVISION (BO3) - PGL Major Singapore Sta",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: 100 Thieves vs PVISION (BO3) - PGL Major Singapore Sta",
+    "t": "Counter-Strike: NIP vs Natus Vincere (BO3) - PGL Major Singapore Stage",
     "closed": false
    }
   ],
@@ -481,10 +481,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Nongshim RedForce vs For You (BO3) - VCT Pacific Kickoff: Ko",
-    "closed": true
-   },
-   {
     "t": "Valorant: Trigon Titans vs Fire Flux Esports (BO3) - VCT EMEA Kickoff:",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: Team Envy vs Wildcard (BO3) - VCT Americas Kickoff: North Am",
+    "closed": false
+   },
+   {
+    "t": "Valorant: GODX vs MF TEAM (BO3) - VCT Pacific Kickoff: Thailand Closed",
     "closed": false
    }
   ],
@@ -591,10 +591,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: FlyQuest vs Eternal Fire (BO3) - PGL Major Singapore S",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: 100 Thieves vs PVISION (BO3) - PGL Major Singapore Sta",
     "closed": false
    },
@@ -604,6 +600,10 @@
    },
    {
     "t": "Counter-Strike: NIP vs Natus Vincere (BO3) - PGL Major Singapore Stage",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: MVP",
     "closed": false
    }
   ],
@@ -729,15 +729,15 @@
   ],
   "search:ESEA": [
    {
+    "t": "Counter-Strike: TTG Esports vs OldBoys (BO3) - ESEA Advanced Europe Pl",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: Al Ahli vs XI Esport (BO3) - ESEA Advanced Europe Play",
     "closed": false
    },
    {
     "t": "Counter-Strike: ZOTIX vs JUMBO TEAM (BO3) - ESEA Advanced Europe Playo",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: TTG Esports vs OldBoys (BO3) - ESEA Advanced Europe Pl",
     "closed": false
    },
    {
@@ -909,11 +909,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: YFP Gaming vs Oafs (BO3) - VCT Americas Kickoff: North Ameri",
+    "t": "Valorant: Shopify Rebellion Black vs counterfeit (BO3) - VCT Americas ",
     "closed": false
    },
    {
-    "t": "Valorant: Shopify Rebellion Black vs counterfeit (BO3) - VCT Americas ",
+    "t": "Valorant: YFP Gaming vs Oafs (BO3) - VCT Americas Kickoff: North Ameri",
     "closed": false
    },
    {
@@ -926,10 +926,6 @@
    }
   ],
   "search:VCT Pacific": [
-   {
-    "t": "Valorant: Nongshim RedForce vs For You (BO3) - VCT Pacific Kickoff: Ko",
-    "closed": true
-   },
    {
     "t": "Valorant: ToBe Gaming vs Not Outdone Anywhere (BO3) - VCT Pacific Kick",
     "closed": false
@@ -944,6 +940,10 @@
    },
    {
     "t": "Valorant: DRX vs 30 Attack (BO3) - VCT Pacific Kickoff: Korea Closed Q",
+    "closed": false
+   },
+   {
+    "t": "Valorant: VARREL vs Dplus (BO3) - VCT Pacific Kickoff: Korea Closed Qu",
     "closed": false
    }
   ],
@@ -1494,10 +1494,10 @@
    ]
   }
  ],
- "events": 551,
- "markets": 1831,
- "markets_dropped_by_volume_floor": 3479,
- "day_file": "data/2026/11/2026-11-30T11.jsonl",
+ "events": 552,
+ "markets": 1870,
+ "markets_dropped_by_volume_floor": 3447,
+ "day_file": "data/2026/11/2026-11-30T12.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
 }
