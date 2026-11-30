@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T20:01:40Z",
+ "ts": "2026-11-30T20:24:26Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 19,
+   "events_returned": 18,
    "err": null
   },
   {
@@ -279,7 +279,7 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 5,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -445,23 +445,19 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Leo Team vs Spirit Academy (BO3) - CCT Europe Series #",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Nemiga vs MIBR (BO3) - PGL Major Singapore Stage 2",
     "closed": false
    },
    {
     "t": "Counter-Strike: Betclic Apogee Esports vs Alliance (BO3) - ROG Journey",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: MOUZ NXT vs Sökerorg (BO3) - CCT Europe Closed Qualifi",
+    "closed": false
    }
   ],
   "search:League of Legends": [
-   {
-    "t": "Will T1 win 3+ Red Bull League of Its Own 2026 matches?",
-    "closed": false
-   },
    {
     "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
     "closed": false
@@ -476,6 +472,10 @@
    },
    {
     "t": "LoL: Lille Esport vs Galions Sharks (BO1) - Nexus League Regular Seaso",
+    "closed": false
+   },
+   {
+    "t": "LoL: Karmine Corp Blue Stars vs Project Conquerors (BO5) - Nexus Leagu",
     "closed": false
    }
   ],
@@ -515,11 +515,11 @@
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 Rookie of the Year",
+    "t": "NBA: Team to Make Playoffs",
     "closed": false
    },
    {
-    "t": "NBA: 2026 NBA Cup Winner",
+    "t": "NBA: 2026-27 Rookie of the Year",
     "closed": false
    }
   ],
@@ -799,15 +799,11 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: Leo Team vs Spirit Academy (BO3) - CCT Europe Series #",
-    "closed": true
-   },
-   {
-    "t": "Counter-Strike: Hype Tech vs Lunacy Team (BO3) - CCT Europe Series #15",
+    "t": "Counter-Strike: MOUZ NXT vs Sökerorg (BO3) - CCT Europe Closed Qualifi",
     "closed": false
    },
    {
-    "t": "Counter-Strike: MOUZ NXT vs Sökerorg (BO3) - CCT Europe Closed Qualifi",
+    "t": "Counter-Strike: Hype Tech vs Lunacy Team (BO3) - CCT Europe Series #15",
     "closed": false
    },
    {
@@ -816,6 +812,10 @@
    },
    {
     "t": "Counter-Strike: Favbet vs Oxuji Esports (BO3) - CCT Europe Series 1 Gr",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Clair Obscur vs Julie&cie (BO3) - CCT Europe Closed Qu",
     "closed": false
    }
   ],
@@ -937,7 +937,7 @@
     "closed": false
    },
    {
-    "t": "VCT 2027 Americas Kickoff North America Qualifier: Winner",
+    "t": "Valorant: Team Solid vs Fluxo W7M (BO3) - VCT Americas Kickoff: Brazil",
     "closed": false
    }
   ],
@@ -1069,8 +1069,8 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Leo Team vs Spirit Academy (BO3) - CCT Europe Series #",
-    "closed": true
+    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
+    "closed": false
    }
   ],
   "search:Falcons": [
@@ -1511,9 +1511,9 @@
    ]
   }
  ],
- "events": 548,
- "markets": 1983,
- "markets_dropped_by_volume_floor": 3212,
+ "events": 546,
+ "markets": 1996,
+ "markets_dropped_by_volume_floor": 3145,
  "day_file": "data/2026/11/2026-11-30T20.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
