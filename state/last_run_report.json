@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T14:14:57Z",
+ "ts": "2026-11-30T14:37:53Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 22,
+   "events_returned": 21,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -453,7 +453,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: maybe vs SAW Youngsters (BO3) - CCT Europe Closed Qual",
+    "t": "Counter-Strike: Betclic Apogee Esports vs Alliance (BO3) - ROG Journey",
     "closed": false
    }
   ],
@@ -497,7 +497,7 @@
     "closed": false
    },
    {
-    "t": "Valorant: DRX vs 30 Attack (BO3) - VCT Pacific Kickoff: Korea Closed Q",
+    "t": "Valorant: SHANG vs Original Gaming (BO3) - VCT Pacific Kickoff: Vietna",
     "closed": false
    }
   ],
@@ -712,7 +712,7 @@
    },
    {
     "t": "Counter-Strike: KAMUI vs Young TigeRES (BO3) - European Pro League Ser",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Fortress vs MASONIC (BO3) - European Pro League Series",
@@ -783,10 +783,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: maybe vs SAW Youngsters (BO3) - CCT Europe Closed Qual",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Spirit Academy vs Lunacy Team (BO3) - CCT Europe Close",
     "closed": false
    },
@@ -800,6 +796,10 @@
    },
    {
     "t": "Counter-Strike: Donstu Esports vs Honvéd (BO3) - CCT Europe Closed Qua",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Hype Tech vs Lunacy Team (BO3) - CCT Europe Series #15",
     "closed": false
    }
   ],
@@ -931,19 +931,19 @@
     "closed": false
    },
    {
-    "t": "Valorant: DRX vs 30 Attack (BO3) - VCT Pacific Kickoff: Korea Closed Q",
-    "closed": false
-   },
-   {
     "t": "Valorant: SHANG vs Original Gaming (BO3) - VCT Pacific Kickoff: Vietna",
     "closed": false
    },
    {
-    "t": "Valorant: VARREL vs Dplus (BO3) - VCT Pacific Kickoff: Korea Closed Qu",
+    "t": "Valorant: DRX vs 30 Attack (BO3) - VCT Pacific Kickoff: Korea Closed Q",
     "closed": false
    },
    {
-    "t": "Valorant: Jade Lions vs Oasis Gaming (BO3) - VCT Pacific Kickoff: Rest",
+    "t": "Valorant: Xipto Esports vs GODX (BO3) - VCT Pacific Kickoff: Thailand ",
+    "closed": false
+   },
+   {
+    "t": "Valorant: VARREL vs Dplus (BO3) - VCT Pacific Kickoff: Korea Closed Qu",
     "closed": false
    }
   ],
@@ -988,7 +988,7 @@
    },
    {
     "t": "Counter-Strike: KAMUI vs Young TigeRES (BO3) - European Pro League Ser",
-    "closed": false
+    "closed": true
    }
   ],
   "search:Vitality": [
@@ -1218,6 +1218,7 @@
   "search:Team Spirit",
   "search:The International",
   "search:United21",
+  "search:VCT Pacific",
   "search:Valorant",
   "search:Vitality",
   "search:Worlds 2026"
@@ -1509,9 +1510,9 @@
    ]
   }
  ],
- "events": 544,
- "markets": 1847,
- "markets_dropped_by_volume_floor": 3413,
+ "events": 543,
+ "markets": 1899,
+ "markets_dropped_by_volume_floor": 3355,
  "day_file": "data/2026/11/2026-11-30T14.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
