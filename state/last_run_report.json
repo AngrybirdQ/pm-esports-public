@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T21:14:47Z",
+ "ts": "2026-11-30T21:29:51Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -141,7 +141,7 @@
   {
    "url": "search:BLAST",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 29,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -303,7 +303,7 @@
   {
    "url": "search:Vitality",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 17,
    "err": null
   },
   {
@@ -481,10 +481,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Pcific Esports vs Beşiktaş Esports (BO3) - VCT EMEA Kickoff:",
-    "closed": false
-   },
-   {
     "t": "Valorant: VARREL vs Dplus (BO3) - VCT Pacific Kickoff: Korea Closed Qu",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: Team Envy vs Wildcard (BO3) - VCT Americas Kickoff: North Am",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Shopify Rebellion Black vs counterfeit (BO3) - VCT Americas ",
     "closed": false
    }
   ],
@@ -552,6 +552,10 @@
    },
    {
     "t": "Kuwait Kerala Premier League T20: Palakad Patriots vs Blasters Cochin",
+    "closed": false
+   },
+   {
+    "t": "Kerala Blasters FC vs. Punjab FC",
     "closed": false
    },
    {
@@ -1021,11 +1025,11 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Winner",
+    "t": "Counter-Strike: Fortress vs Vitality Academy (BO3) - ESEA Advanced Eur",
     "closed": false
    },
    {
-    "t": "VALORANT Offseason: Chronicle Next Team",
+    "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    }
   ],
@@ -1511,9 +1515,9 @@
    ]
   }
  ],
- "events": 548,
- "markets": 2015,
- "markets_dropped_by_volume_floor": 3193,
+ "events": 554,
+ "markets": 2024,
+ "markets_dropped_by_volume_floor": 3168,
  "day_file": "data/2026/11/2026-11-30T21.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
