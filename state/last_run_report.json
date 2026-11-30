@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T22:18:24Z",
+ "ts": "2026-11-30T22:45:23Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 35,
+   "events_returned": 33,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 28,
+   "events_returned": 27,
    "err": null
   },
   {
@@ -309,7 +309,7 @@
   {
    "url": "search:MOUZ",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -423,15 +423,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Hokori vs Red John (BO3) - Esports Pro Circuit  Group B",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Team Synapse vs V (BO3) - Esports Pro Circuit  Group A",
     "closed": false
    },
    {
     "t": "Will Valve release a new Dota 2 hero by December 31?",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: potn9ki vs oveA (BO3) - Esports Pro Circuit  Playoffs",
     "closed": false
    }
   ],
@@ -453,7 +453,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: MOUZ NXT vs Sökerorg (BO3) - CCT Europe Closed Qualifi",
+    "t": "Counter-Strike: TheMongolz vs Natus Vincere (BO3) - PGL Major Singapor",
     "closed": false
    }
   ],
@@ -735,11 +735,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Fortress vs MASONIC (BO3) - European Pro League Series",
+    "t": "Counter-Strike: Ryvex vs maybe (BO3) - European Pro League Series 11 C",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Ryvex vs maybe (BO3) - European Pro League Series 11 C",
+    "t": "Counter-Strike: Fortress vs MASONIC (BO3) - European Pro League Series",
     "closed": false
    },
    {
@@ -753,15 +753,7 @@
   ],
   "search:ESEA": [
    {
-    "t": "Counter-Strike: Fire Flux Esports vs BANGARANGA (BO3) - ESEA Advanced ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: B8 Academy vs Hermine Esports Club (BO3) - ESEA Advanc",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: ZOTIX vs JUMBO TEAM (BO3) - ESEA Advanced Europe Playo",
     "closed": false
    },
    {
@@ -770,6 +762,14 @@
    },
    {
     "t": "Counter-Strike: RoundsGG vs Fortress (BO3) - ESEA Advanced Europe Play",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: eternal premium vs SINQU (BO3) - ESEA Advanced Europe ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Al Ahli vs XI Esport (BO3) - ESEA Advanced Europe Play",
     "closed": false
    }
   ],
@@ -803,10 +803,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: MOUZ NXT vs Sökerorg (BO3) - CCT Europe Closed Qualifi",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    },
@@ -820,6 +816,10 @@
    },
    {
     "t": "Counter-Strike: 8Sins vs playersclub (BO3) - CCT Europe Challengers Se",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Clair Obscur vs Misa Esports (BO3) - CCT Europe Conten",
     "closed": false
    }
   ],
@@ -1007,7 +1007,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Fortress vs MASONIC (BO3) - European Pro League Series",
+    "t": "Counter-Strike: Ryvex vs maybe (BO3) - European Pro League Series 11 C",
     "closed": false
    }
   ],
@@ -1035,10 +1035,6 @@
   ],
   "search:MOUZ": [
    {
-    "t": "Counter-Strike: MOUZ NXT vs Sökerorg (BO3) - CCT Europe Closed Qualifi",
-    "closed": true
-   },
-   {
     "t": "Will MOUZ Make a Roster Change by December 31?",
     "closed": false
    },
@@ -1052,6 +1048,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Reach the Grand Final",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Qualify to Playoffs",
     "closed": false
    }
   ],
@@ -1515,9 +1515,9 @@
    ]
   }
  ],
- "events": 564,
- "markets": 2071,
- "markets_dropped_by_volume_floor": 3165,
+ "events": 561,
+ "markets": 2069,
+ "markets_dropped_by_volume_floor": 3159,
  "day_file": "data/2026/11/2026-11-30T22.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
