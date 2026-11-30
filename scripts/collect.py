@@ -403,14 +403,15 @@ def build_lines(events, ts):
             vol = fnum(m.get("volume"))
             vol24 = fnum(m.get("volume24hr") or m.get("volume24Hr"))
             if not ((vol24 or 0) >= MIN_VOLUME_24H or (vol or 0) >= MIN_VOLUME_TOTAL):
-                # 11-29: 预比赛量地板豁免 — ' vs ' 比赛盘且临近开打(40h内)/
-                # 刚开打(2h内)必须保住, 否则新上盘场次在成量前永远隐形
-                # (11-29 PGL Stage 2 当日比赛盘缺失实锤根因之一)。
+                # 11-29: 预比赛量地板豁免 — ' vs ' 比赛盘且临近开打必须保住,
+                # 否则新上盘场次在成量前永远隐形(11-29 PGL Stage 2 缺失实锤)。
+                # 11-30: 40h→96h — 提前布局需求: DreamLeague S30 等 2-4 天后
+                # 开赛的早挂盘(零成交期)须在 listing 即采集, 否则锚价永远缺位。
                 ttl = ev.get("title") or ""
                 ref = _iso_ts(m.get("endDate")) or _iso_ts(ev.get("endDate")) \
                     or _iso_ts(ev.get("startDate"))
                 if ttl and " vs " in ttl and ref is not None \
-                        and (-2 * 3600) <= (ref - _NOW_TS) <= 40 * 3600:
+                        and (-2 * 3600) <= (ref - _NOW_TS) <= 96 * 3600:
                     pass  # 豁免保留
                 else:
                     dropped += 1
