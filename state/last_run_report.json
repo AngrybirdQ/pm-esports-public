@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T17:30:10Z",
+ "ts": "2026-11-30T17:52:37Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 28,
+   "events_returned": 29,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -731,6 +731,10 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: Young TigeRES vs Tulpar (BO3) - European Pro League Se",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: Fortress vs MASONIC (BO3) - European Pro League Series",
     "closed": false
    },
@@ -741,27 +745,23 @@
    {
     "t": "Counter-Strike: Imperial Academy vs AaB Esport (BO3) - European Pro Le",
     "closed": false
-   },
-   {
-    "t": "Counter-Strike: AaB Esport vs BIG Academy (BO3) - European Pro League ",
-    "closed": false
    }
   ],
   "search:ESEA": [
-   {
-    "t": "Counter-Strike: TTG Esports vs OldBoys (BO3) - ESEA Advanced Europe Pl",
-    "closed": false
-   },
    {
     "t": "Counter-Strike: B8 Academy vs Hermine Esports Club (BO3) - ESEA Advanc",
     "closed": false
    },
    {
-    "t": "Counter-Strike: ZOTIX vs JUMBO TEAM (BO3) - ESEA Advanced Europe Playo",
+    "t": "Counter-Strike: TTG Esports vs OldBoys (BO3) - ESEA Advanced Europe Pl",
     "closed": false
    },
    {
     "t": "Counter-Strike: RoundsGG vs Fortress (BO3) - ESEA Advanced Europe Play",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: ZOTIX vs JUMBO TEAM (BO3) - ESEA Advanced Europe Playo",
     "closed": false
    },
    {
@@ -804,7 +804,7 @@
    },
    {
     "t": "Counter-Strike: Spirit Academy vs Lunacy Team (BO3) - CCT Europe Close",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Hype Tech vs Lunacy Team (BO3) - CCT Europe Series #15",
@@ -1003,7 +1003,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Fortress vs MASONIC (BO3) - European Pro League Series",
+    "t": "Counter-Strike: Young TigeRES vs Tulpar (BO3) - European Pro League Se",
     "closed": false
    }
   ],
@@ -1511,8 +1511,8 @@
   }
  ],
  "events": 547,
- "markets": 1960,
- "markets_dropped_by_volume_floor": 3158,
+ "markets": 1958,
+ "markets_dropped_by_volume_floor": 3155,
  "day_file": "data/2026/11/2026-11-30T17.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
