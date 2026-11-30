@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T15:44:16Z",
+ "ts": "2026-11-30T16:07:05Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -153,7 +153,7 @@
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 24,
+   "events_returned": 26,
    "err": null
   },
   {
@@ -345,7 +345,7 @@
   {
    "url": "search:TheMongolz",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 1,
    "err": null
   },
   {
@@ -427,11 +427,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: potn9ki vs oveA (BO3) - Esports Pro Circuit  Playoffs",
+    "t": "Will Valve release a new Dota 2 hero by December 31?",
     "closed": false
    },
    {
-    "t": "Dota 2: CyberHero vs HULIGANI (BO3) - EPL Masters Playoffs",
+    "t": "Dota 2: potn9ki vs oveA (BO3) - Esports Pro Circuit  Playoffs",
     "closed": false
    }
   ],
@@ -445,15 +445,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: NIP vs Natus Vincere (BO3) - PGL Major Singapore Stage",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Tulpar vs ABT Esports (BO3) - European Pro League Seri",
     "closed": false
    },
    {
     "t": "Counter-Strike: Spirit Academy vs Lunacy Team (BO3) - CCT Europe Close",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: fnatic vs Alliance (BO3) - ROG Journey Group A",
     "closed": false
    }
   ],
@@ -489,15 +489,15 @@
     "closed": false
    },
    {
+    "t": "Valorant: Cloud9 vs QoR (BO3) - VCT Americas Kickoff: North America Qu",
+    "closed": false
+   },
+   {
     "t": "Valorant: Team Envy vs Wildcard (BO3) - VCT Americas Kickoff: North Am",
     "closed": false
    },
    {
     "t": "Valorant: Jade Lions vs Oasis Gaming (BO3) - VCT Pacific Kickoff: Rest",
-    "closed": false
-   },
-   {
-    "t": "Valorant: Xipto Esports vs GODX (BO3) - VCT Pacific Kickoff: Thailand ",
     "closed": false
    }
   ],
@@ -587,10 +587,6 @@
   ],
   "search:PGL": [
    {
-    "t": "Counter-Strike: NIP vs Natus Vincere (BO3) - PGL Major Singapore Stage",
-    "closed": false
-   },
-   {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
@@ -605,19 +601,23 @@
    {
     "t": "PGL Major Singapore 2026: Qualify to Stage 3",
     "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
+    "closed": false
    }
   ],
   "search:Worlds 2026": [
-   {
-    "t": "Xun Worlds 2026 Skin Champion",
-    "closed": false
-   },
    {
     "t": "Knight Worlds 2026 Skin Champion",
     "closed": false
    },
    {
     "t": "Viper Worlds 2026 Skin Champion",
+    "closed": false
+   },
+   {
+    "t": "Xun Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -905,15 +905,15 @@
   ],
   "search:VCT Americas": [
    {
+    "t": "Valorant: Cloud9 vs QoR (BO3) - VCT Americas Kickoff: North America Qu",
+    "closed": false
+   },
+   {
     "t": "Valorant: Team Envy vs Wildcard (BO3) - VCT Americas Kickoff: North Am",
     "closed": false
    },
    {
     "t": "Valorant: Shopify Rebellion Black vs counterfeit (BO3) - VCT Americas ",
-    "closed": false
-   },
-   {
-    "t": "Valorant: Cloud9 vs QoR (BO3) - VCT Americas Kickoff: North America Qu",
     "closed": false
    },
    {
@@ -1103,11 +1103,11 @@
   ],
   "search:Natus Vincere": [
    {
-    "t": "Counter-Strike: NIP vs Natus Vincere (BO3) - PGL Major Singapore Stage",
+    "t": "Will Natus Vincere Make a Roster Change by December 31?",
     "closed": false
    },
    {
-    "t": "Will Natus Vincere Make a Roster Change by December 31?",
+    "t": "Counter-Strike: TheMongolz vs Natus Vincere (BO3) - PGL Major Singapor",
     "closed": false
    },
    {
@@ -1147,23 +1147,7 @@
   ],
   "search:TheMongolz": [
    {
-    "t": "PGL Major Singapore 2026: Reach the Grand Final",
-    "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Winner",
-    "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Qualify to Stage 3",
-    "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Qualify to Playoffs",
-    "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
+    "t": "Counter-Strike: TheMongolz vs Natus Vincere (BO3) - PGL Major Singapor",
     "closed": false
    }
   ],
@@ -1510,10 +1494,10 @@
    ]
   }
  ],
- "events": 541,
- "markets": 1916,
+ "events": 543,
+ "markets": 1934,
  "markets_dropped_by_volume_floor": 3342,
- "day_file": "data/2026/11/2026-11-30T15.jsonl",
+ "day_file": "data/2026/11/2026-11-30T16.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
 }
