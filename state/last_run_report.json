@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T21:53:58Z",
+ "ts": "2026-11-30T22:18:24Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 28,
    "err": null
   },
   {
@@ -279,7 +279,7 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -309,7 +309,7 @@
   {
    "url": "search:MOUZ",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -449,21 +449,21 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Hype Tech vs Lunacy Team (BO3) - CCT Europe Series #15",
+    "t": "Counter-Strike: Nemiga vs MIBR (BO3) - PGL Major Singapore Stage 2",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Nemiga vs MIBR (BO3) - PGL Major Singapore Stage 2",
+    "t": "Counter-Strike: MOUZ NXT vs Sökerorg (BO3) - CCT Europe Closed Qualifi",
     "closed": false
    }
   ],
   "search:League of Legends": [
    {
-    "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
+    "t": "Hall of Legends 2027 Inductee",
     "closed": false
    },
    {
-    "t": "Hall of Legends 2027 Inductee",
+    "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
     "closed": false
    },
    {
@@ -591,11 +591,11 @@
   ],
   "search:PGL": [
    {
-    "t": "PGL Major Singapore 2026: Winner",
+    "t": "Counter-Strike: 100 Thieves vs FlyQuest (BO3) - PGL Major Singapore St",
     "closed": false
    },
    {
-    "t": "Counter-Strike: 100 Thieves vs FlyQuest (BO3) - PGL Major Singapore St",
+    "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
    {
@@ -803,12 +803,8 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: Hype Tech vs Lunacy Team (BO3) - CCT Europe Series #15",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: MOUZ NXT vs Sökerorg (BO3) - CCT Europe Closed Qualifi",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
@@ -820,6 +816,10 @@
    },
    {
     "t": "Counter-Strike: Clair Obscur vs Julie&cie (BO3) - CCT Europe Closed Qu",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: 8Sins vs playersclub (BO3) - CCT Europe Challengers Se",
     "closed": false
    }
   ],
@@ -941,7 +941,7 @@
     "closed": false
    },
    {
-    "t": "Valorant: Team Solid vs Fluxo W7M (BO3) - VCT Americas Kickoff: Brazil",
+    "t": "Valorant: EL LEGADO vs ARG.MIX (BO3) - VCT Americas Kickoff: LATAM Sou",
     "closed": false
    }
   ],
@@ -959,7 +959,7 @@
     "closed": false
    },
    {
-    "t": "Valorant: For You vs ToBe Gaming (BO3) - VCT Pacific Kickoff: Korea Cl",
+    "t": "Valorant: DetonatioN FocusMe vs Murash (BO3) - VCT Pacific Kickoff: Ja",
     "closed": false
    },
    {
@@ -1036,10 +1036,14 @@
   "search:MOUZ": [
    {
     "t": "Counter-Strike: MOUZ NXT vs Sökerorg (BO3) - CCT Europe Closed Qualifi",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Will MOUZ Make a Roster Change by December 31?",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Butterfly vs MOUZ NXT (BO3) - CCT Europe Group Stage",
     "closed": false
    },
    {
@@ -1048,10 +1052,6 @@
    },
    {
     "t": "PGL Major Singapore 2026: Reach the Grand Final",
-    "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Qualify to Playoffs",
     "closed": false
    }
   ],
@@ -1515,10 +1515,10 @@
    ]
   }
  ],
- "events": 554,
- "markets": 2027,
+ "events": 564,
+ "markets": 2071,
  "markets_dropped_by_volume_floor": 3165,
- "day_file": "data/2026/11/2026-11-30T21.jsonl",
+ "day_file": "data/2026/11/2026-11-30T22.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
 }
