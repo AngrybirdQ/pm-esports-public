@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T11:29:38Z",
+ "ts": "2026-12-01T11:50:35Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -153,7 +153,7 @@
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 31,
+   "events_returned": 30,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 27,
+   "events_returned": 28,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -445,15 +445,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: 100 Thieves vs FlyQuest (BO3) - PGL Major Singapore St",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: TheMongolz vs Natus Vincere (BO3) - PGL Major Singapor",
     "closed": false
    },
    {
     "t": "Counter-Strike: Sangal vs Iberian Soul (BO3) - ROG Journey Group B",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Ryvex vs maybe (BO3) - European Pro League Series 11 C",
     "closed": false
    }
   ],
@@ -481,10 +481,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: VARREL vs Dplus (BO3) - VCT Pacific Kickoff: Korea Closed Qu",
-    "closed": true
-   },
-   {
     "t": "Valorant: DRX vs 30 Attack (BO3) - VCT Pacific Kickoff: Korea Closed Q",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: E",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Cloud9 vs QoR (BO3) - VCT Americas Kickoff: North America Qu",
     "closed": false
    }
   ],
@@ -591,10 +591,6 @@
   ],
   "search:PGL": [
    {
-    "t": "Counter-Strike: 100 Thieves vs FlyQuest (BO3) - PGL Major Singapore St",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: TheMongolz vs Natus Vincere (BO3) - PGL Major Singapor",
     "closed": false
    },
@@ -608,6 +604,10 @@
    },
    {
     "t": "Counter-Strike: Vitality vs G2 (BO3) - PGL Major Singapore Stage 3",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
     "closed": false
    }
   ],
@@ -811,11 +811,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: BakS eSports vs Spectre Esports (BO3) - CCT Europe Ser",
+    "t": "Counter-Strike: Nice Try vs Donstu Esports (BO3) - CCT Europe Group St",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Nice Try vs Donstu Esports (BO3) - CCT Europe Group St",
+    "t": "Counter-Strike: BakS eSports vs Spectre Esports (BO3) - CCT Europe Ser",
     "closed": false
    }
   ],
@@ -947,10 +947,6 @@
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: VARREL vs Dplus (BO3) - VCT Pacific Kickoff: Korea Closed Qu",
-    "closed": true
-   },
-   {
     "t": "Valorant: DRX vs 30 Attack (BO3) - VCT Pacific Kickoff: Korea Closed Q",
     "closed": false
    },
@@ -964,6 +960,10 @@
    },
    {
     "t": "Valorant: Fennel vs SCARZ (BO3) - VCT Pacific Kickoff: Japan - Qualifi",
+    "closed": false
+   },
+   {
+    "t": "Valorant: QT DIG∞ vs LFT (BO3) - VCT Pacific Kickoff: Japan - Qualifie",
     "closed": false
    }
   ],
@@ -1035,11 +1035,11 @@
   ],
   "search:MOUZ": [
    {
-    "t": "Counter-Strike: Butterfly vs MOUZ NXT (BO3) - CCT Europe Group Stage",
+    "t": "Counter-Strike: MOUZ vs FUT Esports (BO3) - PGL Major Singapore Stage ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: MOUZ vs FUT Esports (BO3) - PGL Major Singapore Stage ",
+    "t": "Counter-Strike: Butterfly vs MOUZ NXT (BO3) - CCT Europe Group Stage",
     "closed": false
    },
    {
@@ -1189,7 +1189,7 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Qualify to Playoffs",
+    "t": "LoL Offseason: Diable Next Team",
     "closed": false
    }
   ]
@@ -1516,8 +1516,8 @@
   }
  ],
  "events": 556,
- "markets": 2127,
- "markets_dropped_by_volume_floor": 3452,
+ "markets": 2126,
+ "markets_dropped_by_volume_floor": 3431,
  "day_file": "data/2026/12/2026-12-01T11.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
