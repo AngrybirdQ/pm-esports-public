@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T22:52:33Z",
+ "ts": "2026-12-01T23:14:44Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 43,
+   "events_returned": 42,
    "err": null
   },
   {
@@ -195,7 +195,7 @@
   {
    "url": "search:Esports World Cup",
    "ok": true,
-   "events_returned": 46,
+   "events_returned": 45,
    "err": null
   },
   {
@@ -249,7 +249,7 @@
   {
    "url": "search:Stake Ranked",
    "ok": true,
-   "events_returned": 2,
+   "events_returned": 3,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Troll Division vs old blood (BO3) - Esports Pro Circuit  Group",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Hokori vs Red John (BO3) - Esports Pro Circuit  Group B",
     "closed": false
    },
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: Team Yandex vs HULIGANI (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Aurora vs PlayTime (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -454,7 +454,7 @@
    },
    {
     "t": "Counter-Strike: Nice Try vs Donstu Esports (BO3) - CCT Europe Group St",
-    "closed": false
+    "closed": true
    }
   ],
   "search:League of Legends": [
@@ -820,7 +820,7 @@
    },
    {
     "t": "Counter-Strike: Nice Try vs Donstu Esports (BO3) - CCT Europe Group St",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: FORZE Reload vs Lunacy Team (BO3) - CCT Europe Group S",
@@ -908,6 +908,10 @@
    },
    {
     "t": "Dem sweep & US stake in OpenAI or Anthropic by end of 2027?",
+    "closed": false
+   },
+   {
+    "t": "US takes a stake in NVIDIA by...?",
     "closed": false
    }
   ],
@@ -1546,10 +1550,10 @@
    ]
   }
  ],
- "events": 573,
- "markets": 2295,
+ "events": 570,
+ "markets": 2280,
  "markets_dropped_by_volume_floor": 3733,
- "day_file": "data/2026/12/2026-12-01T22.jsonl",
+ "day_file": "data/2026/12/2026-12-01T23.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
