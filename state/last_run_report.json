@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T20:51:14Z",
+ "ts": "2026-12-01T21:12:27Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 42,
+   "events_returned": 43,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -195,7 +195,7 @@
   {
    "url": "search:Esports World Cup",
    "ok": true,
-   "events_returned": 50,
+   "events_returned": 49,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 25,
+   "events_returned": 24,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 18,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -445,11 +445,11 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: aimclub vs maybe (BO3) - CCT Europe Series #15 Group S",
-    "closed": true
+    "t": "Counter-Strike: Sangal vs Iberian Soul (BO3) - ROG Journey Group B",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: Sangal vs Iberian Soul (BO3) - ROG Journey Group B",
+    "t": "Counter-Strike: BakS eSports vs Spectre Esports (BO3) - CCT Europe Ser",
     "closed": false
    },
    {
@@ -481,11 +481,11 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Eternal Fire vs Pcific Esports (BO3) - VCT EMEA Kickoff: Tür",
+    "t": "Valorant: YFP Gaming vs Oafs (BO3) - VCT Americas Kickoff: North Ameri",
     "closed": false
    },
    {
-    "t": "Valorant: YFP Gaming vs Oafs (BO3) - VCT Americas Kickoff: North Ameri",
+    "t": "Valorant: Eternal Fire vs Pcific Esports (BO3) - VCT EMEA Kickoff: Tür",
     "closed": false
    },
    {
@@ -815,15 +815,11 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: aimclub vs maybe (BO3) - CCT Europe Series #15 Group S",
-    "closed": true
-   },
-   {
-    "t": "Counter-Strike: Nice Try vs Donstu Esports (BO3) - CCT Europe Group St",
+    "t": "Counter-Strike: BakS eSports vs Spectre Esports (BO3) - CCT Europe Ser",
     "closed": false
    },
    {
-    "t": "Counter-Strike: BakS eSports vs Spectre Esports (BO3) - CCT Europe Ser",
+    "t": "Counter-Strike: Nice Try vs Donstu Esports (BO3) - CCT Europe Group St",
     "closed": false
    },
    {
@@ -832,6 +828,10 @@
    },
    {
     "t": "Counter-Strike: Johnny Speeds vs BakS eSports (BO3) - CCT Europe Group",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Butterfly vs XMETA (BO3) - CCT Europe Series #15 Group",
     "closed": false
    }
   ],
@@ -1546,10 +1546,10 @@
    ]
   }
  ],
- "events": 576,
- "markets": 2345,
- "markets_dropped_by_volume_floor": 3627,
- "day_file": "data/2026/12/2026-12-01T20.jsonl",
+ "events": 574,
+ "markets": 2338,
+ "markets_dropped_by_volume_floor": 3649,
+ "day_file": "data/2026/12/2026-12-01T21.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
