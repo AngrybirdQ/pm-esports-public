@@ -126,7 +126,9 @@ jobs:
           # snap artifact实测1.13GB; 白名单后≈MB级。相对路径不变(commit合并语义不变)。
           rm -rf /tmp/stage && mkdir -p /tmp/stage
           git status --porcelain -- data state | awk '{print $NF}' | while read -r f; do
-            [ -f "$f" ] && install -Dm644 "$f" "/tmp/stage/$f"
+            # 12-01: [ -f ] && cmd 在 set -e 下文件消失即 rc=1 → while 继承崩
+            # (12-01 08:58起 snap/flow/side 三 job 连环 exit 1 → 无artifact → 断供10h实锤)
+            [ -f "$f" ] && install -Dm644 "$f" "/tmp/stage/$f" || true
           done
           echo "staged: $(find /tmp/stage -type f | wc -l) files, $(du -sh /tmp/stage | cut -f1)"
       - uses: actions/upload-artifact@v4
@@ -167,7 +169,9 @@ jobs:
         run: |
           rm -rf /tmp/stage && mkdir -p /tmp/stage
           git status --porcelain -- data state | awk '{print $NF}' | while read -r f; do
-            [ -f "$f" ] && install -Dm644 "$f" "/tmp/stage/$f"
+            # 12-01: [ -f ] && cmd 在 set -e 下文件消失即 rc=1 → while 继承崩
+            # (12-01 08:58起 snap/flow/side 三 job 连环 exit 1 → 无artifact → 断供10h实锤)
+            [ -f "$f" ] && install -Dm644 "$f" "/tmp/stage/$f" || true
           done
           echo "staged: $(find /tmp/stage -type f | wc -l) files, $(du -sh /tmp/stage | cut -f1)"
       - uses: actions/upload-artifact@v4
@@ -192,7 +196,7 @@ jobs:
         run: |
           rm -rf /tmp/stage && mkdir -p /tmp/stage
           git status --porcelain -- data | awk '{print $NF}' | while read -r f; do
-            [ -f "$f" ] && install -Dm644 "$f" "/tmp/stage/$f"
+            [ -f "$f" ] && install -Dm644 "$f" "/tmp/stage/$f" || true
           done
       - uses: actions/upload-artifact@v4
         with:
