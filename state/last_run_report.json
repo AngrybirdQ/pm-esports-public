@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T13:29:41Z",
+ "ts": "2026-12-01T13:50:42Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -645,23 +645,23 @@
   ],
   "search:DreamLeague": [
    {
+    "t": "Dota 2: DO KONCA vs LEGION (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Amaru Gaming vs Zero Tenacity (BO3) - DreamLeague Division 2 G",
     "closed": false
    },
    {
-    "t": "Dota 2: Natus Vincere vs Yellow Submarine (BO3) - DreamLeague Group St",
+    "t": "Dota 2: Aurora vs PlayTime (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: 1win vs Froglings (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Team Liquid vs CyberHero (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Team Spirit vs Inner Circle (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: PARIVISION vs Team Lynx (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -777,7 +777,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: wnT vs Honvéd (BO1) - ESEA Advanced Europe Regular Sea",
+    "t": "Counter-Strike: TTG Esports vs Falcons Force (BO3) - ESEA Advanced Eur",
     "closed": false
    },
    {
@@ -1107,11 +1107,11 @@
     "closed": false
    },
    {
-    "t": "Will Team Falcons Make a Roster Change by December 31?",
+    "t": "Counter-Strike: TTG Esports vs Falcons Force (BO3) - ESEA Advanced Eur",
     "closed": false
    },
    {
-    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
+    "t": "Will Team Falcons Make a Roster Change by December 31?",
     "closed": false
    }
   ],
@@ -1193,6 +1193,10 @@
     "closed": true
    },
    {
+    "t": "Dota 2: Team Liquid vs CyberHero (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Overwatch: Team Liquid vs Team Solo Mid (BO3) - OCS World Finals Playo",
     "closed": false
    },
@@ -1202,10 +1206,6 @@
    },
    {
     "t": "PGL Major Singapore 2026: Qualify to Stage 3",
-    "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Qualify to Playoffs",
     "closed": false
    }
   ]
@@ -1217,6 +1217,7 @@
   "search:CCT South America",
   "search:Counter-Strike",
   "search:Dota 2",
+  "search:DreamLeague",
   "search:ESEA",
   "search:ESL Challenger",
   "search:ESL Pro League",
@@ -1531,9 +1532,9 @@
    ]
   }
  ],
- "events": 566,
- "markets": 2186,
- "markets_dropped_by_volume_floor": 3417,
+ "events": 569,
+ "markets": 2201,
+ "markets_dropped_by_volume_floor": 3415,
  "day_file": "data/2026/12/2026-12-01T13.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
