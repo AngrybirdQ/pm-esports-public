@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T14:15:04Z",
+ "ts": "2026-12-01T14:29:47Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 28,
+   "events_returned": 27,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 8,
    "err": null
   },
   {
@@ -481,10 +481,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: DRX vs 30 Attack (BO3) - VCT Pacific Kickoff: Korea Closed Q",
-    "closed": true
-   },
-   {
     "t": "Valorant: Nongshim RedForce vs Not Outdone Anywhere (BO3) - VCT Pacifi",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: E",
+    "closed": false
+   },
+   {
+    "t": "Valorant: YFP Gaming vs Oafs (BO3) - VCT Americas Kickoff: North Ameri",
     "closed": false
    }
   ],
@@ -551,6 +551,10 @@
     "closed": false
    },
    {
+    "t": "Kerala Blasters FC vs. Churchill Brothers SC",
+    "closed": false
+   },
+   {
     "t": "Kuwait Kerala Premier League T20: Palakad Patriots vs Blasters Cochin",
     "closed": false
    },
@@ -560,10 +564,6 @@
    },
    {
     "t": "Kerala Blasters FC vs. SC Delhi",
-    "closed": false
-   },
-   {
-    "t": "Kerala Blasters FC vs. Churchill Brothers SC",
     "closed": false
    }
   ],
@@ -815,10 +815,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: Hype Tech vs BASEMENT BOYS (BO3) - CCT Europe Group St",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: ex-ASTRAL vs Leo Team (BO3) - CCT Europe Group Stage",
     "closed": false
    },
@@ -832,6 +828,10 @@
    },
    {
     "t": "Counter-Strike: Nice Try vs Donstu Esports (BO3) - CCT Europe Group St",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: FORZE Reload vs Lunacy Team (BO3) - CCT Europe Group S",
     "closed": false
    }
   ],
@@ -963,10 +963,6 @@
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: DRX vs 30 Attack (BO3) - VCT Pacific Kickoff: Korea Closed Q",
-    "closed": true
-   },
-   {
     "t": "Valorant: Nongshim RedForce vs Not Outdone Anywhere (BO3) - VCT Pacifi",
     "closed": false
    },
@@ -980,6 +976,10 @@
    },
    {
     "t": "Valorant: Fennel vs SCARZ (BO3) - VCT Pacific Kickoff: Japan - Qualifi",
+    "closed": false
+   },
+   {
+    "t": "Valorant: QT DIG∞ vs LFT (BO3) - VCT Pacific Kickoff: Japan - Qualifie",
     "closed": false
    }
   ],
@@ -1099,11 +1099,11 @@
     "closed": false
    },
    {
-    "t": "Denver Pioneers vs. Air Force Falcons",
+    "t": "Counter-Strike: Team Falcons vs 100 Thieves (BO3) - PGL Major Singapor",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Team Falcons vs 100 Thieves (BO3) - PGL Major Singapor",
+    "t": "Denver Pioneers vs. Air Force Falcons",
     "closed": false
    },
    {
@@ -1531,9 +1531,9 @@
    ]
   }
  ],
- "events": 567,
- "markets": 2174,
- "markets_dropped_by_volume_floor": 3414,
+ "events": 568,
+ "markets": 2181,
+ "markets_dropped_by_volume_floor": 3409,
  "day_file": "data/2026/12/2026-12-01T14.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
