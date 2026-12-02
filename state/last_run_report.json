@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T22:16:50Z",
+ "ts": "2026-12-02T22:30:07Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 35,
+   "events_returned": 33,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 4,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 19,
+   "events_returned": 18,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -419,19 +419,19 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Natus Vincere vs Yellow Submarine (BO3) - DreamLeague Group St",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Team Liquid vs CyberHero (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: PARIVISION vs Team Lynx (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
     "t": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - Esports Pro Circuit  Gro",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: 4ikibamboni vs Team Synapse (BO3) - Esports Pro Circuit  Group",
+    "closed": false
+   },
+   {
+    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
     "closed": false
    }
   ],
@@ -649,19 +649,15 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Natus Vincere vs Yellow Submarine (BO3) - DreamLeague Group St",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Team Liquid vs CyberHero (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: PARIVISION vs Team Lynx (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
     "t": "Dota 2: Amaru Gaming vs Zero Tenacity (BO3) - DreamLeague Division 2 G",
+    "closed": false
+   },
+   {
+    "t": "DreamLeague Season 30: Winner",
     "closed": false
    }
   ],
@@ -1147,10 +1143,6 @@
   ],
   "search:Natus Vincere": [
    {
-    "t": "Dota 2: Natus Vincere vs Yellow Submarine (BO3) - DreamLeague Group St",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Sta",
     "closed": false
    },
@@ -1164,6 +1156,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Qualify to Playoffs",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Teams to Go 0-3 in Stage 3",
     "closed": false
    }
   ],
@@ -1213,10 +1209,6 @@
   ],
   "search:Liquid": [
    {
-    "t": "Dota 2: Team Liquid vs CyberHero (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Overwatch: T1 vs Team Liquid (BO5) - OCS World Finals Playoffs",
     "closed": false
    },
@@ -1230,6 +1222,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Qualify to Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ]
@@ -1554,9 +1550,9 @@
    ]
   }
  ],
- "events": 570,
- "markets": 2304,
- "markets_dropped_by_volume_floor": 3618,
+ "events": 569,
+ "markets": 2312,
+ "markets_dropped_by_volume_floor": 3612,
  "day_file": "data/2026/12/2026-12-02T22.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
