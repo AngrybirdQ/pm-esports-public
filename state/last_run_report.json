@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T16:45:36Z",
+ "ts": "2026-12-02T16:58:51Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 40,
    "err": null
   },
   {
@@ -153,7 +153,7 @@
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 33,
+   "events_returned": 32,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -419,10 +419,6 @@
     "closed": false
    },
    {
-    "t": "Dota 2: LGD Gaming vs Team Resilience (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: OG vs Team Tidebound (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Team Spirit vs Inner Circle (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -449,11 +449,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Aurora Gaming vs 1WIN (BO3) - PGL Major Singapore Stag",
+    "t": "Counter-Strike: Johnny Speeds vs BakS eSports (BO3) - CCT Europe Group",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Johnny Speeds vs BakS eSports (BO3) - CCT Europe Group",
+    "t": "Counter-Strike: Envy vs Nexus (BO3) - ROG Journey Group C",
     "closed": false
    }
   ],
@@ -481,10 +481,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: DetonatioN FocusMe vs Murash (BO3) - VCT Pacific Kickoff: Ja",
-    "closed": false
-   },
-   {
     "t": "Valorant: Eternal Fire vs Pcific Esports (BO3) - VCT EMEA Kickoff: Tür",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: Leones vs Fuego (BO3) - VCT Americas Kickoff: LATAM North - ",
+    "closed": false
+   },
+   {
+    "t": "Valorant: YFP Gaming vs Cloud9 (BO3) - VCT Americas Kickoff: North Ame",
     "closed": false
    }
   ],
@@ -595,10 +595,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Aurora Gaming vs 1WIN (BO3) - PGL Major Singapore Stag",
-    "closed": false
-   },
-   {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
@@ -608,6 +604,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: MVP",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Team Falcons vs 1WIN (BO3) - PGL Major Singapore Stage",
     "closed": false
    }
   ],
@@ -949,15 +949,15 @@
   ],
   "search:VCT Americas": [
    {
+    "t": "Valorant: Shopify Rebellion Black vs Wildcard (BO3) - VCT Americas Kic",
+    "closed": false
+   },
+   {
     "t": "Valorant: Leones vs Fuego (BO3) - VCT Americas Kickoff: LATAM North - ",
     "closed": false
    },
    {
     "t": "Valorant: YFP Gaming vs Cloud9 (BO3) - VCT Americas Kickoff: North Ame",
-    "closed": false
-   },
-   {
-    "t": "Valorant: Shopify Rebellion Black vs Wildcard (BO3) - VCT Americas Kic",
     "closed": false
    },
    {
@@ -970,10 +970,6 @@
    }
   ],
   "search:VCT Pacific": [
-   {
-    "t": "Valorant: DetonatioN FocusMe vs Murash (BO3) - VCT Pacific Kickoff: Ja",
-    "closed": false
-   },
    {
     "t": "Valorant: QT DIG∞ vs LFT (BO3) - VCT Pacific Kickoff: Japan - Qualifie",
     "closed": false
@@ -988,6 +984,10 @@
    },
    {
     "t": "Valorant: REJECT vs Murash (BO3) - VCT Pacific Kickoff: Japan - Qualif",
+    "closed": false
+   },
+   {
+    "t": "Valorant: 雨のち晴れ vs DetonatioN FocusMe (BO3) - VCT Pacific Kickoff: Jap",
     "closed": false
    }
   ],
@@ -1554,8 +1554,8 @@
    ]
   }
  ],
- "events": 568,
- "markets": 2310,
+ "events": 566,
+ "markets": 2304,
  "markets_dropped_by_volume_floor": 3628,
  "day_file": "data/2026/12/2026-12-02T16.jsonl",
  "retention_removed_files": 121,
