@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T19:08:00Z",
+ "ts": "2026-12-02T19:24:37Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -117,7 +117,7 @@
   {
    "url": "search:League of Legends",
    "ok": true,
-   "events_returned": 45,
+   "events_returned": 46,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -482,7 +482,7 @@
   "search:Valorant": [
    {
     "t": "Valorant: Eternal Fire vs Pcific Esports (BO3) - VCT EMEA Kickoff: Tür",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: Galatasaray Esports vs Fire Flux Esports (BO3) - VCT EMEA Ki",
@@ -657,11 +657,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Team Spirit vs Inner Circle (BO3) - DreamLeague Group Stage",
-    "closed": true
+    "t": "Dota 2: Natus Vincere vs Yellow Submarine (BO3) - DreamLeague Group St",
+    "closed": false
    },
    {
-    "t": "Dota 2: Natus Vincere vs Yellow Submarine (BO3) - DreamLeague Group St",
+    "t": "Dota 2: Team Liquid vs CyberHero (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -773,15 +773,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: PARTIZAN vs Spirit Academy Green (BO3) - ESEA Advanced",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: SINQU vs Al Ahli (BO3) - ESEA Advanced Europe Playoffs",
     "closed": false
    },
    {
-    "t": "Counter-Strike: eSuba vs B8 Academy (BO3) - ESEA Advanced Europe Playo",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: PARTIZAN vs Spirit Academy Green (BO3) - ESEA Advanced",
+    "t": "Counter-Strike: ZOTIX vs BANGARANGA (BO3) - ESEA Advanced Europe Playo",
     "closed": false
    }
   ],
@@ -1554,9 +1554,9 @@
    ]
   }
  ],
- "events": 572,
- "markets": 2328,
- "markets_dropped_by_volume_floor": 3619,
+ "events": 571,
+ "markets": 2315,
+ "markets_dropped_by_volume_floor": 3636,
  "day_file": "data/2026/12/2026-12-02T19.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
