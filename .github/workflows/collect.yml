@@ -307,6 +307,14 @@ jobs:
             echo "nothing new"
           else
             git commit -m "data: $(date -u '+%Y-%m-%dT%H:%M:%SZ')"
-            git pull --rebase --autostash origin main || true
+            # 12-02: rebase撞并发写手(resolve/pin-sweep每5分钟推)冲突率陡增,
+            # 冲突后rebase挂起+push空转"up-to-date"=commit静默丢失(12-01天级断供实锤:
+            # data/2026/12目录从未落repo)。恢复链: abort→reset --soft保留commit内容→重提交。
+            if ! git pull --rebase --autostash origin main; then
+              git rebase --abort 2>/dev/null || true
+              git fetch origin main
+              git reset --soft origin/main
+              git commit -m "data: $(date -u '+%Y-%m-%dT%H:%M:%SZ') rebase-conflict-recovered"
+            fi
             git push origin HEAD:main || echo "push race - next run retries"
           fi
