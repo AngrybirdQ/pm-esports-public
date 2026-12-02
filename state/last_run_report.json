@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T02:25:09Z",
+ "ts": "2026-12-02T02:45:11Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 23,
+   "events_returned": 22,
    "err": null
   },
   {
@@ -445,15 +445,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: BakS eSports vs Spectre Esports (BO3) - CCT Europe Ser",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: FURIA vs NIP (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
     "t": "Counter-Strike: Vitality vs G2 (BO3) - PGL Major Singapore Stage 3",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Team Falcons vs 100 Thieves (BO3) - PGL Major Singapor",
     "closed": false
    }
   ],
@@ -482,7 +482,7 @@
   "search:Valorant": [
    {
     "t": "Valorant: YFP Gaming vs Oafs (BO3) - VCT Americas Kickoff: North Ameri",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: Shopify Rebellion Black vs counterfeit (BO3) - VCT Americas ",
@@ -607,7 +607,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Spirit vs Astralis (BO3) - PGL Major Singapore Stage 3",
+    "t": "Counter-Strike: MOUZ vs FUT Esports (BO3) - PGL Major Singapore Stage ",
     "closed": false
    }
   ],
@@ -815,10 +815,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: BakS eSports vs Spectre Esports (BO3) - CCT Europe Ser",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: FORZE Reload vs Lunacy Team (BO3) - CCT Europe Group S",
     "closed": false
    },
@@ -832,6 +828,10 @@
    },
    {
     "t": "Counter-Strike: maybe vs Phantom (BO3) - CCT Europe Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Leo Team vs Lunacy Team (BO3) - CCT Europe Series #15 ",
     "closed": false
    }
   ],
@@ -950,7 +950,7 @@
   "search:VCT Americas": [
    {
     "t": "Valorant: YFP Gaming vs Oafs (BO3) - VCT Americas Kickoff: North Ameri",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: Shopify Rebellion Black vs counterfeit (BO3) - VCT Americas ",
@@ -1107,11 +1107,11 @@
     "closed": false
    },
    {
-    "t": "Lions vs. Falcons",
+    "t": "Denver Pioneers vs. Air Force Falcons",
     "closed": false
    },
    {
-    "t": "Denver Pioneers vs. Air Force Falcons",
+    "t": "Lions vs. Falcons",
     "closed": false
    },
    {
@@ -1554,9 +1554,9 @@
    ]
   }
  ],
- "events": 574,
- "markets": 2244,
- "markets_dropped_by_volume_floor": 3738,
+ "events": 572,
+ "markets": 2252,
+ "markets_dropped_by_volume_floor": 3734,
  "day_file": "data/2026/12/2026-12-02T02.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
