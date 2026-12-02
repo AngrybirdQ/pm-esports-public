@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T17:12:19Z",
+ "ts": "2026-12-02T18:13:20Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -117,7 +117,7 @@
   {
    "url": "search:League of Legends",
    "ok": true,
-   "events_returned": 43,
+   "events_returned": 44,
    "err": null
   },
   {
@@ -153,7 +153,7 @@
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 32,
+   "events_returned": 31,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 32,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 43,
    "err": null
   },
   {
@@ -327,7 +327,7 @@
   {
    "url": "search:FURIA",
    "ok": true,
-   "events_returned": 20,
+   "events_returned": 19,
    "err": null
   },
   {
@@ -339,7 +339,7 @@
   {
    "url": "search:G2",
    "ok": true,
-   "events_returned": 32,
+   "events_returned": 33,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Xtreme Gaming vs Team Nemesis (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -433,6 +429,10 @@
    {
     "t": "Dota 2: Team Spirit vs Inner Circle (BO3) - DreamLeague Group Stage",
     "closed": false
+   },
+   {
+    "t": "Dota 2: old blood vs Legends Gaming (BO3) - Esports Pro Circuit  Group",
+    "closed": false
    }
   ],
   "search:Counter-Strike": [
@@ -445,7 +445,7 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: FURIA vs NIP (BO3) - PGL Major Singapore Stage 3",
+    "t": "Counter-Strike: Envy vs Nexus (BO3) - ROG Journey Group C",
     "closed": false
    },
    {
@@ -453,7 +453,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Envy vs Nexus (BO3) - ROG Journey Group C",
+    "t": "Counter-Strike: MOUZ vs 100 Thieves (BO3) - PGL Major Singapore Stage ",
     "closed": false
    }
   ],
@@ -467,15 +467,15 @@
     "closed": false
    },
    {
+    "t": "Will Caedrel Reach Challenger Before the End of the Year?",
+    "closed": false
+   },
+   {
     "t": "LoL: Project Conquerors vs Galions Sharks (BO5) - Nexus League Playoff",
     "closed": false
    },
    {
     "t": "LoL: Lille Esport vs Galions Sharks (BO1) - Nexus League Regular Seaso",
-    "closed": false
-   },
-   {
-    "t": "LoL: Karmine Corp Blue Stars vs Project Conquerors (BO5) - Nexus Leagu",
     "closed": false
    }
   ],
@@ -489,11 +489,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: Team Envy vs counterfeit (BO3) - VCT Americas Kickoff: North",
+    "t": "Valorant: YFP Gaming vs Cloud9 (BO3) - VCT Americas Kickoff: North Ame",
     "closed": false
    },
    {
-    "t": "Valorant: YFP Gaming vs Cloud9 (BO3) - VCT Americas Kickoff: North Ame",
+    "t": "Valorant: Team Envy vs counterfeit (BO3) - VCT Americas Kickoff: North",
     "closed": false
    },
    {
@@ -591,10 +591,6 @@
   ],
   "search:PGL": [
    {
-    "t": "Counter-Strike: FURIA vs NIP (BO3) - PGL Major Singapore Stage 3",
-    "closed": false
-   },
-   {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
@@ -603,11 +599,15 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: MVP",
+    "t": "Counter-Strike: Spirit vs Nemiga (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
     "t": "Counter-Strike: Team Falcons vs 1WIN (BO3) - PGL Major Singapore Stage",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: MVP",
     "closed": false
    }
   ],
@@ -645,10 +645,6 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: Xtreme Gaming vs Team Nemesis (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: Team Spirit vs Inner Circle (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Natus Vincere vs Yellow Submarine (BO3) - DreamLeague Group St",
     "closed": false
    }
   ],
@@ -747,10 +747,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Fortress vs MASONIC (BO3) - European Pro League Series",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: XI Esport vs Sangal ALTERS (BO3) - European Pro League",
     "closed": false
    },
@@ -761,11 +757,19 @@
    {
     "t": "Counter-Strike: AaB Esport vs BIG Academy (BO3) - European Pro League ",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: Imperial Academy vs ReThink (BO3) - European Pro Leagu",
+    "closed": false
    }
   ],
   "search:ESEA": [
    {
     "t": "Counter-Strike: TTG Esports vs Falcons Force (BO3) - ESEA Advanced Eur",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Fortress vs Vitality Academy (BO3) - ESEA Advanced Eur",
     "closed": false
    },
    {
@@ -779,10 +783,6 @@
    {
     "t": "Counter-Strike: eSuba vs B8 Academy (BO3) - ESEA Advanced Europe Playo",
     "closed": false
-   },
-   {
-    "t": "Counter-Strike: ZOTIX vs BANGARANGA (BO3) - ESEA Advanced Europe Playo",
-    "closed": false
    }
   ],
   "search:Elisa Open Suomi": [
@@ -792,10 +792,6 @@
    }
   ],
   "search:United21": [
-   {
-    "t": "Counter-Strike: STATE vs NAVI Junior (BO3) - United21 Group D",
-    "closed": false
-   },
    {
     "t": "Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group B",
     "closed": false
@@ -810,6 +806,10 @@
    },
    {
     "t": "Counter-Strike: Young Ninjas vs Fire Flux Esports (BO3) - United21 Pla",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Passion Academy vs LPH Gaming (BO3) - United21 Group A",
     "closed": false
    }
   ],
@@ -949,11 +949,11 @@
   ],
   "search:VCT Americas": [
    {
-    "t": "Valorant: Team Envy vs counterfeit (BO3) - VCT Americas Kickoff: North",
+    "t": "Valorant: YFP Gaming vs Cloud9 (BO3) - VCT Americas Kickoff: North Ame",
     "closed": false
    },
    {
-    "t": "Valorant: YFP Gaming vs Cloud9 (BO3) - VCT Americas Kickoff: North Ame",
+    "t": "Valorant: Team Envy vs counterfeit (BO3) - VCT Americas Kickoff: North",
     "closed": false
    },
    {
@@ -1045,11 +1045,11 @@
     "closed": false
    },
    {
-    "t": "Will Team Vitality Make a Roster Change by December 31?",
+    "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
+    "t": "Will Team Vitality Make a Roster Change by December 31?",
     "closed": false
    },
    {
@@ -1125,10 +1125,6 @@
   ],
   "search:FURIA": [
    {
-    "t": "Counter-Strike: FURIA vs NIP (BO3) - PGL Major Singapore Stage 3",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Sta",
     "closed": false
    },
@@ -1142,6 +1138,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Qualify to Playoffs",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Teams to Go 3-0 in Stage 3",
     "closed": false
    }
   ],
@@ -1181,11 +1181,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 Ares vs ENRAGE (BO3) - ESEA Advanced Europe Playoff",
+    "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    },
    {
-    "t": "Will G2 Esports Make a Roster Change by December 31?",
+    "t": "Counter-Strike: G2 Ares vs ENRAGE (BO3) - ESEA Advanced Europe Playoff",
     "closed": false
    }
   ],
@@ -1203,11 +1203,11 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Teams to Go 0-3 in Stage 3",
+    "t": "PGL Major Singapore 2026: Teams to Go 3-0 in Stage 3",
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Teams to Go 3-0 in Stage 3",
+    "t": "PGL Major Singapore 2026: Teams to Go 0-3 in Stage 3",
     "closed": false
    }
   ],
@@ -1554,10 +1554,10 @@
    ]
   }
  ],
- "events": 565,
- "markets": 2297,
- "markets_dropped_by_volume_floor": 3627,
- "day_file": "data/2026/12/2026-12-02T17.jsonl",
+ "events": 571,
+ "markets": 2333,
+ "markets_dropped_by_volume_floor": 3624,
+ "day_file": "data/2026/12/2026-12-02T18.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
 }
