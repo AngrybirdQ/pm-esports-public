@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T20:24:47Z",
+ "ts": "2026-12-02T20:38:12Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 19,
+   "events_returned": 18,
    "err": null
   },
   {
@@ -419,10 +419,6 @@
     "closed": false
    },
    {
-    "t": "Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Aurora vs PlayTime (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: Team Liquid vs CyberHero (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: PARIVISION vs Team Lynx (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -649,10 +649,6 @@
     "closed": false
    },
    {
-    "t": "Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Aurora vs PlayTime (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: Team Liquid vs CyberHero (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: PARIVISION vs Team Lynx (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -823,15 +823,15 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: maybe vs Phantom (BO3) - CCT Europe Group Stage",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    },
    {
     "t": "Counter-Strike: Favbet vs Oxuji Esports (BO3) - CCT Europe Series 1 Gr",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Clair Obscur vs Julie&cie (BO3) - CCT Europe Closed Qu",
     "closed": false
    }
   ],
@@ -1555,7 +1555,7 @@
   }
  ],
  "events": 573,
- "markets": 2332,
+ "markets": 2326,
  "markets_dropped_by_volume_floor": 3627,
  "day_file": "data/2026/12/2026-12-02T20.jsonl",
  "retention_removed_files": 121,
