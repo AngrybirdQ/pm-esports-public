@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T15:43:36Z",
+ "ts": "2026-12-02T15:56:52Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -153,7 +153,7 @@
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 27,
+   "events_returned": 33,
    "err": null
   },
   {
@@ -327,19 +327,19 @@
   {
    "url": "search:FURIA",
    "ok": true,
-   "events_returned": 19,
+   "events_returned": 20,
    "err": null
   },
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 19,
    "err": null
   },
   {
    "url": "search:G2",
    "ok": true,
-   "events_returned": 31,
+   "events_returned": 32,
    "err": null
   },
   {
@@ -467,25 +467,21 @@
     "closed": false
    },
    {
-    "t": "Will Caedrel Reach Challenger Before the End of the Year?",
-    "closed": false
-   },
-   {
     "t": "LoL: Project Conquerors vs Galions Sharks (BO5) - Nexus League Playoff",
     "closed": false
    },
    {
     "t": "LoL: Lille Esport vs Galions Sharks (BO1) - Nexus League Regular Seaso",
     "closed": false
+   },
+   {
+    "t": "LoL: Karmine Corp Blue Stars vs Project Conquerors (BO5) - Nexus Leagu",
+    "closed": false
    }
   ],
   "search:Valorant": [
    {
     "t": "Valorant: DetonatioN FocusMe vs Murash (BO3) - VCT Pacific Kickoff: Ja",
-    "closed": false
-   },
-   {
-    "t": "Valorant: Dplus vs 30 Attack (BO3) - VCT Pacific Kickoff: Korea Closed",
     "closed": false
    },
    {
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: Leones vs Fuego (BO3) - VCT Americas Kickoff: LATAM North - ",
+    "closed": false
+   },
+   {
+    "t": "Valorant: YFP Gaming vs Cloud9 (BO3) - VCT Americas Kickoff: North Ame",
     "closed": false
    }
   ],
@@ -519,7 +519,7 @@
     "closed": false
    },
    {
-    "t": "NBA: 2027 Eastern Conference Champion",
+    "t": "NBA: 2026-27 Rookie of the Year",
     "closed": false
    }
   ],
@@ -976,7 +976,7 @@
    },
    {
     "t": "Valorant: Dplus vs 30 Attack (BO3) - VCT Pacific Kickoff: Korea Closed",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: QT DIG∞ vs LFT (BO3) - VCT Pacific Kickoff: Japan - Qualifie",
@@ -1111,21 +1111,25 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: Team Falcons vs 1WIN (BO3) - PGL Major Singapore Stage",
+    "closed": false
+   },
+   {
     "t": "Bowling Green Falcons vs. Kent State Golden Flashes",
     "closed": false
    },
    {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
-   },
-   {
-    "t": "Pro Football: Falcons 2026 Win Total",
-    "closed": false
    }
   ],
   "search:FURIA": [
    {
     "t": "Counter-Strike: FURIA vs NIP (BO3) - PGL Major Singapore Stage 3",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Sta",
     "closed": false
    },
    {
@@ -1139,15 +1143,15 @@
    {
     "t": "PGL Major Singapore 2026: Qualify to Playoffs",
     "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Teams to Go 0-3 in Stage 3",
-    "closed": false
    }
   ],
   "search:Natus Vincere": [
    {
     "t": "Dota 2: Natus Vincere vs Yellow Submarine (BO3) - DreamLeague Group St",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Sta",
     "closed": false
    },
    {
@@ -1161,15 +1165,15 @@
    {
     "t": "PGL Major Singapore 2026: Qualify to Playoffs",
     "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Teams to Go 0-3 in Stage 3",
-    "closed": false
    }
   ],
   "search:G2": [
    {
     "t": "Counter-Strike: 33 vs G2 Ares (BO3) - ESL Challenger League Europe Cup",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: FUT Esports vs G2 (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
@@ -1182,10 +1186,6 @@
    },
    {
     "t": "Will G2 Esports Make a Roster Change by December 31?",
-    "closed": false
-   },
-   {
-    "t": "LoL: G2 Esports vs Movistar KOI (BO1) - Red Bull League of Its Own Gro",
     "closed": false
    }
   ],
@@ -1554,9 +1554,9 @@
    ]
   }
  ],
- "events": 565,
- "markets": 2274,
- "markets_dropped_by_volume_floor": 3655,
+ "events": 568,
+ "markets": 2317,
+ "markets_dropped_by_volume_floor": 3626,
  "day_file": "data/2026/12/2026-12-02T15.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
