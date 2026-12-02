@@ -125,7 +125,10 @@ jobs:
           # 11-16瘦身: 只打包本轮touched文件。原path: data+state=整月目录,
           # snap artifact实测1.13GB; 白名单后≈MB级。相对路径不变(commit合并语义不变)。
           rm -rf /tmp/stage && mkdir -p /tmp/stage
-          git status --porcelain -- data state | awk '{print $NF}' | while read -r f; do
+          # 12-02第二根因: porcelain把未跟踪新目录折叠成'?? dir/'单行, awk $NF取到目录路径
+# → [ -f ]失败||true吞掉 → 12月day文件从未进artifact/commit(本机复现实锤)。
+# -uall强制逐文件列出。
+          git status --porcelain -uall -- data state | awk '{print $NF}' | while read -r f; do
             # 12-01: [ -f ] && cmd 在 set -e 下文件消失即 rc=1 → while 继承崩
             # (12-01 08:58起 snap/flow/side 三 job 连环 exit 1 → 无artifact → 断供10h实锤)
             [ -f "$f" ] && install -Dm644 "$f" "/tmp/stage/$f" || true
@@ -168,7 +171,10 @@ jobs:
       - name: stage touched files (11-16瘦身, 含download来的snap件=union)
         run: |
           rm -rf /tmp/stage && mkdir -p /tmp/stage
-          git status --porcelain -- data state | awk '{print $NF}' | while read -r f; do
+          # 12-02第二根因: porcelain把未跟踪新目录折叠成'?? dir/'单行, awk $NF取到目录路径
+# → [ -f ]失败||true吞掉 → 12月day文件从未进artifact/commit(本机复现实锤)。
+# -uall强制逐文件列出。
+          git status --porcelain -uall -- data state | awk '{print $NF}' | while read -r f; do
             # 12-01: [ -f ] && cmd 在 set -e 下文件消失即 rc=1 → while 继承崩
             # (12-01 08:58起 snap/flow/side 三 job 连环 exit 1 → 无artifact → 断供10h实锤)
             [ -f "$f" ] && install -Dm644 "$f" "/tmp/stage/$f" || true
@@ -195,7 +201,7 @@ jobs:
       - name: stage touched files (11-16瘦身)
         run: |
           rm -rf /tmp/stage && mkdir -p /tmp/stage
-          git status --porcelain -- data | awk '{print $NF}' | while read -r f; do
+          git status --porcelain -uall -- data | awk '{print $NF}' | while read -r f; do
             [ -f "$f" ] && install -Dm644 "$f" "/tmp/stage/$f" || true
           done
       - uses: actions/upload-artifact@v4
