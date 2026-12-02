@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T23:09:59Z",
+ "ts": "2026-12-02T23:24:39Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 3,
    "err": null
   },
   {
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 22,
+   "events_returned": 21,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 27,
+   "events_returned": 26,
    "err": null
   },
   {
@@ -569,6 +569,10 @@
   ],
   "search:ESL Challenger": [
    {
+    "t": "Counter-Strike: magic vs SAW Youngsters (BO3) - ESL Challenger League ",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: MEIA NOITE vs BESTIA (BO3) - ESL Challenger League Sou",
     "closed": false
    },
@@ -582,10 +586,6 @@
    },
    {
     "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger ",
     "closed": false
    }
   ],
@@ -647,10 +647,6 @@
    {
     "t": "Dota 2: Aurora vs PlayTime (BO3) - DreamLeague Group Stage",
     "closed": false
-   },
-   {
-    "t": "Dota 2: PARIVISION vs Team Lynx (BO3) - DreamLeague Group Stage",
-    "closed": true
    },
    {
     "t": "Dota 2: Amaru Gaming vs Zero Tenacity (BO3) - DreamLeague Division 2 G",
@@ -765,10 +761,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Fortress vs Vitality Academy (BO3) - ESEA Advanced Eur",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: SINQU vs Al Ahli (BO3) - ESEA Advanced Europe Playoffs",
     "closed": false
    },
@@ -778,6 +770,10 @@
    },
    {
     "t": "Counter-Strike: eSuba vs B8 Academy (BO3) - ESEA Advanced Europe Playo",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: PARTIZAN vs Spirit Academy Green (BO3) - ESEA Advanced",
     "closed": false
    }
   ],
@@ -815,8 +811,8 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Leo Team vs Lunacy Team (BO3) - CCT Europe Series #15 ",
-    "closed": true
+    "t": "Counter-Strike: Lunacy Team vs Drama eSports (BO3) - CCT Europe Series",
+    "closed": false
    },
    {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
@@ -1011,6 +1007,10 @@
   ],
   "search:ESL Pro League": [
    {
+    "t": "Counter-Strike: magic vs SAW Youngsters (BO3) - ESL Challenger League ",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: MEIA NOITE vs BESTIA (BO3) - ESL Challenger League Sou",
     "closed": false
    },
@@ -1025,10 +1025,6 @@
    {
     "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
     "closed": false
-   },
-   {
-    "t": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger ",
-    "closed": false
    }
   ],
   "search:Vitality": [
@@ -1038,7 +1034,7 @@
    },
    {
     "t": "Counter-Strike: Fortress vs Vitality Academy (BO3) - ESEA Advanced Eur",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
@@ -1550,8 +1546,8 @@
    ]
   }
  ],
- "events": 575,
- "markets": 2321,
+ "events": 574,
+ "markets": 2316,
  "markets_dropped_by_volume_floor": 3605,
  "day_file": "data/2026/12/2026-12-02T23.jsonl",
  "retention_removed_files": 121,
