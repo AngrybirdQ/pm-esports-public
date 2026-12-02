@@ -13,9 +13,9 @@ permissions:
   contents: write
   actions: read
 
-# [10-21绞杀链修复] KV通道*/5 dispatch × cancel-in-progress=true = 10-20以来
-# 100个run里98个被中途绞杀, commit job几乎从不执行(=日~460min黑窗根因)。
-# 改false+decide自跳过: 活跃管线在场时新run快速空转退出, 不再互杀。
+          # [10-21绞杀链修复] KV通道*/5 dispatch × cancel-in-progress=true = 10-20以来
+          # 100个run里98个被中途绞杀, commit job几乎从不执行(=日~460min黑窗根因)。
+          # 改false+decide自跳过: 活跃管线在场时新run快速空转退出, 不再互杀。
 concurrency:
   group: collect-esports-v2
   cancel-in-progress: false
@@ -126,8 +126,8 @@ jobs:
           # snap artifact实测1.13GB; 白名单后≈MB级。相对路径不变(commit合并语义不变)。
           rm -rf /tmp/stage && mkdir -p /tmp/stage
           # 12-02第二根因: porcelain把未跟踪新目录折叠成'?? dir/'单行, awk $NF取到目录路径
-# → [ -f ]失败||true吞掉 → 12月day文件从未进artifact/commit(本机复现实锤)。
-# -uall强制逐文件列出。
+          # → [ -f ]失败||true吞掉 → 12月day文件从未进artifact/commit(复现实锤)。
+          # -uall强制逐文件列出。
           git status --porcelain -uall -- data state | awk '{print $NF}' | while read -r f; do
             # 12-01: [ -f ] && cmd 在 set -e 下文件消失即 rc=1 → while 继承崩
             # (12-01 08:58起 snap/flow/side 三 job 连环 exit 1 → 无artifact → 断供10h实锤)
@@ -172,8 +172,8 @@ jobs:
         run: |
           rm -rf /tmp/stage && mkdir -p /tmp/stage
           # 12-02第二根因: porcelain把未跟踪新目录折叠成'?? dir/'单行, awk $NF取到目录路径
-# → [ -f ]失败||true吞掉 → 12月day文件从未进artifact/commit(本机复现实锤)。
-# -uall强制逐文件列出。
+          # → [ -f ]失败||true吞掉 → 12月day文件从未进artifact/commit(复现实锤)。
+          # -uall强制逐文件列出。
           git status --porcelain -uall -- data state | awk '{print $NF}' | while read -r f; do
             # 12-01: [ -f ] && cmd 在 set -e 下文件消失即 rc=1 → while 继承崩
             # (12-01 08:58起 snap/flow/side 三 job 连环 exit 1 → 无artifact → 断供10h实锤)
