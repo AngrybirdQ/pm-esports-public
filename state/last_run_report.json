@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T21:52:53Z",
+ "ts": "2026-12-02T22:04:37Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 19,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: 1win vs Froglings (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Aurora vs PlayTime (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: PARIVISION vs Team Lynx (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - Esports Pro Circuit  Gro",
     "closed": false
    }
   ],
@@ -573,11 +573,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: DENDELE CS vs BTH (BO3) - ESL Challenger League South ",
+    "t": "Counter-Strike: PRIVATE vs MOUZ NXT (BO3) - ESL Challenger League Euro",
     "closed": false
    },
    {
-    "t": "Counter-Strike: PRIVATE vs MOUZ NXT (BO3) - ESL Challenger League Euro",
+    "t": "Counter-Strike: DENDELE CS vs BTH (BO3) - ESL Challenger League South ",
     "closed": false
    },
    {
@@ -645,10 +645,6 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: 1win vs Froglings (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Aurora vs PlayTime (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: PARIVISION vs Team Lynx (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Amaru Gaming vs Zero Tenacity (BO3) - DreamLeague Division 2 G",
     "closed": false
    }
   ],
@@ -1019,11 +1019,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: DENDELE CS vs BTH (BO3) - ESL Challenger League South ",
+    "t": "Counter-Strike: PRIVATE vs MOUZ NXT (BO3) - ESL Challenger League Euro",
     "closed": false
    },
    {
-    "t": "Counter-Strike: PRIVATE vs MOUZ NXT (BO3) - ESL Challenger League Euro",
+    "t": "Counter-Strike: DENDELE CS vs BTH (BO3) - ESL Challenger League South ",
     "closed": false
    },
    {
@@ -1554,10 +1554,10 @@
    ]
   }
  ],
- "events": 570,
- "markets": 2306,
+ "events": 571,
+ "markets": 2329,
  "markets_dropped_by_volume_floor": 3620,
- "day_file": "data/2026/12/2026-12-02T21.jsonl",
+ "day_file": "data/2026/12/2026-12-02T22.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
 }
