@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T15:56:52Z",
+ "ts": "2026-12-02T16:09:55Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 8,
    "err": null
   },
   {
@@ -424,7 +424,7 @@
    },
    {
     "t": "Dota 2: Team Yandex vs HULIGANI (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage",
@@ -654,7 +654,7 @@
    },
    {
     "t": "Dota 2: Team Yandex vs HULIGANI (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage",
@@ -823,11 +823,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Butterfly vs MOUZ NXT (BO3) - CCT Europe Group Stage",
+    "t": "Counter-Strike: maybe vs Phantom (BO3) - CCT Europe Group Stage",
     "closed": false
    },
    {
-    "t": "Counter-Strike: maybe vs Phantom (BO3) - CCT Europe Group Stage",
+    "t": "Counter-Strike: Butterfly vs MOUZ NXT (BO3) - CCT Europe Group Stage",
     "closed": false
    },
    {
@@ -975,10 +975,6 @@
     "closed": false
    },
    {
-    "t": "Valorant: Dplus vs 30 Attack (BO3) - VCT Pacific Kickoff: Korea Closed",
-    "closed": true
-   },
-   {
     "t": "Valorant: QT DIG∞ vs LFT (BO3) - VCT Pacific Kickoff: Japan - Qualifie",
     "closed": false
    },
@@ -988,6 +984,10 @@
    },
    {
     "t": "Valorant: Not Outdone Anywhere vs 30 Attack (BO3) - VCT Pacific Kickof",
+    "closed": false
+   },
+   {
+    "t": "Valorant: REJECT vs Murash (BO3) - VCT Pacific Kickoff: Japan - Qualif",
     "closed": false
    }
   ],
@@ -1554,10 +1554,10 @@
    ]
   }
  ],
- "events": 568,
- "markets": 2317,
- "markets_dropped_by_volume_floor": 3626,
- "day_file": "data/2026/12/2026-12-02T15.jsonl",
+ "events": 567,
+ "markets": 2301,
+ "markets_dropped_by_volume_floor": 3630,
+ "day_file": "data/2026/12/2026-12-02T16.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
 }
