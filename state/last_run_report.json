@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T21:41:16Z",
+ "ts": "2026-12-02T21:52:53Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 35,
+   "events_returned": 36,
    "err": null
   },
   {
@@ -416,7 +416,7 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: 1win vs Froglings (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Aurora vs PlayTime (BO3) - DreamLeague Group Stage",
@@ -577,15 +577,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: PRIVATE vs MOUZ NXT (BO3) - ESL Challenger League Euro",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger ",
     "closed": false
    },
    {
     "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Kodex Esports vs regain (BO3) - ESL Challenger League ",
     "closed": false
    }
   ],
@@ -646,7 +646,7 @@
   "search:DreamLeague": [
    {
     "t": "Dota 2: 1win vs Froglings (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Aurora vs PlayTime (BO3) - DreamLeague Group Stage",
@@ -793,6 +793,10 @@
   ],
   "search:United21": [
    {
+    "t": "Counter-Strike: Fire Flux Esports vs Passion Academy (BO3) - United21 ",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group B",
     "closed": false
    },
@@ -806,10 +810,6 @@
    },
    {
     "t": "Counter-Strike: Young Ninjas vs Fire Flux Esports (BO3) - United21 Pla",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Passion Academy vs LPH Gaming (BO3) - United21 Group A",
     "closed": false
    }
   ],
@@ -1023,15 +1023,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: PRIVATE vs MOUZ NXT (BO3) - ESL Challenger League Euro",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger ",
     "closed": false
    },
    {
     "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Kodex Esports vs regain (BO3) - ESL Challenger League ",
     "closed": false
    }
   ],
@@ -1554,9 +1554,9 @@
    ]
   }
  ],
- "events": 572,
- "markets": 2312,
- "markets_dropped_by_volume_floor": 3621,
+ "events": 570,
+ "markets": 2306,
+ "markets_dropped_by_volume_floor": 3620,
  "day_file": "data/2026/12/2026-12-02T21.jsonl",
  "retention_removed_files": 121,
  "status": "ok"
