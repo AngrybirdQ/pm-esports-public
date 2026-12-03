@@ -2,8 +2,8 @@
  {
   "name": "pinnacle_api",
   "ok": false,
-  "ms": 208,
-  "err": "HTTPError: HTTP Error 404: Not Found"
+  "ms": 125,
+  "err": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons"
  },
  {
   "name": "pinnacle_guest_odds",
@@ -14,52 +14,51 @@
  {
   "name": "pinnacle_guest_matchups",
   "ok": false,
-  "ms": 60,
+  "ms": 64,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
  },
  {
   "name": "theoddsapi",
   "ok": false,
-  "ms": 190,
+  "ms": 163,
   "err": "HTTPError: HTTP Error 401: Unauthorized"
  },
  {
   "name": "sofascore_esports",
   "ok": false,
-  "ms": 107,
+  "ms": 118,
   "err": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "name": "bet365_home",
   "ok": false,
-  "ms": 109,
+  "ms": 145,
   "err": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "name": "marathonbet",
-  "ok": true,
-  "code": 200,
-  "ms": 263,
-  "head": "<!DOCTYPE html><html class=\"u-large-scrollbar u-theme-light\" lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-s"
+  "ok": false,
+  "ms": 314,
+  "err": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons"
  },
  {
   "name": "ggbench",
   "ok": false,
-  "ms": 444,
+  "ms": 491,
   "err": "HTTPError: HTTP Error 404: Not Found"
  },
  {
   "name": "polymarket_gamma",
   "ok": true,
   "code": 200,
-  "ms": 71,
+  "ms": 205,
   "head": "[{\"id\":\"2890\",\"ticker\":\"nba-will-the-mavericks-beat-the-grizzlies-by-more-than-5pt5-points-in-their-december-4-matchup\",\"slug\":\"nba-will-the-mavericks-beat-the-"
  },
  {
   "name": "kalshi",
   "ok": true,
   "code": 200,
-  "ms": 103,
-  "head": "{\"cursor\":\"CgwIuNbD2AYQiMmmsgESMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNjZJV0pTVE9OM0g0NFJRMlotNkdHVEVDR1JU\",\"markets\":[{\"allowed_leg_misses\":0,\"can_close_early\":true,\""
+  "ms": 156,
+  "head": "{\"cursor\":\"CgwI19zD2AYQoOq2tgESMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNjRCRktMTUpON09ISlpDWlEtSkQ3VFRLUTNa\",\"markets\":[{\"allowed_leg_misses\":0,\"can_close_early\":true,\""
  }
 ]
