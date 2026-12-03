@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T22:14:45Z",
+ "ts": "2026-12-03T22:28:11Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 32,
+   "events_returned": 31,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -433,6 +429,10 @@
    {
     "t": "Dota 2: Team Yandex vs PlayTime (BO3) - DreamLeague Group Stage",
     "closed": false
+   },
+   {
+    "t": "Dota 2: Hokori vs old blood (BO3) - Esports Pro Circuit  Group B",
+    "closed": false
    }
   ],
   "search:Counter-Strike": [
@@ -445,15 +445,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: LAG Gaming vs Detonate (BO3) - CROSSFIRE Playoffs",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
     "t": "Counter-Strike: SAW Youngsters vs WRAITH PCIFIC (BO3) - ESL Challenger",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: maybe vs Spectre Esports (BO3) - CCT Europe Series #15",
     "closed": false
    }
   ],
@@ -569,15 +569,15 @@
   ],
   "search:ESL Challenger": [
    {
+    "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: SAW Youngsters vs WRAITH PCIFIC (BO3) - ESL Challenger",
     "closed": false
    },
    {
     "t": "Counter-Strike: magic vs Johnny Speeds (BO3) - ESL Challenger League E",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
     "closed": false
    },
    {
@@ -645,10 +645,6 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: Team Yandex vs PlayTime (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Amaru Gaming vs Zero Tenacity (BO3) - DreamLeague Division 2 G",
     "closed": false
    }
   ],
@@ -733,11 +733,11 @@
     "closed": false
    },
    {
-    "t": "ICC Cricket World Cup Qualifiers Playoff: Nepal vs Italy",
+    "t": "ICC Cricket World Cup Qualifiers Playoff: Namibia vs Uganda",
     "closed": false
    },
    {
-    "t": "ICC Cricket World Cup Qualifiers Playoff: Namibia vs Uganda",
+    "t": "ICC Cricket World Cup Qualifiers Playoff: Nepal vs Italy",
     "closed": false
    }
   ],
@@ -1015,15 +1015,15 @@
   ],
   "search:ESL Pro League": [
    {
+    "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: SAW Youngsters vs WRAITH PCIFIC (BO3) - ESL Challenger",
     "closed": false
    },
    {
     "t": "Counter-Strike: magic vs Johnny Speeds (BO3) - ESL Challenger League E",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
     "closed": false
    },
    {
@@ -1213,10 +1213,6 @@
   ],
   "search:Liquid": [
    {
-    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Overwatch: Team Liquid vs VARREL (BO3) - OCS World Finals Playoffs",
     "closed": false
    },
@@ -1230,6 +1226,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Qualify to Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ]
@@ -1555,7 +1555,7 @@
   }
  ],
  "events": 585,
- "markets": 2426,
+ "markets": 2427,
  "markets_dropped_by_volume_floor": 3669,
  "day_file": "data/2026/12/2026-12-03T22.jsonl",
  "retention_removed_files": 116,
