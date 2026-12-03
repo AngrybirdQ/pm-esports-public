@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T21:29:59Z",
+ "ts": "2026-12-03T21:40:55Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 34,
+   "events_returned": 33,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 35,
+   "events_returned": 36,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 8,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 37,
+   "events_returned": 36,
    "err": null
   },
   {
@@ -485,10 +485,6 @@
     "closed": false
    },
    {
-    "t": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: E",
-    "closed": true
-   },
-   {
     "t": "Valorant: Cloud9 vs Shopify Rebellion Black (BO3) - VCT Americas Kicko",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: Pcific Esports vs Fire Flux Esports (BO3) - VCT EMEA Kickoff",
+    "closed": true
+   },
+   {
+    "t": "Valorant: counterfeit vs Oafs (BO3) - VCT Americas Kickoff: North Amer",
     "closed": false
    }
   ],
@@ -569,23 +569,23 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: magic vs Johnny Speeds (BO3) - ESL Challenger League E",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: SAW Youngsters vs WRAITH PCIFIC (BO3) - ESL Challenger",
     "closed": false
    },
    {
-    "t": "Counter-Strike: MEIA NOITE vs BESTIA (BO3) - ESL Challenger League Sou",
-    "closed": true
+    "t": "Counter-Strike: magic vs Johnny Speeds (BO3) - ESL Challenger League E",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
+    "closed": false
    },
    {
     "t": "Counter-Strike: 33 vs Infinite (BO3) - ESL Challenger League Europe Cu",
     "closed": false
    },
    {
-    "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
+    "t": "Counter-Strike: MOUZ NXT vs Lavked (BO3) - ESL Challenger League Europ",
     "closed": false
    }
   ],
@@ -975,11 +975,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: REJECT vs Murash (BO3) - VCT Pacific Kickoff: Japan - Qualif",
+    "t": "Valorant: OverPowered Youths vs FREE RR (BO3) - VCT Pacific Kickoff: T",
     "closed": false
    },
    {
-    "t": "Valorant: OverPowered Youths vs FREE RR (BO3) - VCT Pacific Kickoff: T",
+    "t": "Valorant: REJECT vs Murash (BO3) - VCT Pacific Kickoff: Japan - Qualif",
     "closed": false
    },
    {
@@ -1027,11 +1027,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: MEIA NOITE vs BESTIA (BO3) - ESL Challenger League Sou",
-    "closed": true
+    "t": "Counter-Strike: 33 vs Infinite (BO3) - ESL Challenger League Europe Cu",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: 33 vs Infinite (BO3) - ESL Challenger League Europe Cu",
+    "t": "Counter-Strike: MOUZ NXT vs Lavked (BO3) - ESL Challenger League Europ",
     "closed": false
    }
   ],
@@ -1243,7 +1243,6 @@
   "search:Dota 2",
   "search:ESEA",
   "search:ESL Challenger",
-  "search:ESL Pro League",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1555,8 +1554,8 @@
    ]
   }
  ],
- "events": 578,
- "markets": 2376,
+ "events": 577,
+ "markets": 2371,
  "markets_dropped_by_volume_floor": 3672,
  "day_file": "data/2026/12/2026-12-03T21.jsonl",
  "retention_removed_files": 116,
