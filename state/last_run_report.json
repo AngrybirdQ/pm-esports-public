@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T19:22:52Z",
+ "ts": "2026-12-03T19:35:47Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 24,
+   "events_returned": 23,
    "err": null
   },
   {
@@ -339,7 +339,7 @@
   {
    "url": "search:G2",
    "ok": true,
-   "events_returned": 38,
+   "events_returned": 37,
    "err": null
   },
   {
@@ -463,11 +463,11 @@
     "closed": false
    },
    {
-    "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
+    "t": "LoL: T1 vs Karmine Corp (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    },
    {
-    "t": "LoL: T1 vs Karmine Corp (BO1) - Red Bull League of Its Own Group Stage",
+    "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    },
    {
@@ -490,7 +490,7 @@
    },
    {
     "t": "Valorant: Eternal Fire vs Galatasaray Esports (BO3) - VCT EMEA Kickoff",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: Pcific Esports vs Fire Flux Esports (BO3) - VCT EMEA Kickoff",
@@ -595,19 +595,19 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: MOUZ vs Nemiga (BO3) - PGL Major Singapore Stage 3",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: FUT Esports vs Spirit (BO3) - PGL Major Singapore Stag",
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
+    "t": "Counter-Strike: MOUZ vs Nemiga (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
     "t": "Counter-Strike: FURIA vs THE ONE (BO3) - PGL Major Singapore Stage 3",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    }
   ],
@@ -823,15 +823,15 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Lunacy Team vs Drama eSports (BO3) - CCT Europe Series",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: ex-ASTRAL vs Spectre Esports (BO3) - CCT Europe Group ",
     "closed": false
    },
    {
     "t": "Counter-Strike: Butterfly vs Lunacy Team (BO3) - CCT Europe Group Stag",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Hype Tech vs Johnny Speeds (BO3) - CCT Europe Group St",
     "closed": false
    }
   ],
@@ -953,11 +953,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: NEXT  vs Mafiosos (BO3) - VCT Americas Kickoff: Brazil Quali",
+    "t": "Valorant: 9z Team vs University War (BO3) - VCT Americas Kickoff: LATA",
     "closed": false
    },
    {
-    "t": "Valorant: 9z Team vs University War (BO3) - VCT Americas Kickoff: LATA",
+    "t": "Valorant: NEXT  vs Mafiosos (BO3) - VCT Americas Kickoff: Brazil Quali",
     "closed": false
    },
    {
@@ -1169,10 +1169,6 @@
   ],
   "search:G2": [
    {
-    "t": "Counter-Strike: 33 vs G2 Ares (BO3) - ESL Challenger League Europe Cup",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
@@ -1186,6 +1182,10 @@
    },
    {
     "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
+    "closed": false
+   },
+   {
+    "t": "LoL: G2 Esports vs Movistar KOI (BO1) - Red Bull League of Its Own Gro",
     "closed": false
    }
   ],
@@ -1554,9 +1554,9 @@
    ]
   }
  ],
- "events": 586,
- "markets": 2496,
- "markets_dropped_by_volume_floor": 3618,
+ "events": 585,
+ "markets": 2494,
+ "markets_dropped_by_volume_floor": 3625,
  "day_file": "data/2026/12/2026-12-03T19.jsonl",
  "retention_removed_files": 116,
  "status": "ok"
