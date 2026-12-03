@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T19:47:57Z",
+ "ts": "2026-12-03T19:59:11Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 37,
+   "events_returned": 36,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: OG vs DO KONCA (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Natus Vincere vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: Aurora vs HULIGANI (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -493,11 +493,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: counterfeit vs Oafs (BO3) - VCT Americas Kickoff: North Amer",
+    "t": "Valorant: UCAM Esports Club vs Barça eSports (BO3) - VCT EMEA Kickoff:",
     "closed": false
    },
    {
-    "t": "Valorant: UCAM Esports Club vs Barça eSports (BO3) - VCT EMEA Kickoff:",
+    "t": "Valorant: counterfeit vs Oafs (BO3) - VCT Americas Kickoff: North Amer",
     "closed": false
    }
   ],
@@ -585,7 +585,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Not A Squad Esports vs THE GRIT (BO3) - ESL Challenger",
+    "t": "Counter-Strike: PRIVATE vs Inner Circle Academy (BO3) - ESL Challenger",
     "closed": false
    }
   ],
@@ -599,7 +599,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: MOUZ vs Nemiga (BO3) - PGL Major Singapore Stage 3",
+    "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
@@ -607,7 +607,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
+    "t": "Counter-Strike: MOUZ vs Nemiga (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    }
   ],
@@ -645,10 +645,6 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: OG vs DO KONCA (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Natus Vincere vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: Aurora vs HULIGANI (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -1031,7 +1031,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Not A Squad Esports vs THE GRIT (BO3) - ESL Challenger",
+    "t": "Counter-Strike: PRIVATE vs Inner Circle Academy (BO3) - ESL Challenger",
     "closed": false
    }
   ],
@@ -1045,11 +1045,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
+    "t": "LoL: Vitality Rising Bees vs SK Gaming Avarosa (BO5) - Nova Series Pla",
     "closed": false
    },
    {
-    "t": "LoL: Vitality Rising Bees vs SK Gaming Avarosa (BO5) - Nova Series Pla",
+    "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
     "closed": false
    },
    {
@@ -1104,7 +1104,7 @@
   "search:Falcons": [
    {
     "t": "Bowling Green Falcons vs. UNCW Seahawks (W)",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Team Falcons vs NIP (BO3) - PGL Major Singapore Stage ",
@@ -1554,9 +1554,9 @@
    ]
   }
  ],
- "events": 583,
- "markets": 2436,
- "markets_dropped_by_volume_floor": 3635,
+ "events": 580,
+ "markets": 2430,
+ "markets_dropped_by_volume_floor": 3637,
  "day_file": "data/2026/12/2026-12-03T19.jsonl",
  "retention_removed_files": 116,
  "status": "ok"
