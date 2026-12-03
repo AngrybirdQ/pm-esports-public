@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T04:23:35Z",
+ "ts": "2026-12-03T04:36:33Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -279,7 +279,7 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -415,6 +415,10 @@
  "search_samples": {
   "search:Dota 2": [
    {
+    "t": "Dota 2: Team Spirit vs Team Nemesis (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Natus Vincere vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -428,10 +432,6 @@
    },
    {
     "t": "Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Team Synapse vs V (BO3) - Esports Pro Circuit  Group A",
     "closed": false
    }
   ],
@@ -481,10 +481,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: YFP Gaming vs Cloud9 (BO3) - VCT Americas Kickoff: North Ame",
-    "closed": false
-   },
-   {
     "t": "Valorant: Shopify Rebellion Black vs Wildcard (BO3) - VCT Americas Kic",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: Eternal Fire vs Galatasaray Esports (BO3) - VCT EMEA Kickoff",
+    "closed": false
+   },
+   {
+    "t": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualif",
     "closed": false
    }
   ],
@@ -645,6 +645,10 @@
   ],
   "search:DreamLeague": [
    {
+    "t": "Dota 2: Team Spirit vs Team Nemesis (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Natus Vincere vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -658,10 +662,6 @@
    },
    {
     "t": "Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -949,10 +949,6 @@
   ],
   "search:VCT Americas": [
    {
-    "t": "Valorant: YFP Gaming vs Cloud9 (BO3) - VCT Americas Kickoff: North Ame",
-    "closed": false
-   },
-   {
     "t": "Valorant: Shopify Rebellion Black vs Wildcard (BO3) - VCT Americas Kic",
     "closed": false
    },
@@ -966,6 +962,10 @@
    },
    {
     "t": "Valorant: Elevate vs 2GAME Esports (BO3) - VCT Americas Kickoff: Brazi",
+    "closed": false
+   },
+   {
+    "t": "Valorant: 9z Team vs University War (BO3) - VCT Americas Kickoff: LATA",
     "closed": false
    }
   ],
@@ -987,7 +987,7 @@
     "closed": false
    },
    {
-    "t": "Valorant: Fennel vs SCARZ (BO3) - VCT Pacific Kickoff: Japan - Qualifi",
+    "t": "Valorant: Salamander vs Theodore (BO3) - VCT Pacific Kickoff: Thailand",
     "closed": false
    }
   ],
@@ -1554,9 +1554,9 @@
    ]
   }
  ],
- "events": 582,
- "markets": 2370,
- "markets_dropped_by_volume_floor": 3617,
+ "events": 581,
+ "markets": 2375,
+ "markets_dropped_by_volume_floor": 3614,
  "day_file": "data/2026/12/2026-12-03T04.jsonl",
  "retention_removed_files": 116,
  "status": "ok"
