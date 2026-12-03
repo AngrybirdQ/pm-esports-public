@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T18:57:22Z",
+ "ts": "2026-12-03T19:10:17Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 18,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 45,
+   "events_returned": 43,
    "err": null
   },
   {
@@ -446,7 +446,7 @@
    },
    {
     "t": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: LAG Gaming vs Detonate (BO3) - CROSSFIRE Playoffs",
@@ -578,11 +578,11 @@
    },
    {
     "t": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC (BO3) - ESL Challenger ",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: magic vs SAW Youngsters (BO3) - ESL Challenger League ",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger ",
@@ -592,7 +592,7 @@
   "search:PGL": [
    {
     "t": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "PGL Major Singapore 2026: Winner",
@@ -1023,16 +1023,16 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC (BO3) - ESL Challenger ",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: magic vs SAW Youngsters (BO3) - ESL Challenger League ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger ",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: magic vs Johnny Speeds (BO3) - ESL Challenger League E",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Acend vs Balkan Outlaws (BO3) - ESL Challenger League ",
+    "closed": true
    }
   ],
   "search:Vitality": [
@@ -1554,10 +1554,10 @@
    ]
   }
  ],
- "events": 591,
- "markets": 2506,
- "markets_dropped_by_volume_floor": 3622,
- "day_file": "data/2026/12/2026-12-03T18.jsonl",
+ "events": 589,
+ "markets": 2496,
+ "markets_dropped_by_volume_floor": 3624,
+ "day_file": "data/2026/12/2026-12-03T19.jsonl",
  "retention_removed_files": 116,
  "status": "ok"
 }
