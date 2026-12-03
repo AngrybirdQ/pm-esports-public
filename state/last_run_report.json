@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T16:59:42Z",
+ "ts": "2026-12-03T17:14:42Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,13 +147,13 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 43,
+   "events_returned": 44,
    "err": null
   },
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 30,
+   "events_returned": 32,
    "err": null
   },
   {
@@ -195,7 +195,7 @@
   {
    "url": "search:Esports World Cup",
    "ok": true,
-   "events_returned": 47,
+   "events_returned": 50,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 43,
+   "events_returned": 46,
    "err": null
   },
   {
@@ -423,16 +423,16 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Xtreme Gaming vs Inner Circle (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: GamerLegion vs Team Lynx (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: PARIVISION vs RISE (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Xtreme Gaming vs Inner Circle (BO3) - DreamLeague Group Stage",
     "closed": false
+   },
+   {
+    "t": "Dota 2: PARIVISION vs RISE (BO3) - DreamLeague Group Stage",
+    "closed": true
    }
   ],
   "search:Counter-Strike": [
@@ -585,7 +585,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger ",
+    "t": "Counter-Strike: MEIA NOITE vs BESTIA (BO3) - ESL Challenger League Sou",
     "closed": false
    }
   ],
@@ -653,16 +653,16 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Xtreme Gaming vs Inner Circle (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: GamerLegion vs Team Lynx (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: PARIVISION vs RISE (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Xtreme Gaming vs Inner Circle (BO3) - DreamLeague Group Stage",
     "closed": false
+   },
+   {
+    "t": "Dota 2: PARIVISION vs RISE (BO3) - DreamLeague Group Stage",
+    "closed": true
    }
   ],
   "search:LCK": [
@@ -823,11 +823,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: ex-RUSTEC vs Leo Team (BO3) - CCT Europe Group Stage",
+    "t": "Counter-Strike: maybe vs Spectre Esports (BO3) - CCT Europe Series #15",
     "closed": false
    },
    {
-    "t": "Counter-Strike: maybe vs Spectre Esports (BO3) - CCT Europe Series #15",
+    "t": "Counter-Strike: ex-RUSTEC vs Leo Team (BO3) - CCT Europe Group Stage",
     "closed": false
    },
    {
@@ -961,11 +961,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: Leones vs Fuego (BO3) - VCT Americas Kickoff: LATAM North - ",
+    "t": "Valorant: 9z Team vs University War (BO3) - VCT Americas Kickoff: LATA",
     "closed": false
    },
    {
-    "t": "Valorant: 9z Team vs University War (BO3) - VCT Americas Kickoff: LATA",
+    "t": "Valorant: Leones vs Fuego (BO3) - VCT Americas Kickoff: LATAM North - ",
     "closed": false
    },
    {
@@ -1035,17 +1035,17 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger ",
+    "t": "Counter-Strike: MEIA NOITE vs BESTIA (BO3) - ESL Challenger League Sou",
     "closed": false
    }
   ],
   "search:Vitality": [
    {
-    "t": "Will Team Vitality Make a Roster Change by December 31?",
+    "t": "Counter-Strike: Natus Vincere vs Vitality (BO3) - PGL Major Singapore ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Natus Vincere vs Vitality (BO3) - PGL Major Singapore ",
+    "t": "Will Team Vitality Make a Roster Change by December 31?",
     "closed": false
    },
    {
@@ -1247,6 +1247,7 @@
   "search:Dota 2",
   "search:ESEA",
   "search:ESL Challenger",
+  "search:ESL Pro League",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1558,10 +1559,10 @@
    ]
   }
  ],
- "events": 590,
- "markets": 2482,
- "markets_dropped_by_volume_floor": 3843,
- "day_file": "data/2026/12/2026-12-03T16.jsonl",
+ "events": 599,
+ "markets": 2503,
+ "markets_dropped_by_volume_floor": 3833,
+ "day_file": "data/2026/12/2026-12-03T17.jsonl",
  "retention_removed_files": 116,
  "status": "ok"
 }
