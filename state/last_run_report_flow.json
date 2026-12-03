@@ -1,35 +1,47 @@
 {
- "ts": "2026-12-03T05:13:43Z",
+ "ts": "2026-12-03T05:27:32Z",
  "sources": [],
  "errors": [
-  "API-DEPRECATED 6 urls: 404 https://clob.polymarket.com/book?token_id=49820213171414932091301987578234022390223929672669992186967103618528"
+  "API-DEPRECATED 16 urls: 404 https://clob.polymarket.com/book?token_id=76435909894344867335950690166169622497402767517281588147696177956107"
  ],
  "stage": "flow",
- "markets": 2391,
+ "markets": 2395,
  "trades_markets_queried": 270,
  "trades_watchlist_markets": 584,
  "trades_collected": 1479,
- "anomalies_detected": 85,
- "anomalies_new": 85,
+ "anomalies_detected": 88,
+ "anomalies_new": 84,
  "history_debug": [],
  "history_conditions_new": 0,
  "books_errors": [
-  "4982021317: HTTP 404 (api deprecated)",
-  "1042738246: HTTP 404 (api deprecated)",
-  "7904247745: HTTP 404 (api deprecated)",
-  "4106312198: HTTP 404 (api deprecated)",
-  "5841760133: HTTP 404 (api deprecated)",
-  "9981462824: HTTP 404 (api deprecated)"
+  "7643590989: HTTP 404 (api deprecated)",
+  "1846682822: HTTP 404 (api deprecated)",
+  "5104569077: HTTP 404 (api deprecated)",
+  "7948084158: HTTP 404 (api deprecated)",
+  "1076208790: HTTP 404 (api deprecated)",
+  "4777338424: HTTP 404 (api deprecated)",
+  "8032141805: HTTP 404 (api deprecated)",
+  "4283414830: HTTP 404 (api deprecated)",
+  "3123051483: HTTP 404 (api deprecated)",
+  "9660987715: HTTP 404 (api deprecated)",
+  "9731683503: HTTP 404 (api deprecated)",
+  "9427686900: HTTP 404 (api deprecated)",
+  "1072726221: HTTP 404 (api deprecated)",
+  "1064481381: HTTP 404 (api deprecated)",
+  "6994117306: HTTP 404 (api deprecated)",
+  "3443196536: HTTP 404 (api deprecated)"
  ],
- "books_markets": 598,
- "books_rows": 1116,
+ "books_markets": 600,
+ "books_rows": 1120,
  "status": "ok",
  "api_deprecated": [
-  "404 https://clob.polymarket.com/book?token_id=49820213171414932091301987578234022390223929672669992186967103618528",
-  "404 https://clob.polymarket.com/book?token_id=10427382460642249111641269553326476091312991119659420759901894496914",
-  "404 https://clob.polymarket.com/book?token_id=79042477454052329179364710807987811663426721669366531426243030559197",
-  "404 https://clob.polymarket.com/book?token_id=41063121982282751587532887209642744253104537475969223012170649949260",
-  "404 https://clob.polymarket.com/book?token_id=58417601339205723348603033190226138258345275955306236939986820222783",
-  "404 https://clob.polymarket.com/book?token_id=99814628249057089758357853192350552039409679041225665117867459399422"
+  "404 https://clob.polymarket.com/book?token_id=76435909894344867335950690166169622497402767517281588147696177956107",
+  "404 https://clob.polymarket.com/book?token_id=18466828225449364287892377276659957423591889992309906254125355683451",
+  "404 https://clob.polymarket.com/book?token_id=51045690771282892167068431152712113602397590004834934853924006282764",
+  "404 https://clob.polymarket.com/book?token_id=79480841587509127922467227088263677017056699736557996461645720021640",
+  "404 https://clob.polymarket.com/book?token_id=10762087904916786366079591314512893156153275759842024716042998043937",
+  "404 https://clob.polymarket.com/book?token_id=47773384249818826418339351163951933650877859854689985615800303434605",
+  "404 https://clob.polymarket.com/book?token_id=80321418055457588546106585713482363097694977922432080013513150388919",
+  "404 https://clob.polymarket.com/book?token_id=42834148306771894702876173336820583329193967412550609426062655108611"
  ]
 }
