@@ -1,19 +1,21 @@
 {
- "ts": "2026-12-03T15:23:14Z",
+ "ts": "2026-12-03T15:36:58Z",
  "sources": [],
- "errors": [],
+ "errors": [
+  "API-DEPRECATED 2 urls: 404 https://clob.polymarket.com/book?token_id=19771273382943805323764445930340782872490195827744633429369113194228"
+ ],
  "stage": "flow",
- "markets": 2421,
+ "markets": 2398,
  "trades_markets_queried": 270,
  "trades_watchlist_markets": 559,
- "trades_collected": 3418,
- "anomalies_detected": 2,
- "anomalies_new": 2,
+ "trades_collected": 3896,
+ "anomalies_detected": 1,
+ "anomalies_new": 1,
  "history_debug": [
   {
    "cid": "0x01249a89",
-   "pts": 1,
-   "variant": "interval=all&fidelity=1000"
+   "pts": 0,
+   "variant": "none"
   },
   {
    "cid": "0x01b81ad2",
@@ -22,37 +24,45 @@
   },
   {
    "cid": "0x01aede72",
-   "pts": 1,
-   "variant": "interval=all&fidelity=1000"
+   "pts": 0,
+   "variant": "none"
   },
   {
    "cid": "0x015ed691",
-   "pts": 1,
-   "variant": "interval=all&fidelity=1000"
+   "pts": 0,
+   "variant": "none"
   },
   {
    "cid": "0x01a58da0",
-   "pts": 1,
-   "variant": "interval=all&fidelity=1000"
+   "pts": 0,
+   "variant": "none"
   },
   {
    "cid": "0x01b9b565",
-   "pts": 1,
-   "variant": "interval=all&fidelity=1000"
+   "pts": 0,
+   "variant": "none"
   },
   {
    "cid": "0x015b3f47",
-   "pts": 1,
-   "variant": "interval=all&fidelity=1000"
+   "pts": 0,
+   "variant": "none"
   },
   {
    "cid": "0x01901aeb",
-   "pts": 1,
-   "variant": "interval=all&fidelity=1000"
+   "pts": 0,
+   "variant": "none"
   }
  ],
- "history_conditions_new": 10,
+ "history_conditions_new": 0,
+ "books_errors": [
+  "1977127338: HTTP 404 (api deprecated)",
+  "1013262242: HTTP 404 (api deprecated)"
+ ],
  "books_markets": 576,
- "books_rows": 928,
- "status": "ok"
+ "books_rows": 884,
+ "status": "ok",
+ "api_deprecated": [
+  "404 https://clob.polymarket.com/book?token_id=19771273382943805323764445930340782872490195827744633429369113194228",
+  "404 https://clob.polymarket.com/book?token_id=10132622422940365706555382474171621405243553691311595388121515374082"
+ ]
 }
