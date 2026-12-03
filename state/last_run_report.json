@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T18:45:04Z",
+ "ts": "2026-12-03T18:57:22Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 47,
+   "events_returned": 45,
    "err": null
   },
   {
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 33,
+   "events_returned": 32,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 47,
+   "events_returned": 45,
    "err": null
   },
   {
@@ -309,7 +309,7 @@
   {
    "url": "search:MOUZ",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -569,8 +569,8 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: Infinite vs VELQOR (BO3) - ESL Challenger League Europ",
-    "closed": true
+    "t": "Counter-Strike: MEIA NOITE vs BESTIA (BO3) - ESL Challenger League Sou",
+    "closed": false
    },
    {
     "t": "Counter-Strike: 33 vs G2 Ares (BO3) - ESL Challenger League Europe Cup",
@@ -585,7 +585,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: MEIA NOITE vs BESTIA (BO3) - ESL Challenger League Sou",
+    "t": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger ",
     "closed": false
    }
   ],
@@ -743,10 +743,6 @@
   ],
   "search:European Pro League": [
    {
-    "t": "Counter-Strike: Donstu Esports vs Ryvex (BO3) - European Pro League Se",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: ABT Esports vs Spirit Academy Green (BO3) - European P",
     "closed": false
    },
@@ -760,6 +756,10 @@
    },
    {
     "t": "Counter-Strike: Imperial Academy vs AaB Esport (BO3) - European Pro Le",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: AaB Esport vs BIG Academy (BO3) - European Pro League ",
     "closed": false
    }
   ],
@@ -1015,10 +1015,6 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: Infinite vs VELQOR (BO3) - ESL Challenger League Europ",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: MEIA NOITE vs BESTIA (BO3) - ESL Challenger League Sou",
     "closed": false
    },
@@ -1032,6 +1028,10 @@
    },
    {
     "t": "Counter-Strike: magic vs SAW Youngsters (BO3) - ESL Challenger League ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger ",
     "closed": false
    }
   ],
@@ -1063,10 +1063,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: PRIVATE vs MOUZ NXT (BO3) - ESL Challenger League Euro",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: MOUZ NXT vs Lavked (BO3) - ESL Challenger League Europ",
     "closed": false
    },
@@ -1076,6 +1072,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Winner",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Qualify to Playoffs",
     "closed": false
    }
   ],
@@ -1554,9 +1554,9 @@
    ]
   }
  ],
- "events": 593,
- "markets": 2503,
- "markets_dropped_by_volume_floor": 3621,
+ "events": 591,
+ "markets": 2506,
+ "markets_dropped_by_volume_floor": 3622,
  "day_file": "data/2026/12/2026-12-03T18.jsonl",
  "retention_removed_files": 116,
  "status": "ok"
