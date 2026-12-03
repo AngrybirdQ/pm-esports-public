@@ -1,27 +1,58 @@
 {
- "ts": "2026-12-03T13:42:43Z",
+ "ts": "2026-12-03T15:23:14Z",
  "sources": [],
- "errors": [
-  "API-DEPRECATED 2 urls: 404 https://clob.polymarket.com/book?token_id=85394610391152476056496399165624608084584793773019853051279230044263"
- ],
+ "errors": [],
  "stage": "flow",
- "markets": 2341,
+ "markets": 2421,
  "trades_markets_queried": 270,
- "trades_watchlist_markets": 570,
- "trades_collected": 2887,
- "anomalies_detected": 8,
- "anomalies_new": 8,
- "history_debug": [],
- "history_conditions_new": 0,
- "books_errors": [
-  "8539461039: HTTP 404 (api deprecated)",
-  "5390231457: HTTP 404 (api deprecated)"
+ "trades_watchlist_markets": 559,
+ "trades_collected": 3418,
+ "anomalies_detected": 2,
+ "anomalies_new": 2,
+ "history_debug": [
+  {
+   "cid": "0x01249a89",
+   "pts": 1,
+   "variant": "interval=all&fidelity=1000"
+  },
+  {
+   "cid": "0x01b81ad2",
+   "pts": 0,
+   "variant": "none"
+  },
+  {
+   "cid": "0x01aede72",
+   "pts": 1,
+   "variant": "interval=all&fidelity=1000"
+  },
+  {
+   "cid": "0x015ed691",
+   "pts": 1,
+   "variant": "interval=all&fidelity=1000"
+  },
+  {
+   "cid": "0x01a58da0",
+   "pts": 1,
+   "variant": "interval=all&fidelity=1000"
+  },
+  {
+   "cid": "0x01b9b565",
+   "pts": 1,
+   "variant": "interval=all&fidelity=1000"
+  },
+  {
+   "cid": "0x015b3f47",
+   "pts": 1,
+   "variant": "interval=all&fidelity=1000"
+  },
+  {
+   "cid": "0x01901aeb",
+   "pts": 1,
+   "variant": "interval=all&fidelity=1000"
+  }
  ],
- "books_markets": 675,
- "books_rows": 1056,
- "status": "ok",
- "api_deprecated": [
-  "404 https://clob.polymarket.com/book?token_id=85394610391152476056496399165624608084584793773019853051279230044263",
-  "404 https://clob.polymarket.com/book?token_id=53902314579156201130884814205222611642516915638269091552086514346583"
- ]
+ "history_conditions_new": 10,
+ "books_markets": 576,
+ "books_rows": 928,
+ "status": "ok"
 }
