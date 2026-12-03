@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T16:44:44Z",
+ "ts": "2026-12-03T16:59:42Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -153,7 +153,7 @@
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 31,
+   "events_returned": 30,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -303,7 +303,7 @@
   {
    "url": "search:Vitality",
    "ok": true,
-   "events_returned": 20,
+   "events_returned": 19,
    "err": null
   },
   {
@@ -427,11 +427,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: PARIVISION vs RISE (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: GamerLegion vs Team Lynx (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: GamerLegion vs Team Lynx (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: PARIVISION vs RISE (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -449,11 +449,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Vitality vs Astralis (BO3) - PGL Major Singapore Stage",
-    "closed": true
+    "t": "Counter-Strike: LAG Gaming vs Detonate (BO3) - CROSSFIRE Playoffs",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: LAG Gaming vs Detonate (BO3) - CROSSFIRE Playoffs",
+    "t": "Counter-Strike: Overtake vs Elusive (BO3) - CROSSFIRE Playoffs",
     "closed": false
    }
   ],
@@ -481,11 +481,11 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: E",
+    "t": "Valorant: Eternal Fire vs Galatasaray Esports (BO3) - VCT EMEA Kickoff",
     "closed": false
    },
    {
-    "t": "Valorant: Eternal Fire vs Galatasaray Esports (BO3) - VCT EMEA Kickoff",
+    "t": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: E",
     "closed": false
    },
    {
@@ -595,11 +595,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Vitality vs Astralis (BO3) - PGL Major Singapore Stage",
-    "closed": true
+    "t": "PGL Major Singapore 2026: Winner",
+    "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Winner",
+    "t": "Counter-Strike: MOUZ vs Nemiga (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
@@ -607,7 +607,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: MOUZ vs Nemiga (BO3) - PGL Major Singapore Stage 3",
+    "t": "PGL Major Singapore 2026: Qualify to Playoffs",
     "closed": false
    }
   ],
@@ -657,11 +657,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: PARIVISION vs RISE (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: GamerLegion vs Team Lynx (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: GamerLegion vs Team Lynx (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: PARIVISION vs RISE (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -1041,10 +1041,6 @@
   ],
   "search:Vitality": [
    {
-    "t": "Counter-Strike: Vitality vs Astralis (BO3) - PGL Major Singapore Stage",
-    "closed": true
-   },
-   {
     "t": "Will Team Vitality Make a Roster Change by December 31?",
     "closed": false
    },
@@ -1058,6 +1054,10 @@
    },
    {
     "t": "LoL: Vitality Rising Bees vs SK Gaming Avarosa (BO5) - Nova Series Pla",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    }
   ],
@@ -1558,9 +1558,9 @@
    ]
   }
  ],
- "events": 593,
- "markets": 2506,
- "markets_dropped_by_volume_floor": 3839,
+ "events": 590,
+ "markets": 2482,
+ "markets_dropped_by_volume_floor": 3843,
  "day_file": "data/2026/12/2026-12-03T16.jsonl",
  "retention_removed_files": 116,
  "status": "ok"
