@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T17:25:35Z",
+ "ts": "2026-12-03T17:37:57Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 39,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -427,11 +427,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Xtreme Gaming vs Inner Circle (BO3) - DreamLeague Group Stage",
-    "closed": true
+    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
    },
    {
-    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Aurora vs HULIGANI (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -485,19 +485,19 @@
     "closed": false
    },
    {
-    "t": "Valorant: Eternal Fire vs Galatasaray Esports (BO3) - VCT EMEA Kickoff",
-    "closed": false
-   },
-   {
     "t": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Q",
     "closed": false
    },
    {
-    "t": "Valorant: Fennel vs SCARZ (BO3) - VCT Pacific Kickoff: Japan - Qualifi",
-    "closed": true
+    "t": "Valorant: Eternal Fire vs Galatasaray Esports (BO3) - VCT EMEA Kickoff",
+    "closed": false
    },
    {
     "t": "Valorant: Pcific Esports vs Fire Flux Esports (BO3) - VCT EMEA Kickoff",
+    "closed": false
+   },
+   {
+    "t": "Valorant: UCAM Esports Club vs Barça eSports (BO3) - VCT EMEA Kickoff:",
     "closed": false
    }
   ],
@@ -657,11 +657,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Xtreme Gaming vs Inner Circle (BO3) - DreamLeague Group Stage",
-    "closed": true
+    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
    },
    {
-    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Aurora vs HULIGANI (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -975,10 +975,6 @@
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: Fennel vs SCARZ (BO3) - VCT Pacific Kickoff: Japan - Qualifi",
-    "closed": true
-   },
-   {
     "t": "Valorant: Fourdaboy vs XOXO-01 (BO3) - VCT Pacific Kickoff: Thailand C",
     "closed": false
    },
@@ -992,6 +988,10 @@
    },
    {
     "t": "Valorant: OverPowered Youths vs FREE RR (BO3) - VCT Pacific Kickoff: T",
+    "closed": false
+   },
+   {
+    "t": "Valorant: MF TEAM vs GODX (BO3) - VCT Pacific Kickoff: Thailand Closed",
     "closed": false
    }
   ],
@@ -1559,8 +1559,8 @@
   }
  ],
  "events": 597,
- "markets": 2490,
- "markets_dropped_by_volume_floor": 3834,
+ "markets": 2497,
+ "markets_dropped_by_volume_floor": 3835,
  "day_file": "data/2026/12/2026-12-03T17.jsonl",
  "retention_removed_files": 116,
  "status": "ok"
