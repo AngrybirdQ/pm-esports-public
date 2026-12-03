@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T17:14:42Z",
+ "ts": "2026-12-03T17:25:35Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 44,
+   "events_returned": 47,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 46,
+   "events_returned": 47,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -428,11 +428,11 @@
    },
    {
     "t": "Dota 2: Xtreme Gaming vs Inner Circle (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
-    "t": "Dota 2: PARIVISION vs RISE (BO3) - DreamLeague Group Stage",
-    "closed": true
+    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
    }
   ],
   "search:Counter-Strike": [
@@ -481,11 +481,11 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Eternal Fire vs Galatasaray Esports (BO3) - VCT EMEA Kickoff",
+    "t": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: E",
     "closed": false
    },
    {
-    "t": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: E",
+    "t": "Valorant: Eternal Fire vs Galatasaray Esports (BO3) - VCT EMEA Kickoff",
     "closed": false
    },
    {
@@ -494,10 +494,10 @@
    },
    {
     "t": "Valorant: Fennel vs SCARZ (BO3) - VCT Pacific Kickoff: Japan - Qualifi",
-    "closed": false
+    "closed": true
    },
    {
-    "t": "Valorant: UCAM Esports Club vs Barça eSports (BO3) - VCT EMEA Kickoff:",
+    "t": "Valorant: Pcific Esports vs Fire Flux Esports (BO3) - VCT EMEA Kickoff",
     "closed": false
    }
   ],
@@ -658,11 +658,11 @@
    },
    {
     "t": "Dota 2: Xtreme Gaming vs Inner Circle (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
-    "t": "Dota 2: PARIVISION vs RISE (BO3) - DreamLeague Group Stage",
-    "closed": true
+    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
    }
   ],
   "search:LCK": [
@@ -976,7 +976,7 @@
   "search:VCT Pacific": [
    {
     "t": "Valorant: Fennel vs SCARZ (BO3) - VCT Pacific Kickoff: Japan - Qualifi",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: Fourdaboy vs XOXO-01 (BO3) - VCT Pacific Kickoff: Thailand C",
@@ -991,7 +991,7 @@
     "closed": false
    },
    {
-    "t": "Valorant: MF TEAM vs GODX (BO3) - VCT Pacific Kickoff: Thailand Closed",
+    "t": "Valorant: OverPowered Youths vs FREE RR (BO3) - VCT Pacific Kickoff: T",
     "closed": false
    }
   ],
@@ -1085,10 +1085,6 @@
   ],
   "search:Team Spirit": [
    {
-    "t": "Dota 2: Team Spirit vs Team Nemesis (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Will Team Spirit Make a Roster Change by December 31?",
     "closed": false
    },
@@ -1102,6 +1098,10 @@
    },
    {
     "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "closed": false
+   },
+   {
+    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
     "closed": false
    }
   ],
@@ -1119,11 +1119,11 @@
     "closed": false
    },
    {
-    "t": "Will Team Falcons Make a Roster Change by December 31?",
+    "t": "Counter-Strike: Team Falcons vs NIP (BO3) - PGL Major Singapore Stage ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
+    "t": "Will Team Falcons Make a Roster Change by December 31?",
     "closed": false
    }
   ],
@@ -1247,7 +1247,6 @@
   "search:Dota 2",
   "search:ESEA",
   "search:ESL Challenger",
-  "search:ESL Pro League",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1559,9 +1558,9 @@
    ]
   }
  ],
- "events": 599,
- "markets": 2503,
- "markets_dropped_by_volume_floor": 3833,
+ "events": 597,
+ "markets": 2490,
+ "markets_dropped_by_volume_floor": 3834,
  "day_file": "data/2026/12/2026-12-03T17.jsonl",
  "retention_removed_files": 116,
  "status": "ok"
