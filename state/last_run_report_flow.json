@@ -1,47 +1,17 @@
 {
- "ts": "2026-12-03T05:27:32Z",
+ "ts": "2026-12-03T05:52:44Z",
  "sources": [],
- "errors": [
-  "API-DEPRECATED 16 urls: 404 https://clob.polymarket.com/book?token_id=76435909894344867335950690166169622497402767517281588147696177956107"
- ],
+ "errors": [],
  "stage": "flow",
- "markets": 2395,
+ "markets": 2384,
  "trades_markets_queried": 270,
- "trades_watchlist_markets": 584,
- "trades_collected": 1479,
- "anomalies_detected": 88,
- "anomalies_new": 84,
+ "trades_watchlist_markets": 591,
+ "trades_collected": 1413,
+ "anomalies_detected": 58,
+ "anomalies_new": 58,
  "history_debug": [],
  "history_conditions_new": 0,
- "books_errors": [
-  "7643590989: HTTP 404 (api deprecated)",
-  "1846682822: HTTP 404 (api deprecated)",
-  "5104569077: HTTP 404 (api deprecated)",
-  "7948084158: HTTP 404 (api deprecated)",
-  "1076208790: HTTP 404 (api deprecated)",
-  "4777338424: HTTP 404 (api deprecated)",
-  "8032141805: HTTP 404 (api deprecated)",
-  "4283414830: HTTP 404 (api deprecated)",
-  "3123051483: HTTP 404 (api deprecated)",
-  "9660987715: HTTP 404 (api deprecated)",
-  "9731683503: HTTP 404 (api deprecated)",
-  "9427686900: HTTP 404 (api deprecated)",
-  "1072726221: HTTP 404 (api deprecated)",
-  "1064481381: HTTP 404 (api deprecated)",
-  "6994117306: HTTP 404 (api deprecated)",
-  "3443196536: HTTP 404 (api deprecated)"
- ],
  "books_markets": 600,
- "books_rows": 1120,
- "status": "ok",
- "api_deprecated": [
-  "404 https://clob.polymarket.com/book?token_id=76435909894344867335950690166169622497402767517281588147696177956107",
-  "404 https://clob.polymarket.com/book?token_id=18466828225449364287892377276659957423591889992309906254125355683451",
-  "404 https://clob.polymarket.com/book?token_id=51045690771282892167068431152712113602397590004834934853924006282764",
-  "404 https://clob.polymarket.com/book?token_id=79480841587509127922467227088263677017056699736557996461645720021640",
-  "404 https://clob.polymarket.com/book?token_id=10762087904916786366079591314512893156153275759842024716042998043937",
-  "404 https://clob.polymarket.com/book?token_id=47773384249818826418339351163951933650877859854689985615800303434605",
-  "404 https://clob.polymarket.com/book?token_id=80321418055457588546106585713482363097694977922432080013513150388919",
-  "404 https://clob.polymarket.com/book?token_id=42834148306771894702876173336820583329193967412550609426062655108611"
- ]
+ "books_rows": 1134,
+ "status": "ok"
 }
