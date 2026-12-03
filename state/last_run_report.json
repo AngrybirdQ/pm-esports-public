@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T21:15:03Z",
+ "ts": "2026-12-03T21:29:59Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 37,
    "err": null
   },
   {
@@ -339,7 +339,7 @@
   {
    "url": "search:G2",
    "ok": true,
-   "events_returned": 37,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -449,11 +449,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: maybe vs Spectre Esports (BO3) - CCT Europe Series #15",
+    "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
+    "t": "Counter-Strike: maybe vs Spectre Esports (BO3) - CCT Europe Series #15",
     "closed": false
    }
   ],
@@ -486,7 +486,7 @@
    },
    {
     "t": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: E",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: Cloud9 vs Shopify Rebellion Black (BO3) - VCT Americas Kicko",
@@ -578,14 +578,14 @@
    },
    {
     "t": "Counter-Strike: MEIA NOITE vs BESTIA (BO3) - ESL Challenger League Sou",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: 33 vs Infinite (BO3) - ESL Challenger League Europe Cu",
     "closed": false
    },
    {
-    "t": "Counter-Strike: MOUZ NXT vs Lavked (BO3) - ESL Challenger League Europ",
+    "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
     "closed": false
    }
   ],
@@ -603,11 +603,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: FURIA vs THE ONE (BO3) - PGL Major Singapore Stage 3",
+    "t": "Counter-Strike: MOUZ vs Nemiga (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
-    "t": "Counter-Strike: MOUZ vs Nemiga (BO3) - PGL Major Singapore Stage 3",
+    "t": "Counter-Strike: FURIA vs THE ONE (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    }
   ],
@@ -1015,23 +1015,23 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: magic vs Johnny Speeds (BO3) - ESL Challenger League E",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: SAW Youngsters vs WRAITH PCIFIC (BO3) - ESL Challenger",
     "closed": false
    },
    {
-    "t": "Counter-Strike: MEIA NOITE vs BESTIA (BO3) - ESL Challenger League Sou",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: 33 vs Infinite (BO3) - ESL Challenger League Europe Cu",
+    "t": "Counter-Strike: magic vs Johnny Speeds (BO3) - ESL Challenger League E",
     "closed": false
    },
    {
     "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: MEIA NOITE vs BESTIA (BO3) - ESL Challenger League Sou",
+    "closed": true
+   },
+   {
+    "t": "Counter-Strike: 33 vs Infinite (BO3) - ESL Challenger League Europe Cu",
     "closed": false
    }
   ],
@@ -1203,11 +1203,11 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Teams to Go 3-0 in Stage 3",
+    "t": "PGL Major Singapore 2026: Teams to Go 0-3 in Stage 3",
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Teams to Go 0-3 in Stage 3",
+    "t": "PGL Major Singapore 2026: Teams to Go 3-0 in Stage 3",
     "closed": false
    }
   ],
@@ -1243,6 +1243,7 @@
   "search:Dota 2",
   "search:ESEA",
   "search:ESL Challenger",
+  "search:ESL Pro League",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1554,9 +1555,9 @@
    ]
   }
  ],
- "events": 579,
- "markets": 2383,
- "markets_dropped_by_volume_floor": 3673,
+ "events": 578,
+ "markets": 2376,
+ "markets_dropped_by_volume_floor": 3672,
  "day_file": "data/2026/12/2026-12-03T21.jsonl",
  "retention_removed_files": 116,
  "status": "ok"
