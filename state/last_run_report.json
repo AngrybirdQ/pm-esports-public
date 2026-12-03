@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T19:10:17Z",
+ "ts": "2026-12-03T19:22:52Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,13 +147,13 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 45,
+   "events_returned": 40,
    "err": null
   },
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 32,
+   "events_returned": 31,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 43,
+   "events_returned": 40,
    "err": null
   },
   {
@@ -445,15 +445,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: LAG Gaming vs Detonate (BO3) - CROSSFIRE Playoffs",
     "closed": false
    },
    {
     "t": "Counter-Strike: Overtake vs Elusive (BO3) - CROSSFIRE Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: maybe vs Spectre Esports (BO3) - CCT Europe Series #15",
     "closed": false
    }
   ],
@@ -573,27 +573,23 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: 33 vs G2 Ares (BO3) - ESL Challenger League Europe Cup",
+    "t": "Counter-Strike: SAW Youngsters vs WRAITH PCIFIC (BO3) - ESL Challenger",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC (BO3) - ESL Challenger ",
-    "closed": true
+    "t": "Counter-Strike: magic vs Johnny Speeds (BO3) - ESL Challenger League E",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: magic vs SAW Youngsters (BO3) - ESL Challenger League ",
-    "closed": true
+    "t": "Counter-Strike: MOUZ NXT vs Lavked (BO3) - ESL Challenger League Europ",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger ",
+    "t": "Counter-Strike: Not A Squad Esports vs THE GRIT (BO3) - ESL Challenger",
     "closed": false
    }
   ],
   "search:PGL": [
-   {
-    "t": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage",
-    "closed": true
-   },
    {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
@@ -603,11 +599,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: FUT Esports vs Spirit (BO3) - PGL Major Singapore Stag",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
-    "t": "Counter-Strike: FUT Esports vs Spirit (BO3) - PGL Major Singapore Stag",
+    "t": "Counter-Strike: FURIA vs THE ONE (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    }
   ],
@@ -621,15 +621,15 @@
     "closed": false
    },
    {
+    "t": "Knight Worlds 2026 Skin Champion",
+    "closed": false
+   },
+   {
     "t": "Bin Worlds 2026 Skin Champion",
     "closed": false
    },
    {
     "t": "ON Worlds 2026 Skin Champion",
-    "closed": false
-   },
-   {
-    "t": "Knight Worlds 2026 Skin Champion",
     "closed": false
    }
   ],
@@ -824,7 +824,7 @@
    },
    {
     "t": "Counter-Strike: Lunacy Team vs Drama eSports (BO3) - CCT Europe Series",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: ex-ASTRAL vs Spectre Esports (BO3) - CCT Europe Group ",
@@ -979,15 +979,15 @@
     "closed": false
    },
    {
-    "t": "Valorant: Salamander vs Theodore (BO3) - VCT Pacific Kickoff: Thailand",
-    "closed": false
-   },
-   {
     "t": "Valorant: OverPowered Youths vs FREE RR (BO3) - VCT Pacific Kickoff: T",
     "closed": false
    },
    {
     "t": "Valorant: MF TEAM vs GODX (BO3) - VCT Pacific Kickoff: Thailand Closed",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Nongshim RedForce vs VARREL (BO3) - VCT Pacific Kickoff: Kor",
     "closed": false
    }
   ],
@@ -1019,11 +1019,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: 33 vs G2 Ares (BO3) - ESL Challenger League Europe Cup",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger ",
+    "t": "Counter-Strike: SAW Youngsters vs WRAITH PCIFIC (BO3) - ESL Challenger",
     "closed": false
    },
    {
@@ -1031,8 +1027,12 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Acend vs Balkan Outlaws (BO3) - ESL Challenger League ",
-    "closed": true
+    "t": "Counter-Strike: MOUZ NXT vs Lavked (BO3) - ESL Challenger League Europ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Not A Squad Esports vs THE GRIT (BO3) - ESL Challenger",
+    "closed": false
    }
   ],
   "search:Vitality": [
@@ -1170,7 +1170,7 @@
   "search:G2": [
    {
     "t": "Counter-Strike: 33 vs G2 Ares (BO3) - ESL Challenger League Europe Cup",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
@@ -1554,9 +1554,9 @@
    ]
   }
  ],
- "events": 589,
+ "events": 586,
  "markets": 2496,
- "markets_dropped_by_volume_floor": 3624,
+ "markets_dropped_by_volume_floor": 3618,
  "day_file": "data/2026/12/2026-12-03T19.jsonl",
  "retention_removed_files": 116,
  "status": "ok"
