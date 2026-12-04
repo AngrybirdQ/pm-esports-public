@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T18:40:25Z",
+ "ts": "2026-12-04T18:53:12Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 38,
+   "events_returned": 37,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -419,10 +419,6 @@
     "closed": false
    },
    {
-    "t": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: PlayTime vs GamerLegion (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: 1win vs CyberHero (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Team Tidebound vs Froglings (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -574,7 +574,7 @@
    },
    {
     "t": "Counter-Strike: TYLOO vs Not A Squad Esports (BO3) - ESL Challenger Le",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Johnny Speeds vs SAW Youngsters (BO3) - ESL Challenger",
@@ -649,10 +649,6 @@
     "closed": false
    },
    {
-    "t": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: PlayTime vs GamerLegion (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: 1win vs CyberHero (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Team Tidebound vs Froglings (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -1020,7 +1020,7 @@
    },
    {
     "t": "Counter-Strike: TYLOO vs Not A Squad Esports (BO3) - ESL Challenger Le",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Johnny Speeds vs SAW Youngsters (BO3) - ESL Challenger",
@@ -1552,9 +1552,9 @@
    ]
   }
  ],
- "events": 576,
- "markets": 2392,
- "markets_dropped_by_volume_floor": 3623,
+ "events": 575,
+ "markets": 2395,
+ "markets_dropped_by_volume_floor": 3620,
  "day_file": "data/2026/12/2026-12-04T18.jsonl",
  "retention_removed_files": 118,
  "status": "ok"
