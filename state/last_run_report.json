@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T20:29:47Z",
+ "ts": "2026-12-04T20:55:01Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 34,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 8,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 34,
    "err": null
   },
   {
@@ -423,16 +423,16 @@
     "closed": false
    },
    {
-    "t": "Dota 2: PlayTime vs GamerLegion (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Tidebound vs Froglings (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Team Nemesis vs LEGION (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: PlayTime vs GamerLegion (BO3) - DreamLeague Group Stage",
     "closed": false
+   },
+   {
+    "t": "Dota 2: Team Nemesis vs LEGION (BO3) - DreamLeague Group Stage",
+    "closed": true
    }
   ],
   "search:Counter-Strike": [
@@ -459,15 +459,15 @@
   ],
   "search:League of Legends": [
    {
-    "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
-    "closed": false
-   },
-   {
     "t": "LoL: T1 vs Karmine Corp (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    },
    {
     "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
+    "closed": false
+   },
+   {
+    "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
     "closed": false
    },
    {
@@ -515,11 +515,11 @@
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 MVP",
+    "t": "NBA: 2026 NBA Cup Winner",
     "closed": false
    },
    {
-    "t": "NBA: 2026 NBA Cup Winner",
+    "t": "NBA: 2026-27 MVP",
     "closed": false
    }
   ],
@@ -573,10 +573,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Johnny Speeds vs SAW Youngsters (BO3) - ESL Challenger",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: magic vs Infinite (BO3) - ESL Challenger League Europe",
     "closed": false
    },
@@ -585,7 +581,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: PRIVATE vs MOUZ NXT (BO3) - ESL Challenger League Euro",
+    "t": "Counter-Strike: 33 vs Johnny Speeds (BO3) - ESL Challenger League Euro",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Nice Try vs Inner Circle Academy (BO3) - ESL Challenge",
     "closed": false
    }
   ],
@@ -653,16 +653,16 @@
     "closed": false
    },
    {
-    "t": "Dota 2: PlayTime vs GamerLegion (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Tidebound vs Froglings (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Team Nemesis vs LEGION (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: PlayTime vs GamerLegion (BO3) - DreamLeague Group Stage",
     "closed": false
+   },
+   {
+    "t": "Dota 2: Team Nemesis vs LEGION (BO3) - DreamLeague Group Stage",
+    "closed": true
    }
   ],
   "search:LCK": [
@@ -828,7 +828,7 @@
    },
    {
     "t": "Counter-Strike: Butterfly vs Lunacy Team (BO3) - CCT Europe Group Stag",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: GenOne vs Leo Team (BO3) - CCT Europe Series #15 Playo",
@@ -975,19 +975,19 @@
     "closed": false
    },
    {
-    "t": "Valorant: Jade Lions vs VOODOO ESPORTS (BO3) - VCT Pacific Kickoff: Re",
-    "closed": false
-   },
-   {
     "t": "Valorant: QT DIG∞ vs SCARZ (BO3) - VCT Pacific Kickoff: Japan - Qualif",
     "closed": false
    },
    {
     "t": "Valorant: Fourdaboy vs GODX (BO3) - VCT Pacific Kickoff: Thailand Clos",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: XOXO-01 vs GODX (BO3) - VCT Pacific Kickoff: Thailand Closed",
+    "closed": false
+   },
+   {
+    "t": "Valorant: VOODOO ESPORTS vs Team MIO (BO3) - VCT Pacific Kickoff: Rest",
     "closed": false
    }
   ],
@@ -1019,10 +1019,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Johnny Speeds vs SAW Youngsters (BO3) - ESL Challenger",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: magic vs Infinite (BO3) - ESL Challenger League Europe",
     "closed": false
    },
@@ -1031,7 +1027,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: PRIVATE vs MOUZ NXT (BO3) - ESL Challenger League Euro",
+    "t": "Counter-Strike: 33 vs Johnny Speeds (BO3) - ESL Challenger League Euro",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Nice Try vs Inner Circle Academy (BO3) - ESL Challenge",
     "closed": false
    }
   ],
@@ -1067,11 +1067,11 @@
     "closed": false
    },
    {
-    "t": "Will MOUZ Make a Roster Change by December 31?",
+    "t": "Counter-Strike: BakS eSports vs MOUZ NXT (BO3) - CCT Europe Group Stag",
     "closed": false
    },
    {
-    "t": "Counter-Strike: BakS eSports vs MOUZ NXT (BO3) - CCT Europe Group Stag",
+    "t": "Will MOUZ Make a Roster Change by December 31?",
     "closed": false
    },
    {
@@ -1115,11 +1115,11 @@
     "closed": false
    },
    {
-    "t": "Call of Duty: Riyadh Falcons vs Vancouver Surge (BO5) - Call of Duty L",
+    "t": "Will Team Falcons Make a Roster Change by December 31?",
     "closed": false
    },
    {
-    "t": "Pro Football: Falcons 2026 Win Total",
+    "t": "Call of Duty: Riyadh Falcons vs Vancouver Surge (BO5) - Call of Duty L",
     "closed": false
    }
   ],
@@ -1552,9 +1552,9 @@
    ]
   }
  ],
- "events": 583,
- "markets": 2396,
- "markets_dropped_by_volume_floor": 3632,
+ "events": 578,
+ "markets": 2365,
+ "markets_dropped_by_volume_floor": 3622,
  "day_file": "data/2026/12/2026-12-04T20.jsonl",
  "retention_removed_files": 118,
  "status": "ok"
