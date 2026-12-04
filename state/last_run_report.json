@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T07:24:40Z",
+ "ts": "2026-12-04T07:36:32Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 32,
+   "events_returned": 31,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 32,
+   "events_returned": 31,
    "err": null
   },
   {
@@ -416,7 +416,7 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: Team Yandex vs PlayTime (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
@@ -445,11 +445,11 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: MOUZ vs Nemiga (BO3) - PGL Major Singapore Stage 3",
+    "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
+    "t": "Counter-Strike: MOUZ vs Nemiga (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
@@ -569,10 +569,6 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: Overtake vs Villainous (BO3) - ESL Challenger League N",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: LAG Gaming vs NuTorious (BO3) - ESL Challenger League ",
     "closed": false
    },
@@ -587,15 +583,19 @@
    {
     "t": "Counter-Strike: KZG vs Ground Zero (BO3) - ESL Challenger League Ocean",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: PRIVATE vs MOUZ NXT (BO3) - ESL Challenger League Euro",
+    "closed": false
    }
   ],
   "search:PGL": [
    {
-    "t": "Counter-Strike: MOUZ vs Nemiga (BO3) - PGL Major Singapore Stage 3",
+    "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
+    "t": "Counter-Strike: MOUZ vs Nemiga (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
@@ -646,7 +646,7 @@
   "search:DreamLeague": [
    {
     "t": "Dota 2: Team Yandex vs PlayTime (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
@@ -1015,10 +1015,6 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: Overtake vs Villainous (BO3) - ESL Challenger League N",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: LAG Gaming vs NuTorious (BO3) - ESL Challenger League ",
     "closed": false
    },
@@ -1032,6 +1028,10 @@
    },
    {
     "t": "Counter-Strike: KZG vs Ground Zero (BO3) - ESL Challenger League Ocean",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: PRIVATE vs MOUZ NXT (BO3) - ESL Challenger League Euro",
     "closed": false
    }
   ],
@@ -1553,8 +1553,8 @@
    ]
   }
  ],
- "events": 580,
- "markets": 2305,
+ "events": 578,
+ "markets": 2298,
  "markets_dropped_by_volume_floor": 3613,
  "day_file": "data/2026/12/2026-12-04T07.jsonl",
  "retention_removed_files": 118,
