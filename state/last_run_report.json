@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T04:03:31Z",
+ "ts": "2026-12-04T04:14:13Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -279,7 +279,7 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -481,10 +481,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Cloud9 vs Shopify Rebellion Black (BO3) - VCT Americas Kicko",
-    "closed": true
-   },
-   {
     "t": "Valorant: counterfeit vs Oafs (BO3) - VCT Americas Kickoff: North Amer",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: F9 EICAR vs Barça eSports (BO5) - VCT EMEA Kickoff: Europe -",
+    "closed": false
+   },
+   {
+    "t": "Valorant: DRX vs Not Outdone Anywhere (BO3) - VCT Pacific Kickoff: Kor",
     "closed": false
    }
   ],
@@ -949,10 +949,6 @@
   ],
   "search:VCT Americas": [
    {
-    "t": "Valorant: Cloud9 vs Shopify Rebellion Black (BO3) - VCT Americas Kicko",
-    "closed": true
-   },
-   {
     "t": "Valorant: counterfeit vs Oafs (BO3) - VCT Americas Kickoff: North Amer",
     "closed": false
    },
@@ -966,6 +962,10 @@
    },
    {
     "t": "Valorant: Leones vs Fuego (BO3) - VCT Americas Kickoff: LATAM North - ",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Contra vs Chivas Esports (BO3) - VCT Americas Kickoff: LATAM",
     "closed": false
    }
   ],
@@ -1554,8 +1554,8 @@
   }
  ],
  "events": 580,
- "markets": 2284,
- "markets_dropped_by_volume_floor": 3647,
+ "markets": 2294,
+ "markets_dropped_by_volume_floor": 3642,
  "day_file": "data/2026/12/2026-12-04T04.jsonl",
  "retention_removed_files": 118,
  "status": "ok"
