@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T04:55:37Z",
+ "ts": "2026-12-04T06:19:31Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 30,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 30,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -453,7 +453,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: FUT Esports vs Spirit (BO3) - PGL Major Singapore Stag",
+    "t": "Counter-Strike: Natus Vincere vs Vitality (BO3) - PGL Major Singapore ",
     "closed": false
    }
   ],
@@ -463,11 +463,11 @@
     "closed": false
    },
    {
-    "t": "LoL: T1 vs Karmine Corp (BO1) - Red Bull League of Its Own Group Stage",
+    "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    },
    {
-    "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
+    "t": "LoL: T1 vs Karmine Corp (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    },
    {
@@ -482,7 +482,7 @@
   "search:Valorant": [
    {
     "t": "Valorant: counterfeit vs Oafs (BO3) - VCT Americas Kickoff: North Amer",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: 9z Team vs University War (BO3) - VCT Americas Kickoff: LATA",
@@ -493,11 +493,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: F9 EICAR vs Barça eSports (BO5) - VCT EMEA Kickoff: Europe -",
+    "t": "Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North ",
     "closed": false
    },
    {
-    "t": "Valorant: DRX vs Not Outdone Anywhere (BO3) - VCT Pacific Kickoff: Kor",
+    "t": "Valorant: F9 EICAR vs Barça eSports (BO5) - VCT EMEA Kickoff: Europe -",
     "closed": false
    }
   ],
@@ -533,11 +533,11 @@
     "closed": false
    },
    {
-    "t": "Oscars 2027: Best International Feature Film Nominations",
+    "t": "Oscars 2027: Best International Feature Film Winner",
     "closed": false
    },
    {
-    "t": "Oscars 2027: Best International Feature Film Winner",
+    "t": "Oscars 2027: Best International Feature Film Nominations",
     "closed": false
    },
    {
@@ -586,7 +586,7 @@
    },
    {
     "t": "Counter-Strike: Voca vs Wanted Goons (BO3) - ESL Challenger League Nor",
-    "closed": false
+    "closed": true
    }
   ],
   "search:PGL": [
@@ -603,19 +603,15 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: FUT Esports vs Spirit (BO3) - PGL Major Singapore Stag",
+    "t": "Counter-Strike: Natus Vincere vs Vitality (BO3) - PGL Major Singapore ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Natus Vincere vs Vitality (BO3) - PGL Major Singapore ",
+    "t": "Counter-Strike: FUT Esports vs Spirit (BO3) - PGL Major Singapore Stag",
     "closed": false
    }
   ],
   "search:Worlds 2026": [
-   {
-    "t": "Xun Worlds 2026 Skin Champion",
-    "closed": false
-   },
    {
     "t": "Viper Worlds 2026 Skin Champion",
     "closed": false
@@ -626,6 +622,10 @@
    },
    {
     "t": "Bin Worlds 2026 Skin Champion",
+    "closed": false
+   },
+   {
+    "t": "Xun Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -950,7 +950,7 @@
   "search:VCT Americas": [
    {
     "t": "Valorant: counterfeit vs Oafs (BO3) - VCT Americas Kickoff: North Amer",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: 9z Team vs University War (BO3) - VCT Americas Kickoff: LATA",
@@ -1032,7 +1032,7 @@
    },
    {
     "t": "Counter-Strike: Voca vs Wanted Goons (BO3) - ESL Challenger League Nor",
-    "closed": false
+    "closed": true
    }
   ],
   "search:Vitality": [
@@ -1553,10 +1553,10 @@
    ]
   }
  ],
- "events": 578,
- "markets": 2314,
- "markets_dropped_by_volume_floor": 3638,
- "day_file": "data/2026/12/2026-12-04T04.jsonl",
+ "events": 584,
+ "markets": 2315,
+ "markets_dropped_by_volume_floor": 3613,
+ "day_file": "data/2026/12/2026-12-04T06.jsonl",
  "retention_removed_files": 118,
  "status": "ok"
 }
