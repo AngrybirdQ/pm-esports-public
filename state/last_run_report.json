@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T18:15:59Z",
+ "ts": "2026-12-04T18:28:25Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 24,
+   "events_returned": 23,
    "err": null
   },
   {
@@ -339,7 +339,7 @@
   {
    "url": "search:G2",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -445,15 +445,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: FURIA vs THE ONE (BO3) - PGL Major Singapore Stage 3",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Envy vs SAW (BO3) - ROG Journey Playoffs",
     "closed": false
    },
    {
     "t": "Counter-Strike: B8 vs Betclic Apogee Esports (BO3) - ROG Journey Playo",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Infinite vs G2 Ares (BO3) - ESL Challenger League Euro",
     "closed": false
    }
   ],
@@ -592,7 +592,7 @@
   "search:PGL": [
    {
     "t": "Counter-Strike: FURIA vs THE ONE (BO3) - PGL Major Singapore Stage 3",
-    "closed": false
+    "closed": true
    },
    {
     "t": "PGL Major Singapore 2026: Winner",
@@ -819,7 +819,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: 33 vs Hype Tech (BO3) - CCT Europe Series #15 Playoffs",
+    "t": "Counter-Strike: Hype Tech vs Johnny Speeds (BO3) - CCT Europe Group St",
     "closed": false
    },
    {
@@ -827,11 +827,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Hype Tech vs Johnny Speeds (BO3) - CCT Europe Group St",
+    "t": "Counter-Strike: WBT vs Lunacy Team (BO3) - CCT Europe Series #15 Playo",
     "closed": false
    },
    {
-    "t": "Counter-Strike: WBT vs Lunacy Team (BO3) - CCT Europe Series #15 Playo",
+    "t": "Counter-Strike: GenOne vs Leo Team (BO3) - CCT Europe Series #15 Playo",
     "closed": false
    }
   ],
@@ -980,7 +980,7 @@
    },
    {
     "t": "Valorant: MC3D Esports vs Frankie's Friends (BO3) - VCT Pacific Kickof",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: Fourdaboy vs GODX (BO3) - VCT Pacific Kickoff: Thailand Clos",
@@ -988,7 +988,7 @@
    },
    {
     "t": "Valorant: Team MIO vs Fortune Puwa (BO3) - VCT Pacific Kickoff: Rest o",
-    "closed": false
+    "closed": true
    }
   ],
   "search:Challengers League": [
@@ -1126,7 +1126,7 @@
   "search:FURIA": [
    {
     "t": "Counter-Strike: FURIA vs THE ONE (BO3) - PGL Major Singapore Stage 3",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Will FURIA Make a Roster Change by December 31?",
@@ -1553,9 +1553,9 @@
    ]
   }
  ],
- "events": 581,
- "markets": 2384,
- "markets_dropped_by_volume_floor": 3625,
+ "events": 577,
+ "markets": 2391,
+ "markets_dropped_by_volume_floor": 3624,
  "day_file": "data/2026/12/2026-12-04T18.jsonl",
  "retention_removed_files": 118,
  "status": "ok"
