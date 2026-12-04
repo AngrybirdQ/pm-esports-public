@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T03:51:58Z",
+ "ts": "2026-12-04T04:03:31Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 25,
+   "events_returned": 31,
    "err": null
   },
   {
@@ -279,7 +279,7 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 25,
+   "events_returned": 31,
    "err": null
   },
   {
@@ -427,11 +427,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Yellow Submarine vs LGD Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Yellow Submarine vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -482,15 +482,11 @@
   "search:Valorant": [
    {
     "t": "Valorant: Cloud9 vs Shopify Rebellion Black (BO3) - VCT Americas Kicko",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: counterfeit vs Oafs (BO3) - VCT Americas Kickoff: North Amer",
     "closed": false
-   },
-   {
-    "t": "Valorant: NEXT  vs Mafiosos (BO3) - VCT Americas Kickoff: Brazil Quali",
-    "closed": true
    },
    {
     "t": "Valorant: 9z Team vs University War (BO3) - VCT Americas Kickoff: LATA",
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: Nongshim RedForce vs VARREL (BO3) - VCT Pacific Kickoff: Kor",
+    "closed": false
+   },
+   {
+    "t": "Valorant: F9 EICAR vs Barça eSports (BO5) - VCT EMEA Kickoff: Europe -",
     "closed": false
    }
   ],
@@ -585,7 +585,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Voca vs Wanted Goons (BO3) - ESL Challenger League Nor",
+    "t": "Counter-Strike: LAG Gaming vs NuTorious (BO3) - ESL Challenger League ",
     "closed": false
    }
   ],
@@ -607,7 +607,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: FURIA vs THE ONE (BO3) - PGL Major Singapore Stage 3",
+    "t": "Counter-Strike: Natus Vincere vs Vitality (BO3) - PGL Major Singapore ",
     "closed": false
    }
   ],
@@ -657,11 +657,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Yellow Submarine vs LGD Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Yellow Submarine vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -950,15 +950,11 @@
   "search:VCT Americas": [
    {
     "t": "Valorant: Cloud9 vs Shopify Rebellion Black (BO3) - VCT Americas Kicko",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: counterfeit vs Oafs (BO3) - VCT Americas Kickoff: North Amer",
     "closed": false
-   },
-   {
-    "t": "Valorant: NEXT  vs Mafiosos (BO3) - VCT Americas Kickoff: Brazil Quali",
-    "closed": true
    },
    {
     "t": "Valorant: 9z Team vs University War (BO3) - VCT Americas Kickoff: LATA",
@@ -966,6 +962,10 @@
    },
    {
     "t": "Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North ",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Leones vs Fuego (BO3) - VCT Americas Kickoff: LATAM North - ",
     "closed": false
    }
   ],
@@ -1031,7 +1031,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Voca vs Wanted Goons (BO3) - ESL Challenger League Nor",
+    "t": "Counter-Strike: LAG Gaming vs NuTorious (BO3) - ESL Challenger League ",
     "closed": false
    }
   ],
@@ -1185,7 +1185,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 Ares vs ENRAGE (BO3) - ESEA Advanced Europe Playoff",
+    "t": "LoL: G2 Esports vs Movistar KOI (BO1) - Red Bull League of Its Own Gro",
     "closed": false
    }
   ],
@@ -1553,10 +1553,10 @@
    ]
   }
  ],
- "events": 576,
- "markets": 2273,
+ "events": 580,
+ "markets": 2284,
  "markets_dropped_by_volume_floor": 3647,
- "day_file": "data/2026/12/2026-12-04T03.jsonl",
+ "day_file": "data/2026/12/2026-12-04T04.jsonl",
  "retention_removed_files": 118,
  "status": "ok"
 }
