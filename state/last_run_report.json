@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T17:49:14Z",
+ "ts": "2026-12-04T18:02:34Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 39,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 34,
+   "events_returned": 33,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 39,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 17,
    "err": null
   },
   {
@@ -459,11 +459,11 @@
   ],
   "search:League of Legends": [
    {
-    "t": "LoL: T1 vs Karmine Corp (BO1) - Red Bull League of Its Own Group Stage",
+    "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
     "closed": false
    },
    {
-    "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
+    "t": "LoL: T1 vs Karmine Corp (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    },
    {
@@ -485,10 +485,6 @@
     "closed": false
    },
    {
-    "t": "Valorant: LFT vs Fennel (BO3) - VCT Pacific Kickoff: Japan - Qualifier",
-    "closed": true
-   },
-   {
     "t": "Valorant: F9 EICAR vs Barça eSports (BO5) - VCT EMEA Kickoff: Europe -",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: Shopify Rebellion Black vs Oafs (BO3) - VCT Americas Kickoff",
+    "closed": false
+   },
+   {
+    "t": "Valorant: REJECT vs Murash (BO3) - VCT Pacific Kickoff: Japan - Qualif",
     "closed": false
    }
   ],
@@ -515,11 +515,11 @@
     "closed": false
    },
    {
-    "t": "NBA: 2027 Eastern Conference Champion",
+    "t": "NBA: 2026 NBA Cup Winner",
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 MVP",
+    "t": "NBA: 2027 Eastern Conference Champion",
     "closed": false
    }
   ],
@@ -645,16 +645,12 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Liquid vs OG (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Group Stage",
-    "closed": true
+    "t": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
+    "closed": false
    },
    {
     "t": "Dota 2: PlayTime vs GamerLegion (BO3) - DreamLeague Group Stage",
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: Team Nemesis vs LEGION (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: 1win vs CyberHero (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -743,10 +743,6 @@
   ],
   "search:European Pro League": [
    {
-    "t": "Counter-Strike: ABT Esports vs Spirit Academy Green (BO3) - European P",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: XI Esport vs Sangal ALTERS (BO3) - European Pro League",
     "closed": false
    },
@@ -760,6 +756,10 @@
    },
    {
     "t": "Counter-Strike: Imperial Academy vs ReThink (BO3) - European Pro Leagu",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: BIG Academy vs WRAITH PCIFIC (BO3) - European Pro Leag",
     "closed": false
    }
   ],
@@ -794,7 +794,7 @@
   "search:United21": [
    {
     "t": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves (BO3) - United21",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group B",
@@ -820,7 +820,7 @@
    },
    {
     "t": "Counter-Strike: maybe vs Nice Try (BO3) - CCT Europe Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: 33 vs Hype Tech (BO3) - CCT Europe Series #15 Playoffs",
@@ -971,14 +971,6 @@
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: LFT vs Fennel (BO3) - VCT Pacific Kickoff: Japan - Qualifier",
-    "closed": true
-   },
-   {
-    "t": "Valorant: DRX vs Not Outdone Anywhere (BO3) - VCT Pacific Kickoff: Kor",
-    "closed": true
-   },
-   {
     "t": "Valorant: REJECT vs Murash (BO3) - VCT Pacific Kickoff: Japan - Qualif",
     "closed": false
    },
@@ -988,6 +980,14 @@
    },
    {
     "t": "Valorant: MC3D Esports vs Frankie's Friends (BO3) - VCT Pacific Kickof",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Fourdaboy vs GODX (BO3) - VCT Pacific Kickoff: Thailand Clos",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Team MIO vs Fortune Puwa (BO3) - VCT Pacific Kickoff: Rest o",
     "closed": false
    }
   ],
@@ -1081,10 +1081,6 @@
   ],
   "search:Team Spirit": [
    {
-    "t": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Will Team Spirit Make a Roster Change by December 31?",
     "closed": false
    },
@@ -1098,6 +1094,10 @@
    },
    {
     "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "closed": false
+   },
+   {
+    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
     "closed": false
    }
   ],
@@ -1142,14 +1142,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Teams to Go 3-0 in Stage 3",
-    "closed": false
+    "closed": true
    }
   ],
   "search:Natus Vincere": [
-   {
-    "t": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
    {
     "t": "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore S",
     "closed": false
@@ -1165,6 +1161,10 @@
    {
     "t": "PGL Major Singapore 2026: Qualify to Playoffs",
     "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Teams to Go 3-0 in Stage 3",
+    "closed": true
    }
   ],
   "search:G2": [
@@ -1204,7 +1204,7 @@
    },
    {
     "t": "PGL Major Singapore 2026: Teams to Go 3-0 in Stage 3",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
@@ -1552,10 +1552,10 @@
    ]
   }
  ],
- "events": 580,
- "markets": 2387,
- "markets_dropped_by_volume_floor": 3601,
- "day_file": "data/2026/12/2026-12-04T17.jsonl",
+ "events": 576,
+ "markets": 2375,
+ "markets_dropped_by_volume_floor": 3599,
+ "day_file": "data/2026/12/2026-12-04T18.jsonl",
  "retention_removed_files": 118,
  "status": "ok"
 }
