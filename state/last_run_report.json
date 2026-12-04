@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T22:21:14Z",
+ "ts": "2026-12-04T22:33:19Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 31,
+   "events_returned": 33,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 30,
+   "events_returned": 29,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 31,
+   "events_returned": 33,
    "err": null
   },
   {
@@ -450,7 +450,7 @@
    },
    {
     "t": "Counter-Strike: UNiTY esports vs Spirit Academy (BO3) - CCT Europe Ser",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: NIP vs Vitality (BO3) - PGL Major Singapore Stage 3",
@@ -607,7 +607,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
+    "t": "Counter-Strike: G2 vs Spirit (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    }
   ],
@@ -816,11 +816,7 @@
   "search:CCT Europe": [
    {
     "t": "Counter-Strike: UNiTY esports vs Spirit Academy (BO3) - CCT Europe Ser",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Hype Tech vs Johnny Speeds (BO3) - CCT Europe Group St",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: WBT vs Lunacy Team (BO3) - CCT Europe Series #15 Playo",
@@ -828,6 +824,10 @@
    },
    {
     "t": "Counter-Strike: GenOne vs Leo Team (BO3) - CCT Europe Series #15 Playo",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: BASEMENT BOYS vs Spectre Esports (BO3) - CCT Europe Gr",
     "closed": false
    },
    {
@@ -1141,7 +1141,7 @@
     "closed": false
    },
    {
-    "t": "VALORANT Offseason: zekken Next Team",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ],
@@ -1553,8 +1553,8 @@
   }
  ],
  "events": 574,
- "markets": 2283,
- "markets_dropped_by_volume_floor": 3678,
+ "markets": 2290,
+ "markets_dropped_by_volume_floor": 3679,
  "day_file": "data/2026/12/2026-12-04T22.jsonl",
  "retention_removed_files": 118,
  "status": "ok"
