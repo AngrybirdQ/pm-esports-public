@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T03:41:15Z",
+ "ts": "2026-12-04T03:51:58Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -279,7 +279,7 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Resilience vs CyberHero (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Yandex vs PlayTime (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Yellow Submarine vs LGD Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -490,7 +490,7 @@
    },
    {
     "t": "Valorant: NEXT  vs Mafiosos (BO3) - VCT Americas Kickoff: Brazil Quali",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: 9z Team vs University War (BO3) - VCT Americas Kickoff: LATA",
@@ -569,10 +569,6 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Axorfy Gaming vs Procyon Gaming (BO3) - ESL Challenger",
     "closed": false
    },
@@ -581,11 +577,15 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Turma do Pagode vs Low Cortisol (BO3) - ESL Challenger",
+    "t": "Counter-Strike: Overtake vs Villainous (BO3) - ESL Challenger League N",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Overtake vs Villainous (BO3) - ESL Challenger League N",
+    "t": "Counter-Strike: Detonate vs Iowa Stormboar (BO3) - ESL Challenger Leag",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Voca vs Wanted Goons (BO3) - ESL Challenger League Nor",
     "closed": false
    }
   ],
@@ -645,10 +645,6 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: Team Resilience vs CyberHero (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Yandex vs PlayTime (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Yellow Submarine vs LGD Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -958,7 +958,7 @@
    },
    {
     "t": "Valorant: NEXT  vs Mafiosos (BO3) - VCT Americas Kickoff: Brazil Quali",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: 9z Team vs University War (BO3) - VCT Americas Kickoff: LATA",
@@ -1015,10 +1015,6 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Axorfy Gaming vs Procyon Gaming (BO3) - ESL Challenger",
     "closed": false
    },
@@ -1027,11 +1023,15 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Turma do Pagode vs Low Cortisol (BO3) - ESL Challenger",
-    "closed": true
+    "t": "Counter-Strike: Overtake vs Villainous (BO3) - ESL Challenger League N",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: Overtake vs Villainous (BO3) - ESL Challenger League N",
+    "t": "Counter-Strike: Detonate vs Iowa Stormboar (BO3) - ESL Challenger Leag",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Voca vs Wanted Goons (BO3) - ESL Challenger League Nor",
     "closed": false
    }
   ],
@@ -1553,8 +1553,8 @@
    ]
   }
  ],
- "events": 573,
- "markets": 2259,
+ "events": 576,
+ "markets": 2273,
  "markets_dropped_by_volume_floor": 3647,
  "day_file": "data/2026/12/2026-12-04T03.jsonl",
  "retention_removed_files": 118,
