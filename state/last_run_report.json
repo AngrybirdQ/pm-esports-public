@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T07:36:32Z",
+ "ts": "2026-12-04T07:48:10Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 39,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Yandex vs PlayTime (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: Yellow Submarine vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: PlayTime vs GamerLegion (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -497,7 +497,7 @@
     "closed": false
    },
    {
-    "t": "Valorant: DRX vs Not Outdone Anywhere (BO3) - VCT Pacific Kickoff: Kor",
+    "t": "Valorant: LFT vs Fennel (BO3) - VCT Pacific Kickoff: Japan - Qualifier",
     "closed": false
    }
   ],
@@ -577,11 +577,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Turma do Pagode vs BESTIA (BO3) - ESL Challenger Leagu",
+    "t": "Counter-Strike: KZG vs Ground Zero (BO3) - ESL Challenger League Ocean",
     "closed": false
    },
    {
-    "t": "Counter-Strike: KZG vs Ground Zero (BO3) - ESL Challenger League Ocean",
+    "t": "Counter-Strike: Turma do Pagode vs BESTIA (BO3) - ESL Challenger Leagu",
     "closed": false
    },
    {
@@ -645,10 +645,6 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: Team Yandex vs PlayTime (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: Yellow Submarine vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: PlayTime vs GamerLegion (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -975,15 +975,15 @@
     "closed": false
    },
    {
+    "t": "Valorant: LFT vs Fennel (BO3) - VCT Pacific Kickoff: Japan - Qualifier",
+    "closed": false
+   },
+   {
     "t": "Valorant: DRX vs Not Outdone Anywhere (BO3) - VCT Pacific Kickoff: Kor",
     "closed": false
    },
    {
     "t": "Valorant: REJECT vs Murash (BO3) - VCT Pacific Kickoff: Japan - Qualif",
-    "closed": false
-   },
-   {
-    "t": "Valorant: LFT vs Fennel (BO3) - VCT Pacific Kickoff: Japan - Qualifier",
     "closed": false
    },
    {
@@ -1023,11 +1023,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Turma do Pagode vs BESTIA (BO3) - ESL Challenger Leagu",
+    "t": "Counter-Strike: KZG vs Ground Zero (BO3) - ESL Challenger League Ocean",
     "closed": false
    },
    {
-    "t": "Counter-Strike: KZG vs Ground Zero (BO3) - ESL Challenger League Ocean",
+    "t": "Counter-Strike: Turma do Pagode vs BESTIA (BO3) - ESL Challenger Leagu",
     "closed": false
    },
    {
@@ -1554,7 +1554,7 @@
   }
  ],
  "events": 578,
- "markets": 2298,
+ "markets": 2299,
  "markets_dropped_by_volume_floor": 3613,
  "day_file": "data/2026/12/2026-12-04T07.jsonl",
  "retention_removed_files": 118,
