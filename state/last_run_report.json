@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T18:28:25Z",
+ "ts": "2026-12-04T18:40:25Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -153,7 +153,7 @@
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 27,
+   "events_returned": 26,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -327,7 +327,7 @@
   {
    "url": "search:FURIA",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -420,7 +420,7 @@
    },
    {
     "t": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: PlayTime vs GamerLegion (BO3) - DreamLeague Group Stage",
@@ -591,10 +591,6 @@
   ],
   "search:PGL": [
    {
-    "t": "Counter-Strike: FURIA vs THE ONE (BO3) - PGL Major Singapore Stage 3",
-    "closed": true
-   },
-   {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
@@ -608,6 +604,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Qualify to Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    }
   ],
@@ -650,7 +650,7 @@
    },
    {
     "t": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: PlayTime vs GamerLegion (BO3) - DreamLeague Group Stage",
@@ -979,16 +979,16 @@
     "closed": false
    },
    {
-    "t": "Valorant: MC3D Esports vs Frankie's Friends (BO3) - VCT Pacific Kickof",
-    "closed": true
-   },
-   {
     "t": "Valorant: Fourdaboy vs GODX (BO3) - VCT Pacific Kickoff: Thailand Clos",
     "closed": false
    },
    {
-    "t": "Valorant: Team MIO vs Fortune Puwa (BO3) - VCT Pacific Kickoff: Rest o",
-    "closed": true
+    "t": "Valorant: XOXO-01 vs GODX (BO3) - VCT Pacific Kickoff: Thailand Closed",
+    "closed": false
+   },
+   {
+    "t": "Valorant: VOODOO ESPORTS vs Team MIO (BO3) - VCT Pacific Kickoff: Rest",
+    "closed": false
    }
   ],
   "search:Challengers League": [
@@ -1125,10 +1125,6 @@
   ],
   "search:FURIA": [
    {
-    "t": "Counter-Strike: FURIA vs THE ONE (BO3) - PGL Major Singapore Stage 3",
-    "closed": true
-   },
-   {
     "t": "Will FURIA Make a Roster Change by December 31?",
     "closed": false
    },
@@ -1142,6 +1138,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Reach the Grand Final",
+    "closed": false
+   },
+   {
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ],
@@ -1261,7 +1261,6 @@
   "search:Team Spirit",
   "search:The International",
   "search:United21",
-  "search:VCT Americas",
   "search:Valorant",
   "search:Vitality",
   "search:Worlds 2026"
@@ -1553,9 +1552,9 @@
    ]
   }
  ],
- "events": 577,
- "markets": 2391,
- "markets_dropped_by_volume_floor": 3624,
+ "events": 576,
+ "markets": 2392,
+ "markets_dropped_by_volume_floor": 3623,
  "day_file": "data/2026/12/2026-12-04T18.jsonl",
  "retention_removed_files": 118,
  "status": "ok"
