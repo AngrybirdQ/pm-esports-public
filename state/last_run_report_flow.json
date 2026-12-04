@@ -1,17 +1,39 @@
 {
- "ts": "2026-12-04T19:34:50Z",
+ "ts": "2026-12-04T19:48:21Z",
  "sources": [],
- "errors": [],
+ "errors": [
+  "API-DEPRECATED 8 urls: 404 https://clob.polymarket.com/book?token_id=61248883059015273665992856335193491303306852951073478713773153655933"
+ ],
  "stage": "flow",
- "markets": 2394,
+ "markets": 2382,
  "trades_markets_queried": 270,
- "trades_watchlist_markets": 379,
- "trades_collected": 2068,
- "anomalies_detected": 161,
- "anomalies_new": 161,
+ "trades_watchlist_markets": 383,
+ "trades_collected": 1739,
+ "anomalies_detected": 171,
+ "anomalies_new": 171,
  "history_debug": [],
  "history_conditions_new": 0,
- "books_markets": 454,
- "books_rows": 622,
- "status": "ok"
+ "books_errors": [
+  "6124888305: HTTP 404 (api deprecated)",
+  "6124888305: HTTP 404 (api deprecated)",
+  "6178458710: HTTP 404 (api deprecated)",
+  "6178458710: HTTP 404 (api deprecated)",
+  "5813694120: HTTP 404 (api deprecated)",
+  "5813694120: HTTP 404 (api deprecated)",
+  "6414253647: HTTP 404 (api deprecated)",
+  "6414253647: HTTP 404 (api deprecated)"
+ ],
+ "books_markets": 455,
+ "books_rows": 606,
+ "status": "ok",
+ "api_deprecated": [
+  "404 https://clob.polymarket.com/book?token_id=61248883059015273665992856335193491303306852951073478713773153655933",
+  "404 https://clob.polymarket.com/book?token_id=61248883059015273665992856335193491303306852951073478713773153655933",
+  "404 https://clob.polymarket.com/book?token_id=61784587100469082987855425497660386777933085348907415609047416397949",
+  "404 https://clob.polymarket.com/book?token_id=61784587100469082987855425497660386777933085348907415609047416397949",
+  "404 https://clob.polymarket.com/book?token_id=58136941209952141606681828459233499810318050064650868952591985999892",
+  "404 https://clob.polymarket.com/book?token_id=58136941209952141606681828459233499810318050064650868952591985999892",
+  "404 https://clob.polymarket.com/book?token_id=64142536479703553286006373064843500216990116676754902206882220439087",
+  "404 https://clob.polymarket.com/book?token_id=64142536479703553286006373064843500216990116676754902206882220439087"
+ ]
 }
