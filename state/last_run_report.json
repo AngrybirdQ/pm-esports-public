@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T17:36:20Z",
+ "ts": "2026-12-04T17:49:14Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 38,
+   "events_returned": 37,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 38,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 38,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -415,15 +415,11 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Liquid vs OG (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: Team Nemesis vs LEGION (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: 1win vs CyberHero (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -486,7 +486,7 @@
    },
    {
     "t": "Valorant: LFT vs Fennel (BO3) - VCT Pacific Kickoff: Japan - Qualifier",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: F9 EICAR vs Barça eSports (BO5) - VCT EMEA Kickoff: Europe -",
@@ -497,7 +497,7 @@
     "closed": false
    },
    {
-    "t": "Valorant: DRX vs Not Outdone Anywhere (BO3) - VCT Pacific Kickoff: Kor",
+    "t": "Valorant: Shopify Rebellion Black vs Oafs (BO3) - VCT Americas Kickoff",
     "closed": false
    }
   ],
@@ -654,7 +654,7 @@
    },
    {
     "t": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: PlayTime vs GamerLegion (BO3) - DreamLeague Group Stage",
@@ -744,7 +744,7 @@
   "search:European Pro League": [
    {
     "t": "Counter-Strike: ABT Esports vs Spirit Academy Green (BO3) - European P",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: XI Esport vs Sangal ALTERS (BO3) - European Pro League",
@@ -957,26 +957,26 @@
     "closed": false
    },
    {
+    "t": "Valorant: Elevate vs 2GAME Esports (BO3) - VCT Americas Kickoff: Brazi",
+    "closed": false
+   },
+   {
     "t": "Valorant: Team Solid vs Mafiosos (BO3) - VCT Americas Kickoff: Brazil ",
     "closed": false
    },
    {
     "t": "Valorant: Contra vs Chivas Esports (BO3) - VCT Americas Kickoff: LATAM",
     "closed": false
-   },
-   {
-    "t": "Valorant: Leones vs Fuego (BO3) - VCT Americas Kickoff: LATAM North - ",
-    "closed": false
    }
   ],
   "search:VCT Pacific": [
    {
     "t": "Valorant: LFT vs Fennel (BO3) - VCT Pacific Kickoff: Japan - Qualifier",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: DRX vs Not Outdone Anywhere (BO3) - VCT Pacific Kickoff: Kor",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: REJECT vs Murash (BO3) - VCT Pacific Kickoff: Japan - Qualif",
@@ -1082,7 +1082,7 @@
   "search:Team Spirit": [
    {
     "t": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Will Team Spirit Make a Roster Change by December 31?",
@@ -1148,7 +1148,7 @@
   "search:Natus Vincere": [
    {
     "t": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore S",
@@ -1261,7 +1261,6 @@
   "search:Team Spirit",
   "search:The International",
   "search:United21",
-  "search:VCT Americas",
   "search:Valorant",
   "search:Vitality",
   "search:Worlds 2026"
@@ -1553,8 +1552,8 @@
    ]
   }
  ],
- "events": 583,
- "markets": 2390,
+ "events": 580,
+ "markets": 2387,
  "markets_dropped_by_volume_floor": 3601,
  "day_file": "data/2026/12/2026-12-04T17.jsonl",
  "retention_removed_files": 118,
