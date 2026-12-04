@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T23:55:21Z",
+ "ts": "2026-12-04T00:09:47Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -309,7 +309,7 @@
   {
    "url": "search:MOUZ",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -494,7 +494,7 @@
    },
    {
     "t": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualif",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: EL LEGADO vs ARG.MIX (BO3) - VCT Americas Kickoff: LATAM Sou",
@@ -823,15 +823,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: 33 vs Hype Tech (BO3) - CCT Europe Series #15 Playoffs",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: Phantom vs Donstu Esports (BO3) - CCT Europe Group Sta",
     "closed": false
    },
    {
     "t": "Counter-Strike: maybe vs Nice Try (BO3) - CCT Europe Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    }
   ],
@@ -1063,10 +1063,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: MOUZ NXT vs Lavked (BO3) - ESL Challenger League Europ",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: PRIVATE vs MOUZ NXT (BO3) - ESL Challenger League Euro",
     "closed": false
    },
@@ -1076,6 +1072,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Winner",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Qualify to Playoffs",
     "closed": false
    }
   ],
@@ -1553,10 +1553,10 @@
    ]
   }
  ],
- "events": 589,
- "markets": 2419,
- "markets_dropped_by_volume_floor": 3652,
- "day_file": "data/2026/12/2026-12-03T23.jsonl",
- "retention_removed_files": 116,
+ "events": 588,
+ "markets": 2395,
+ "markets_dropped_by_volume_floor": 3651,
+ "day_file": "data/2026/12/2026-12-04T00.jsonl",
+ "retention_removed_files": 118,
  "status": "ok"
 }
