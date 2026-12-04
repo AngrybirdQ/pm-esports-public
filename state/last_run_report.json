@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T02:29:32Z",
+ "ts": "2026-12-04T02:41:11Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 29,
+   "events_returned": 26,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 29,
+   "events_returned": 27,
    "err": null
   },
   {
@@ -445,11 +445,11 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
+    "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
+    "t": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger Leag",
     "closed": false
    },
    {
@@ -577,25 +577,25 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: ShindeN vs BORRACHEIROS (BO3) - ESL Challenger League ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Isurus vs Galorys (BO3) - ESL Challenger League South ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: DENDELE CS vs BTH (BO3) - ESL Challenger League South ",
+    "t": "Counter-Strike: Turma do Pagode vs Low Cortisol (BO3) - ESL Challenger",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Club 333 vs Without a Roof (BO3) - ESL Challenger Leag",
     "closed": false
    }
   ],
   "search:PGL": [
    {
-    "t": "PGL Major Singapore 2026: Winner",
+    "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
+    "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
    {
@@ -793,6 +793,10 @@
   ],
   "search:United21": [
    {
+    "t": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves (BO3) - United21",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: Fire Flux Esports vs Passion Academy (BO3) - United21 ",
     "closed": false
    },
@@ -806,10 +810,6 @@
    },
    {
     "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Young Ninjas vs Fire Flux Esports (BO3) - United21 Pla",
     "closed": false
    }
   ],
@@ -1024,14 +1024,14 @@
    },
    {
     "t": "Counter-Strike: ShindeN vs BORRACHEIROS (BO3) - ESL Challenger League ",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Isurus vs Galorys (BO3) - ESL Challenger League South ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: DENDELE CS vs BTH (BO3) - ESL Challenger League South ",
+    "t": "Counter-Strike: Turma do Pagode vs Low Cortisol (BO3) - ESL Challenger",
     "closed": false
    }
   ],
@@ -1553,8 +1553,8 @@
    ]
   }
  ],
- "events": 576,
- "markets": 2287,
+ "events": 575,
+ "markets": 2278,
  "markets_dropped_by_volume_floor": 3648,
  "day_file": "data/2026/12/2026-12-04T02.jsonl",
  "retention_removed_files": 118,
