@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T04:18:15Z",
+ "ts": "2026-12-05T04:29:56Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 23,
+   "events_returned": 22,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 23,
+   "events_returned": 22,
    "err": null
   },
   {
@@ -415,11 +415,11 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Nemesis vs Team Tidebound (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: PlayTime vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: PlayTime vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Team Nemesis vs Team Tidebound (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -463,6 +463,10 @@
     "closed": false
    },
    {
+    "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
+    "closed": false
+   },
+   {
     "t": "LoL: France vs Spain (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    },
@@ -472,10 +476,6 @@
    },
    {
     "t": "LoL: Movistar KOI vs Karmine Corp (BO1) - Red Bull League of Its Own G",
-    "closed": false
-   },
-   {
-    "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    }
   ],
@@ -529,10 +529,6 @@
     "closed": false
    },
    {
-    "t": "NCAA Football 2026 American CUSA Conference: Winner",
-    "closed": true
-   },
-   {
     "t": "Oscars 2027: Best International Feature Film Nominations",
     "closed": false
    },
@@ -542,6 +538,10 @@
    },
    {
     "t": "International ODI: Sri Lanka vs England (Game 3) - More Markets",
+    "closed": true
+   },
+   {
+    "t": "International ODI: Sri Lanka vs England (Game 2) - More Markets",
     "closed": true
    }
   ],
@@ -573,10 +573,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: DENDELE CS vs Procyon Gaming (BO3) - ESL Challenger Le",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Turma do Pagode vs BESTIA (BO3) - ESL Challenger Leagu",
     "closed": false
    },
@@ -586,6 +582,10 @@
    },
    {
     "t": "Counter-Strike: BORRACHEIROS vs ALKA (BO3) - ESL Challenger League Sou",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Villainous vs FarmVille (BO3) - ESL Challenger League ",
     "closed": false
    }
   ],
@@ -645,11 +645,11 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: Team Nemesis vs Team Tidebound (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: PlayTime vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: PlayTime vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Team Nemesis vs Team Tidebound (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -1019,10 +1019,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: DENDELE CS vs Procyon Gaming (BO3) - ESL Challenger Le",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Turma do Pagode vs BESTIA (BO3) - ESL Challenger Leagu",
     "closed": false
    },
@@ -1032,6 +1028,10 @@
    },
    {
     "t": "Counter-Strike: BORRACHEIROS vs ALKA (BO3) - ESL Challenger League Sou",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Villainous vs FarmVille (BO3) - ESL Challenger League ",
     "closed": false
    }
   ],
@@ -1553,8 +1553,8 @@
   }
  ],
  "events": 564,
- "markets": 2177,
- "markets_dropped_by_volume_floor": 3665,
+ "markets": 2184,
+ "markets_dropped_by_volume_floor": 3653,
  "day_file": "data/2026/12/2026-12-05T04.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
