@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T18:12:24Z",
+ "ts": "2026-12-05T18:30:05Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -117,7 +117,7 @@
   {
    "url": "search:League of Legends",
    "ok": true,
-   "events_returned": 46,
+   "events_returned": 45,
    "err": null
   },
   {
@@ -195,7 +195,7 @@
   {
    "url": "search:Esports World Cup",
    "ok": true,
-   "events_returned": 48,
+   "events_returned": 47,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 27,
+   "events_returned": 26,
    "err": null
   },
   {
@@ -339,7 +339,7 @@
   {
    "url": "search:G2",
    "ok": true,
-   "events_returned": 30,
+   "events_returned": 29,
    "err": null
   },
   {
@@ -463,11 +463,11 @@
     "closed": false
    },
    {
-    "t": "LoL: G2 Esports vs Movistar KOI (BO1) - Red Bull League of Its Own Gro",
+    "t": "LoL: France vs Spain (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    },
    {
-    "t": "LoL: France vs Spain (BO1) - Red Bull League of Its Own Group Stage",
+    "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    },
    {
@@ -475,7 +475,7 @@
     "closed": false
    },
    {
-    "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
+    "t": "Will T1 win 3+ Red Bull League of Its Own 2026 matches?",
     "closed": false
    }
   ],
@@ -794,7 +794,7 @@
   "search:United21": [
    {
     "t": "Counter-Strike: Passion Academy vs ex-Copenhagen Wolves (BO3) - United",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group B",
@@ -827,11 +827,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: ex-ASTRAL vs maybe (BO3) - CCT Europe Group Stage",
-    "closed": true
+    "t": "Counter-Strike: FORZE Reload vs Donstu Esports (BO3) - CCT Europe Grou",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: FORZE Reload vs Donstu Esports (BO3) - CCT Europe Grou",
+    "t": "Counter-Strike: Phantom vs Hype Tech (BO3) - CCT Europe Group Stage",
     "closed": false
    }
   ],
@@ -1169,10 +1169,6 @@
   ],
   "search:G2": [
    {
-    "t": "LoL: G2 Esports vs Movistar KOI (BO1) - Red Bull League of Its Own Gro",
-    "closed": false
-   },
-   {
     "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    },
@@ -1186,6 +1182,10 @@
    },
    {
     "t": "Counter-Strike: G2 Ares vs Spirit Academy Green (BO3) - European Pro L",
+    "closed": false
+   },
+   {
+    "t": "Will G2 Esports win a VALORANT international in 2027?",
     "closed": false
    }
   ],
@@ -1553,9 +1553,9 @@
    ]
   }
  ],
- "events": 560,
- "markets": 2272,
- "markets_dropped_by_volume_floor": 3678,
+ "events": 557,
+ "markets": 2281,
+ "markets_dropped_by_volume_floor": 3677,
  "day_file": "data/2026/12/2026-12-05T18.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
