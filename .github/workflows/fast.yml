@@ -1,0 +1,34 @@
+name: pm-fast-trades
+# Fast lane (2026-12-06): watchlist trades at ~45s freshness onto branch `fast`.
+# Additive — the main collect pipeline (collect.yml) is untouched. Triggered by
+# the local watchdog (pm_fast_ingest.py, cron every minute) via
+# repository_dispatch event `fast`; one job loops ~49min and never checks out
+# the repo (the 4-job tick chain spends ~105s on checkout per job because
+# data/ at HEAD is ~1.8GB). Chunks carry the exact collect.py trade schema, so
+# PG's trade_key dedupes against the slow lane.
+
+on:
+  repository_dispatch:
+    types: [fast]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  fast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 58
+    steps:
+      - name: fetch fast-lane script (no checkout, always fresh)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          gh api "repos/${{ github.repository }}/contents/scripts/fast_trades.py" \
+            -H "Accept: application/vnd.github.raw" > /tmp/fast_trades.py
+          python3 -c "import ast; ast.parse(open('/tmp/fast_trades.py').read())"
+      - name: loop
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -u /tmp/fast_trades.py
