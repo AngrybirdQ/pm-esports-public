@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T18:30:05Z",
+ "ts": "2026-12-05T18:45:02Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 35,
+   "events_returned": 34,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 42,
+   "events_returned": 41,
    "err": null
   },
   {
@@ -653,11 +653,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Team Yandex vs Natus Vincere (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Team Resilience vs Team Lynx (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Team Resilience vs Team Lynx (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Team Yandex vs Natus Vincere (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -743,10 +743,6 @@
   ],
   "search:European Pro League": [
    {
-    "t": "Counter-Strike: Lunacy Team vs Tulpar (BO3) - European Pro League Grou",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Leo Team vs Drama eSports (BO3) - European Pro League ",
     "closed": false
    },
@@ -760,6 +756,10 @@
    },
    {
     "t": "Counter-Strike: Imperial Academy vs AaB Esport (BO3) - European Pro Le",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: AaB Esport vs BIG Academy (BO3) - European Pro League ",
     "closed": false
    }
   ],
@@ -793,10 +793,6 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: Passion Academy vs ex-Copenhagen Wolves (BO3) - United",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group B",
     "closed": false
    },
@@ -811,6 +807,10 @@
    {
     "t": "Counter-Strike: Young Ninjas vs Fire Flux Esports (BO3) - United21 Pla",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: Passion Academy vs LPH Gaming (BO3) - United21 Group A",
+    "closed": false
    }
   ],
   "search:CCT Europe": [
@@ -819,11 +819,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: LUNTIKI vs FORZE Reload (BO3) - CCT Europe Series #15 ",
+    "t": "Counter-Strike: Nuclear TigeRES vs maybe (BO3) - CCT Europe Series #15",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Nuclear TigeRES vs maybe (BO3) - CCT Europe Series #15",
+    "t": "Counter-Strike: LUNTIKI vs FORZE Reload (BO3) - CCT Europe Series #15 ",
     "closed": false
    },
    {
@@ -1554,8 +1554,8 @@
   }
  ],
  "events": 557,
- "markets": 2281,
- "markets_dropped_by_volume_floor": 3677,
+ "markets": 2284,
+ "markets_dropped_by_volume_floor": 3678,
  "day_file": "data/2026/12/2026-12-05T18.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
