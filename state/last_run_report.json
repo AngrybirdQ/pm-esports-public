@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T00:59:38Z",
+ "ts": "2026-12-05T01:13:00Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 44,
+   "events_returned": 43,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -423,15 +423,15 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Inner Circle vs Team Resilience (BO3) - DreamLeague Group Stag",
-    "closed": false
-   },
-   {
     "t": "Dota 2: PARIVISION vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
     "t": "Dota 2: Team Nemesis vs Team Tidebound (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: OG vs Aurora (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -489,15 +489,15 @@
     "closed": false
    },
    {
+    "t": "Valorant: Contra vs Chivas Esports (BO3) - VCT Americas Kickoff: LATAM",
+    "closed": false
+   },
+   {
     "t": "Valorant: Leones vs Fuego (BO3) - VCT Americas Kickoff: LATAM North - ",
     "closed": false
    },
    {
     "t": "Valorant: Shopify Rebellion Black vs Oafs (BO3) - VCT Americas Kickoff",
-    "closed": false
-   },
-   {
-    "t": "Valorant: Contra vs Chivas Esports (BO3) - VCT Americas Kickoff: LATAM",
     "closed": false
    }
   ],
@@ -645,10 +645,6 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: Team Yandex vs PARIVISION (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Team Tidebound vs Froglings (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -657,11 +653,15 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Inner Circle vs Team Resilience (BO3) - DreamLeague Group Stag",
+    "t": "Dota 2: PARIVISION vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: PARIVISION vs 1win (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Team Nemesis vs Team Tidebound (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: OG vs Aurora (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -957,15 +957,15 @@
     "closed": false
    },
    {
+    "t": "Valorant: Contra vs Chivas Esports (BO3) - VCT Americas Kickoff: LATAM",
+    "closed": false
+   },
+   {
     "t": "Valorant: Leones vs Fuego (BO3) - VCT Americas Kickoff: LATAM North - ",
     "closed": false
    },
    {
     "t": "Valorant: Shopify Rebellion Black vs Oafs (BO3) - VCT Americas Kickoff",
-    "closed": false
-   },
-   {
-    "t": "Valorant: Contra vs Chivas Esports (BO3) - VCT Americas Kickoff: LATAM",
     "closed": false
    }
   ],
@@ -1552,10 +1552,10 @@
    ]
   }
  ],
- "events": 576,
+ "events": 575,
  "markets": 2223,
- "markets_dropped_by_volume_floor": 3673,
- "day_file": "data/2026/12/2026-12-05T00.jsonl",
+ "markets_dropped_by_volume_floor": 3669,
+ "day_file": "data/2026/12/2026-12-05T01.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
