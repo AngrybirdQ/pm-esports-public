@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T15:11:53Z",
+ "ts": "2026-12-05T15:30:06Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -309,7 +309,7 @@
   {
    "url": "search:MOUZ",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 17,
    "err": null
   },
   {
@@ -453,7 +453,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: fnatic vs BIG (BO3) - ROG Journey Playoffs",
+    "t": "Counter-Strike: SAW vs B8 (BO3) - ROG Journey Playoffs",
     "closed": false
    }
   ],
@@ -467,15 +467,15 @@
     "closed": false
    },
    {
+    "t": "LoL: France vs Spain (BO1) - Red Bull League of Its Own Group Stage",
+    "closed": false
+   },
+   {
     "t": "LoL: T1 vs Karmine Corp (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    },
    {
     "t": "LoL: T1 vs Movistar KOI (BO1) - Red Bull League of Its Own Group Stage",
-    "closed": false
-   },
-   {
-    "t": "LoL: France vs Spain (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    }
   ],
@@ -497,8 +497,8 @@
     "closed": false
    },
    {
-    "t": "Valorant: VARREL vs Not Outdone Anywhere (BO5) - VCT Pacific Kickoff: ",
-    "closed": true
+    "t": "Valorant: Galatasaray Esports vs Eternal Fire (BO5) - VCT EMEA Kickoff",
+    "closed": false
    }
   ],
   "search:NBA": [
@@ -511,11 +511,11 @@
     "closed": false
    },
    {
-    "t": "NBA: 2026 NBA Cup MVP",
+    "t": "NBA: 2026-27 MVP",
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 MVP",
+    "t": "NBA: 2026 NBA Cup MVP",
     "closed": false
    },
    {
@@ -607,7 +607,7 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: MVP",
+    "t": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
     "closed": false
    }
   ],
@@ -661,7 +661,7 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Team Nemesis vs Team Tidebound (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Team Yandex vs Natus Vincere (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -975,10 +975,6 @@
     "closed": false
    },
    {
-    "t": "Valorant: VARREL vs Not Outdone Anywhere (BO5) - VCT Pacific Kickoff: ",
-    "closed": true
-   },
-   {
     "t": "Valorant: Jade Lions vs Sharper Esport (BO3) - VCT Pacific Kickoff: So",
     "closed": false
    },
@@ -988,6 +984,10 @@
    },
    {
     "t": "Valorant: GODX vs Oasis Gaming (BO3) - VCT Pacific Kickoff: Southeast ",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Team Secret x BOOM Esports vs Xipto Esports (BO3) - VCT Paci",
     "closed": false
    }
   ],
@@ -1067,15 +1067,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3",
+    "closed": false
+   },
+   {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
    {
     "t": "PGL Major Singapore 2026: Qualify to Playoffs",
-    "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Reach the Grand Final",
     "closed": false
    }
   ],
@@ -1155,15 +1155,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singa",
+    "closed": false
+   },
+   {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
    {
     "t": "PGL Major Singapore 2026: Qualify to Playoffs",
-    "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Reach the Grand Final",
     "closed": false
    }
   ],
@@ -1552,9 +1552,9 @@
    ]
   }
  ],
- "events": 566,
- "markets": 2339,
- "markets_dropped_by_volume_floor": 3637,
+ "events": 567,
+ "markets": 2365,
+ "markets_dropped_by_volume_floor": 3634,
  "day_file": "data/2026/12/2026-12-05T15.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
