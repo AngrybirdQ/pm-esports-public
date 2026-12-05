@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T01:40:44Z",
+ "ts": "2026-12-05T01:52:46Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 28,
+   "events_returned": 26,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 28,
+   "events_returned": 26,
    "err": null
   },
   {
@@ -416,11 +416,11 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: Team Tidebound vs Froglings (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Yellow Submarine vs LGD Gaming (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: PARIVISION vs 1win (BO3) - DreamLeague Group Stage",
@@ -431,7 +431,7 @@
     "closed": false
    },
    {
-    "t": "Dota 2: OG vs Aurora (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: PlayTime vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -577,15 +577,15 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: 33 vs Johnny Speeds (BO3) - ESL Challenger League Euro",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Turma do Pagode vs BESTIA (BO3) - ESL Challenger Leagu",
     "closed": false
    },
    {
     "t": "Counter-Strike: ShindeN vs BARCA (BO3) - ESL Challenger League South A",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: BORRACHEIROS vs ALKA (BO3) - ESL Challenger League Sou",
     "closed": false
    }
   ],
@@ -646,11 +646,11 @@
   "search:DreamLeague": [
    {
     "t": "Dota 2: Team Tidebound vs Froglings (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Yellow Submarine vs LGD Gaming (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: PARIVISION vs 1win (BO3) - DreamLeague Group Stage",
@@ -661,7 +661,7 @@
     "closed": false
    },
    {
-    "t": "Dota 2: OG vs Aurora (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: PlayTime vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -1023,15 +1023,15 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: 33 vs Johnny Speeds (BO3) - ESL Challenger League Euro",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Turma do Pagode vs BESTIA (BO3) - ESL Challenger Leagu",
     "closed": false
    },
    {
     "t": "Counter-Strike: ShindeN vs BARCA (BO3) - ESL Challenger League South A",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: BORRACHEIROS vs ALKA (BO3) - ESL Challenger League Sou",
     "closed": false
    }
   ],
@@ -1552,9 +1552,9 @@
    ]
   }
  ],
- "events": 573,
- "markets": 2223,
- "markets_dropped_by_volume_floor": 3668,
+ "events": 570,
+ "markets": 2218,
+ "markets_dropped_by_volume_floor": 3667,
  "day_file": "data/2026/12/2026-12-05T01.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
