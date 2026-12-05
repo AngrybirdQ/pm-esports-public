@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T16:57:16Z",
+ "ts": "2026-12-05T17:14:56Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 40,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 25,
+   "events_returned": 27,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 25,
+   "events_returned": 27,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -415,15 +415,15 @@
  "search_samples": {
   "search:Dota 2": [
    {
+    "t": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Dota 2: OG vs Aurora (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
     "t": "Dota 2: Team Nemesis vs Team Tidebound (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -446,14 +446,14 @@
    },
    {
     "t": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singap",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: SAW vs B8 (BO3) - ROG Journey Playoffs",
     "closed": false
    },
    {
-    "t": "Counter-Strike: fnatic vs BIG (BO3) - ROG Journey Playoffs",
+    "t": "Counter-Strike: Johnny Speeds vs Inner Circle Academy (BO3) - ESL Chal",
     "closed": false
    }
   ],
@@ -490,7 +490,7 @@
    },
    {
     "t": "Valorant: Bilibili Gaming vs EDward Gaming (BO3) - Esports Shanghai Ma",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: QT DIG∞ vs SCARZ (BO3) - VCT Pacific Kickoff: Japan - Qualif",
@@ -592,7 +592,7 @@
   "search:PGL": [
    {
     "t": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singap",
-    "closed": false
+    "closed": true
    },
    {
     "t": "PGL Major Singapore 2026: Winner",
@@ -645,15 +645,15 @@
   ],
   "search:DreamLeague": [
    {
+    "t": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Dota 2: OG vs Aurora (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
     "t": "Dota 2: Team Nemesis vs Team Tidebound (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -972,7 +972,7 @@
   "search:VCT Pacific": [
    {
     "t": "Valorant: QT DIG∞ vs SCARZ (BO3) - VCT Pacific Kickoff: Japan - Qualif",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: REJECT vs Fennel (BO3) - VCT Pacific Kickoff: Japan - Qualif",
@@ -1104,7 +1104,7 @@
   "search:Falcons": [
    {
     "t": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singap",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Lions vs. Falcons",
@@ -1213,10 +1213,6 @@
   ],
   "search:Liquid": [
    {
-    "t": "Dota 2: Team Liquid vs LEGION (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Team Liquid vs. Team Tidebound",
     "closed": true
    },
@@ -1230,6 +1226,10 @@
    },
    {
     "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "closed": false
+   },
+   {
+    "t": "LoL Offseason: Diable Next Team",
     "closed": false
    }
   ]
@@ -1552,10 +1552,10 @@
    ]
   }
  ],
- "events": 564,
- "markets": 2320,
- "markets_dropped_by_volume_floor": 3635,
- "day_file": "data/2026/12/2026-12-05T16.jsonl",
+ "events": 563,
+ "markets": 2288,
+ "markets_dropped_by_volume_floor": 3640,
+ "day_file": "data/2026/12/2026-12-05T17.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
