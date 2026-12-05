@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T20:42:55Z",
+ "ts": "2026-12-05T21:05:06Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 37,
+   "events_returned": 36,
    "err": null
   },
   {
@@ -117,7 +117,7 @@
   {
    "url": "search:League of Legends",
    "ok": true,
-   "events_returned": 44,
+   "events_returned": 43,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 23,
+   "events_returned": 22,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -195,7 +195,7 @@
   {
    "url": "search:Esports World Cup",
    "ok": true,
-   "events_returned": 44,
+   "events_returned": 42,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 23,
+   "events_returned": 22,
    "err": null
   },
   {
@@ -415,15 +415,11 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: PARIVISION vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Team Nemesis vs Team Tidebound (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: Team Yandex vs Natus Vincere (BO3) - DreamLeague Group Stage",
+    "closed": true
+   },
+   {
+    "t": "Dota 2: GamerLegion vs Froglings (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -453,15 +453,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: BASEMENT BOYS vs Spectre Esports (BO3) - CCT Europe Gr",
+    "t": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singa",
     "closed": false
    }
   ],
   "search:League of Legends": [
-   {
-    "t": "LoL: T1 vs Karmine Corp (BO1) - Red Bull League of Its Own Group Stage",
-    "closed": false
-   },
    {
     "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
@@ -477,6 +473,10 @@
    {
     "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
     "closed": false
+   },
+   {
+    "t": "Will Caedrel Reach Challenger Before the End of the Year?",
+    "closed": false
    }
   ],
   "search:Valorant": [
@@ -489,11 +489,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: Elevate vs Mafiosos (BO5) - VCT Americas Kickoff: Brazil Qua",
+    "t": "Valorant: University War vs EL LEGADO (BO5) - VCT Americas Kickoff: LA",
     "closed": false
    },
    {
-    "t": "Valorant: University War vs EL LEGADO (BO5) - VCT Americas Kickoff: LA",
+    "t": "Valorant: Elevate vs Mafiosos (BO5) - VCT Americas Kickoff: Brazil Qua",
     "closed": false
    },
    {
@@ -569,15 +569,11 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: The Huns Esports vs Wept Xyloid Melancholy (BO3) - ESL",
+    "t": "Counter-Strike: Procyon Gaming vs Low Cortisol (BO3) - ESL Challenger ",
     "closed": false
    },
    {
     "t": "Counter-Strike: PRIVATE vs Johnny Speeds (BO3) - ESL Challenger League",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Procyon Gaming vs Low Cortisol (BO3) - ESL Challenger ",
     "closed": false
    },
    {
@@ -586,6 +582,10 @@
    },
    {
     "t": "Counter-Strike: magic vs Inner Circle Academy (BO3) - ESL Challenger L",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: BESTIA vs Axorfy Gaming (BO3) - ESL Challenger League ",
     "closed": false
    }
   ],
@@ -645,15 +645,11 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: PARIVISION vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Team Nemesis vs Team Tidebound (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: Team Yandex vs Natus Vincere (BO3) - DreamLeague Group Stage",
+    "closed": true
+   },
+   {
+    "t": "Dota 2: GamerLegion vs Froglings (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -816,7 +816,7 @@
   "search:CCT Europe": [
    {
     "t": "Counter-Strike: BASEMENT BOYS vs Spectre Esports (BO3) - CCT Europe Gr",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Nuclear TigeRES vs maybe (BO3) - CCT Europe Series #15",
@@ -953,11 +953,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: Elevate vs Mafiosos (BO5) - VCT Americas Kickoff: Brazil Qua",
+    "t": "Valorant: University War vs EL LEGADO (BO5) - VCT Americas Kickoff: LA",
     "closed": false
    },
    {
-    "t": "Valorant: University War vs EL LEGADO (BO5) - VCT Americas Kickoff: LA",
+    "t": "Valorant: Elevate vs Mafiosos (BO5) - VCT Americas Kickoff: Brazil Qua",
     "closed": false
    },
    {
@@ -1015,15 +1015,11 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: The Huns Esports vs Wept Xyloid Melancholy (BO3) - ESL",
+    "t": "Counter-Strike: Procyon Gaming vs Low Cortisol (BO3) - ESL Challenger ",
     "closed": false
    },
    {
     "t": "Counter-Strike: PRIVATE vs Johnny Speeds (BO3) - ESL Challenger League",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Procyon Gaming vs Low Cortisol (BO3) - ESL Challenger ",
     "closed": false
    },
    {
@@ -1032,6 +1028,10 @@
    },
    {
     "t": "Counter-Strike: magic vs Inner Circle Academy (BO3) - ESL Challenger L",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: BESTIA vs Axorfy Gaming (BO3) - ESL Challenger League ",
     "closed": false
    }
   ],
@@ -1103,11 +1103,11 @@
   ],
   "search:Falcons": [
    {
-    "t": "Lions vs. Falcons",
+    "t": "Western Michigan Broncos vs. Bowling Green Falcons",
     "closed": false
    },
    {
-    "t": "Western Michigan Broncos vs. Bowling Green Falcons",
+    "t": "Lions vs. Falcons",
     "closed": false
    },
    {
@@ -1115,11 +1115,11 @@
     "closed": false
    },
    {
-    "t": "Will Team Falcons Make a Roster Change by December 31?",
+    "t": "Call of Duty: OpTic Texas vs Riyadh Falcons (BO5) - Call of Duty Leagu",
     "closed": false
    },
    {
-    "t": "Call of Duty: OpTic Texas vs Riyadh Falcons (BO5) - Call of Duty Leagu",
+    "t": "Will Team Falcons Make a Roster Change by December 31?",
     "closed": false
    }
   ],
@@ -1148,7 +1148,7 @@
   "search:Natus Vincere": [
    {
     "t": "Dota 2: Team Yandex vs Natus Vincere (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singa",
@@ -1553,10 +1553,10 @@
    ]
   }
  ],
- "events": 548,
- "markets": 2245,
- "markets_dropped_by_volume_floor": 3672,
- "day_file": "data/2026/12/2026-12-05T20.jsonl",
+ "events": 541,
+ "markets": 2211,
+ "markets_dropped_by_volume_floor": 3670,
+ "day_file": "data/2026/12/2026-12-05T21.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
