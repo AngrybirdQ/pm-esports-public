@@ -13,7 +13,6 @@ multi-strategy and every attempt is logged to the report.
 Stdlib only.
 """
 import argparse
-import hashlib
 import json
 import os
 import time
@@ -755,12 +754,6 @@ def detect_anomalies(lines, trades, frames, report):
                 "cost_usd": t["cost_usd"], "wallet": t.get("wallet"),
                 "tx_hash": t.get("tx_hash"),
                 "detail": f"单笔买入 ${t['cost_usd']:,.0f} @ {t['price']:.0%}",
-                # [12-06] deterministic key shared with the local fast lane
-                # (pm_fast_ingest writes the same trade first; PG's anom_key
-                # then dedupes). The line hash cannot be known in advance.
-                "key": hashlib.sha256(
-                    f"big_trade|{t.get('condition_id')}|{t.get('outcome')}|"
-                    f"{t.get('tx_hash')}".encode()).hexdigest(),
             })
     flow = {}
     for t in trades:
