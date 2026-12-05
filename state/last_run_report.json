@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T05:44:05Z",
+ "ts": "2026-12-05T05:59:55Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 26,
+   "events_returned": 25,
    "err": null
   },
   {
@@ -279,7 +279,7 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 26,
+   "events_returned": 25,
    "err": null
   },
   {
@@ -463,11 +463,11 @@
     "closed": false
    },
    {
-    "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
+    "t": "LoL: T1 vs Movistar KOI (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    },
    {
-    "t": "LoL: T1 vs Movistar KOI (BO1) - Red Bull League of Its Own Group Stage",
+    "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
    },
    {
@@ -519,7 +519,7 @@
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 Rookie of the Year",
+    "t": "NBA: 2026-27 MVP",
     "closed": false
    }
   ],
@@ -569,10 +569,6 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: Galorys vs paiN (BO3) - ESL Challenger League South Am",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Villainous vs FarmVille (BO3) - ESL Challenger League ",
     "closed": false
    },
@@ -586,6 +582,10 @@
    },
    {
     "t": "Counter-Strike: EMPIRE vs Club 333 (BO3) - ESL Challenger League North",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Desi Boyz vs Without a Roof (BO3) - ESL Challenger Lea",
     "closed": false
    }
   ],
@@ -815,11 +815,11 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: BASEMENT BOYS vs Spectre Esports (BO3) - CCT Europe Gr",
+    "t": "Counter-Strike: BakS eSports vs MOUZ NXT (BO3) - CCT Europe Group Stag",
     "closed": false
    },
    {
-    "t": "Counter-Strike: BakS eSports vs MOUZ NXT (BO3) - CCT Europe Group Stag",
+    "t": "Counter-Strike: BASEMENT BOYS vs Spectre Esports (BO3) - CCT Europe Gr",
     "closed": false
    },
    {
@@ -1015,10 +1015,6 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: Galorys vs paiN (BO3) - ESL Challenger League South Am",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Villainous vs FarmVille (BO3) - ESL Challenger League ",
     "closed": false
    },
@@ -1032,6 +1028,10 @@
    },
    {
     "t": "Counter-Strike: EMPIRE vs Club 333 (BO3) - ESL Challenger League North",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Desi Boyz vs Without a Roof (BO3) - ESL Challenger Lea",
     "closed": false
    }
   ],
@@ -1553,8 +1553,8 @@
   }
  ],
  "events": 567,
- "markets": 2214,
- "markets_dropped_by_volume_floor": 3622,
+ "markets": 2229,
+ "markets_dropped_by_volume_floor": 3623,
  "day_file": "data/2026/12/2026-12-05T05.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
