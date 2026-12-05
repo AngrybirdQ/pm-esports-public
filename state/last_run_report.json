@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T17:14:56Z",
+ "ts": "2026-12-05T17:28:30Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -117,7 +117,7 @@
   {
    "url": "search:League of Legends",
    "ok": true,
-   "events_returned": 47,
+   "events_returned": 46,
    "err": null
   },
   {
@@ -147,13 +147,13 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 27,
+   "events_returned": 28,
    "err": null
   },
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 24,
+   "events_returned": 23,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 27,
+   "events_returned": 28,
    "err": null
   },
   {
@@ -445,11 +445,11 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singap",
-    "closed": true
+    "t": "Counter-Strike: SAW vs B8 (BO3) - ROG Journey Playoffs",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: SAW vs B8 (BO3) - ROG Journey Playoffs",
+    "t": "Counter-Strike: BIG vs SAW (BO3) - ROG Journey Playoffs",
     "closed": false
    },
    {
@@ -458,10 +458,6 @@
    }
   ],
   "search:League of Legends": [
-   {
-    "t": "LoL: Movistar KOI vs Karmine Corp (BO1) - Red Bull League of Its Own G",
-    "closed": false
-   },
    {
     "t": "LoL: G2 Esports vs Movistar KOI (BO1) - Red Bull League of Its Own Gro",
     "closed": false
@@ -477,6 +473,10 @@
    {
     "t": "LoL: T1 vs Movistar KOI (BO1) - Red Bull League of Its Own Group Stage",
     "closed": false
+   },
+   {
+    "t": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
+    "closed": false
    }
   ],
   "search:Valorant": [
@@ -489,15 +489,15 @@
     "closed": false
    },
    {
-    "t": "Valorant: Bilibili Gaming vs EDward Gaming (BO3) - Esports Shanghai Ma",
-    "closed": true
-   },
-   {
-    "t": "Valorant: QT DIG∞ vs SCARZ (BO3) - VCT Pacific Kickoff: Japan - Qualif",
+    "t": "Valorant: Galatasaray Esports vs Eternal Fire (BO5) - VCT EMEA Kickoff",
     "closed": false
    },
    {
-    "t": "Valorant: Galatasaray Esports vs Eternal Fire (BO5) - VCT EMEA Kickoff",
+    "t": "Valorant: Team Envy vs Shopify Rebellion Black (BO5) - VCT Americas Ki",
+    "closed": false
+   },
+   {
+    "t": "Valorant: REJECT vs Fennel (BO3) - VCT Pacific Kickoff: Japan - Qualif",
     "closed": false
    }
   ],
@@ -591,10 +591,6 @@
   ],
   "search:PGL": [
    {
-    "t": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singap",
-    "closed": true
-   },
-   {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
@@ -608,6 +604,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Qualify to Playoffs",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
     "closed": false
    }
   ],
@@ -971,10 +971,6 @@
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: QT DIG∞ vs SCARZ (BO3) - VCT Pacific Kickoff: Japan - Qualif",
-    "closed": true
-   },
-   {
     "t": "Valorant: REJECT vs Fennel (BO3) - VCT Pacific Kickoff: Japan - Qualif",
     "closed": false
    },
@@ -988,6 +984,10 @@
    },
    {
     "t": "Valorant: GODX vs Oasis Gaming (BO3) - VCT Pacific Kickoff: Southeast ",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Team Secret x BOOM Esports vs Xipto Esports (BO3) - VCT Paci",
     "closed": false
    }
   ],
@@ -1103,10 +1103,6 @@
   ],
   "search:Falcons": [
    {
-    "t": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singap",
-    "closed": true
-   },
-   {
     "t": "Lions vs. Falcons",
     "closed": false
    },
@@ -1120,6 +1116,10 @@
    },
    {
     "t": "Will Team Falcons Make a Roster Change by December 31?",
+    "closed": false
+   },
+   {
+    "t": "Call of Duty: OpTic Texas vs Riyadh Falcons (BO5) - Call of Duty Leagu",
     "closed": false
    }
   ],
@@ -1553,8 +1553,8 @@
   }
  ],
  "events": 563,
- "markets": 2288,
- "markets_dropped_by_volume_floor": 3640,
+ "markets": 2271,
+ "markets_dropped_by_volume_floor": 3661,
  "day_file": "data/2026/12/2026-12-05T17.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
