@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T00:44:45Z",
+ "ts": "2026-12-05T00:59:38Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 45,
+   "events_returned": 44,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Yandex vs PARIVISION (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Tidebound vs Froglings (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: PARIVISION vs 1win (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Team Nemesis vs Team Tidebound (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -453,7 +453,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: DENDELE CS vs Procyon Gaming (BO3) - ESL Challenger Le",
+    "t": "Counter-Strike: Galorys vs paiN (BO3) - ESL Challenger League South Am",
     "closed": false
    }
   ],
@@ -497,7 +497,7 @@
     "closed": false
    },
    {
-    "t": "Valorant: Team Solid vs Mafiosos (BO3) - VCT Americas Kickoff: Brazil ",
+    "t": "Valorant: Contra vs Chivas Esports (BO3) - VCT Americas Kickoff: LATAM",
     "closed": false
    }
   ],
@@ -646,7 +646,7 @@
   "search:DreamLeague": [
    {
     "t": "Dota 2: Team Yandex vs PARIVISION (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Team Tidebound vs Froglings (BO3) - DreamLeague Group Stage",
@@ -957,15 +957,15 @@
     "closed": false
    },
    {
-    "t": "Valorant: Shopify Rebellion Black vs Oafs (BO3) - VCT Americas Kickoff",
-    "closed": false
-   },
-   {
     "t": "Valorant: Leones vs Fuego (BO3) - VCT Americas Kickoff: LATAM North - ",
     "closed": false
    },
    {
-    "t": "Valorant: Team Solid vs Mafiosos (BO3) - VCT Americas Kickoff: Brazil ",
+    "t": "Valorant: Shopify Rebellion Black vs Oafs (BO3) - VCT Americas Kickoff",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Contra vs Chivas Esports (BO3) - VCT Americas Kickoff: LATAM",
     "closed": false
    }
   ],
@@ -1111,11 +1111,11 @@
     "closed": false
    },
    {
-    "t": "Falcons vs. Browns",
+    "t": "Call of Duty: Riyadh Falcons vs Vancouver Surge (BO5) - Call of Duty L",
     "closed": false
    },
    {
-    "t": "Call of Duty: Riyadh Falcons vs Vancouver Surge (BO5) - Call of Duty L",
+    "t": "Falcons vs. Browns",
     "closed": false
    },
    {
@@ -1552,8 +1552,8 @@
    ]
   }
  ],
- "events": 577,
- "markets": 2235,
+ "events": 576,
+ "markets": 2223,
  "markets_dropped_by_volume_floor": 3673,
  "day_file": "data/2026/12/2026-12-05T00.jsonl",
  "retention_removed_files": 122,
