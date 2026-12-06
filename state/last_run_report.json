@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T17:25:20Z",
+ "ts": "2026-12-06T17:40:35Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -420,7 +420,7 @@
    },
    {
     "t": "Dota 2: PlayTime vs Team Nemesis (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Team Liquid vs Team Yandex (BO3) - DreamLeague Group Stage",
@@ -432,7 +432,7 @@
    },
    {
     "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    }
   ],
   "search:Counter-Strike": [
@@ -645,10 +645,6 @@
     "closed": false
    },
    {
-    "t": "Dota 2: PlayTime vs Team Nemesis (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Liquid vs Team Yandex (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -658,6 +654,10 @@
    },
    {
     "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+    "closed": true
+   },
+   {
+    "t": "Dota 2: PARIVISION vs Aurora (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -1152,7 +1152,7 @@
   "search:Natus Vincere": [
    {
     "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Will Natus Vincere Make a Roster Change by December 31?",
@@ -1556,9 +1556,9 @@
    ]
   }
  ],
- "events": 530,
- "markets": 2136,
- "markets_dropped_by_volume_floor": 4047,
+ "events": 528,
+ "markets": 2106,
+ "markets_dropped_by_volume_floor": 4048,
  "day_file": "data/2026/12/2026-12-06T17.jsonl",
  "retention_removed_files": 100,
  "status": "ok"
