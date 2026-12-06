@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T23:05:30Z",
+ "ts": "2026-12-06T23:20:21Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 46,
+   "events_returned": 45,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 19,
+   "events_returned": 18,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Yellow Submarine vs Team Lynx (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: LGD Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -433,6 +429,10 @@
    {
     "t": "Dota 2: Team Resilience vs Froglings (BO3) - DreamLeague Group Stage",
     "closed": false
+   },
+   {
+    "t": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Group Stage",
+    "closed": false
    }
   ],
   "search:Counter-Strike": [
@@ -446,7 +446,7 @@
    },
    {
     "t": "Counter-Strike: Nuclear TigeRES vs 33 (BO3) - CCT Europe Series #15 Pl",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Infinite vs UNiTY esports (BO3) - CCT Europe Series #1",
@@ -581,11 +581,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: LAG Gaming vs Without a Roof (BO3) - ESL Challenger Le",
+    "t": "Counter-Strike: Axorfy Gaming vs ALKA (BO3) - ESL Challenger League So",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Axorfy Gaming vs ALKA (BO3) - ESL Challenger League So",
+    "t": "Counter-Strike: LAG Gaming vs Without a Roof (BO3) - ESL Challenger Le",
     "closed": false
    }
   ],
@@ -645,10 +645,6 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: Yellow Submarine vs Team Lynx (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: LGD Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: Team Resilience vs Froglings (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -824,7 +824,7 @@
   "search:CCT Europe": [
    {
     "t": "Counter-Strike: Nuclear TigeRES vs 33 (BO3) - CCT Europe Series #15 Pl",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Infinite vs UNiTY esports (BO3) - CCT Europe Series #1",
@@ -1096,14 +1096,14 @@
   "search:Falcons": [
    {
     "t": "Navy Midshipmen vs. Air Force Falcons",
+    "closed": true
+   },
+   {
+    "t": "Call of Duty: Riyadh Falcons vs Vancouver Surge (BO5) - Call of Duty L",
     "closed": false
    },
    {
     "t": "Falcons vs. Browns",
-    "closed": false
-   },
-   {
-    "t": "Call of Duty: Riyadh Falcons vs Vancouver Surge (BO5) - Call of Duty L",
     "closed": false
    },
    {
@@ -1139,11 +1139,11 @@
   ],
   "search:Natus Vincere": [
    {
-    "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Group Stage",
+    "t": "Will Natus Vincere Make a Roster Change by December 31?",
     "closed": false
    },
    {
-    "t": "Will Natus Vincere Make a Roster Change by December 31?",
+    "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -1544,9 +1544,9 @@
    ]
   }
  ],
- "events": 538,
- "markets": 1998,
- "markets_dropped_by_volume_floor": 3764,
+ "events": 536,
+ "markets": 1981,
+ "markets_dropped_by_volume_floor": 3622,
  "day_file": "data/2026/12/2026-12-06T23.jsonl",
  "retention_removed_files": 100,
  "status": "ok"
