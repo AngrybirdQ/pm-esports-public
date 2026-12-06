@@ -1,41 +1,17 @@
 {
- "ts": "2026-12-06T04:39:07Z",
+ "ts": "2026-12-06T04:53:57Z",
  "sources": [],
- "errors": [
-  "API-DEPRECATED 10 urls: 404 https://clob.polymarket.com/book?token_id=47950082760305298510663955054607824841296101902838505933700149334760"
- ],
+ "errors": [],
  "stage": "flow",
- "markets": 2112,
+ "markets": 2100,
  "trades_markets_queried": 270,
  "trades_watchlist_markets": 342,
- "trades_collected": 1177,
- "anomalies_detected": 46,
- "anomalies_new": 46,
+ "trades_collected": 1002,
+ "anomalies_detected": 38,
+ "anomalies_new": 38,
  "history_debug": [],
  "history_conditions_new": 0,
- "books_errors": [
-  "4795008276: HTTP 404 (api deprecated)",
-  "4795008276: HTTP 404 (api deprecated)",
-  "9010665308: HTTP 404 (api deprecated)",
-  "9010665308: HTTP 404 (api deprecated)",
-  "6403604069: HTTP 404 (api deprecated)",
-  "6403604069: HTTP 404 (api deprecated)",
-  "7324028300: HTTP 404 (api deprecated)",
-  "7324028300: HTTP 404 (api deprecated)",
-  "5604052533: HTTP 404 (api deprecated)",
-  "5604052533: HTTP 404 (api deprecated)"
- ],
  "books_markets": 367,
- "books_rows": 620,
- "status": "ok",
- "api_deprecated": [
-  "404 https://clob.polymarket.com/book?token_id=47950082760305298510663955054607824841296101902838505933700149334760",
-  "404 https://clob.polymarket.com/book?token_id=47950082760305298510663955054607824841296101902838505933700149334760",
-  "404 https://clob.polymarket.com/book?token_id=90106653086567025935006474185919168190972480817537323732318326366260",
-  "404 https://clob.polymarket.com/book?token_id=90106653086567025935006474185919168190972480817537323732318326366260",
-  "404 https://clob.polymarket.com/book?token_id=64036040698078301500887549894064755223917371607886972396368723688541",
-  "404 https://clob.polymarket.com/book?token_id=64036040698078301500887549894064755223917371607886972396368723688541",
-  "404 https://clob.polymarket.com/book?token_id=73240283004077448226000498604289746912105111200826192322923674263119",
-  "404 https://clob.polymarket.com/book?token_id=73240283004077448226000498604289746912105111200826192322923674263119"
- ]
+ "books_rows": 626,
+ "status": "ok"
 }
