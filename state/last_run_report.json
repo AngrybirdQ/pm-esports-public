@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T16:51:09Z",
+ "ts": "2026-12-06T17:10:51Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 19,
+   "events_returned": 20,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 43,
    "err": null
   },
   {
@@ -415,15 +415,15 @@
  "search_samples": {
   "search:Dota 2": [
    {
+    "t": "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Dota 2: PlayTime vs Team Nemesis (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
     "t": "Dota 2: Team Liquid vs Team Yandex (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -582,7 +582,7 @@
    },
    {
     "t": "Counter-Strike: KZG vs Staqued (BO3) - ESL Challenger League Oceania C",
-    "closed": false
+    "closed": true
    }
   ],
   "search:PGL": [
@@ -641,15 +641,15 @@
   ],
   "search:DreamLeague": [
    {
+    "t": "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Dota 2: PlayTime vs Team Nemesis (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
     "t": "Dota 2: Team Liquid vs Team Yandex (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -783,11 +783,11 @@
   ],
   "search:Elisa Open Suomi": [
    {
-    "t": "NHL Hart Memorial Trophy Winner",
+    "t": "NHL Ted Lindsay Award Winner",
     "closed": false
    },
    {
-    "t": "NHL Ted Lindsay Award Winner",
+    "t": "NHL Hart Memorial Trophy Winner",
     "closed": false
    },
    {
@@ -823,11 +823,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: WBT vs LUNTIKI (BO3) - CCT Europe Series #15 Playoffs",
+    "t": "Counter-Strike: Nuclear TigeRES vs 33 (BO3) - CCT Europe Series #15 Pl",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Nuclear TigeRES vs 33 (BO3) - CCT Europe Series #15 Pl",
+    "t": "Counter-Strike: WBT vs LUNTIKI (BO3) - CCT Europe Series #15 Playoffs",
     "closed": false
    },
    {
@@ -1036,7 +1036,7 @@
    },
    {
     "t": "Counter-Strike: KZG vs Staqued (BO3) - ESL Challenger League Oceania C",
-    "closed": false
+    "closed": true
    }
   ],
   "search:Vitality": [
@@ -1556,10 +1556,10 @@
    ]
   }
  ],
- "events": 526,
- "markets": 2128,
- "markets_dropped_by_volume_floor": 4020,
- "day_file": "data/2026/12/2026-12-06T16.jsonl",
+ "events": 528,
+ "markets": 2147,
+ "markets_dropped_by_volume_floor": 4019,
+ "day_file": "data/2026/12/2026-12-06T17.jsonl",
  "retention_removed_files": 100,
  "status": "ok"
 }
