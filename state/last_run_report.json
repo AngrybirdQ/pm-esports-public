@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T04:18:55Z",
+ "ts": "2026-12-06T04:35:12Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 22,
+   "events_returned": 21,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 22,
+   "events_returned": 21,
    "err": null
   },
   {
@@ -449,11 +449,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Procyon Gaming vs Low Cortisol (BO3) - ESL Challenger ",
-    "closed": true
+    "t": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singa",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singa",
+    "t": "Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3",
     "closed": false
    }
   ],
@@ -569,10 +569,6 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: Procyon Gaming vs Low Cortisol (BO3) - ESL Challenger ",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: BESTIA vs Axorfy Gaming (BO3) - ESL Challenger League ",
     "closed": false
    },
@@ -586,6 +582,10 @@
    },
    {
     "t": "Counter-Strike: Detonate vs EMPIRE (BO3) - ESL Challenger League North",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: regain vs Villainous (BO3) - ESL Challenger League Nor",
     "closed": false
    }
   ],
@@ -607,7 +607,7 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
+    "t": "PGL Major Singapore 2026: MVP",
     "closed": false
    }
   ],
@@ -1015,10 +1015,6 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: Procyon Gaming vs Low Cortisol (BO3) - ESL Challenger ",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: BESTIA vs Axorfy Gaming (BO3) - ESL Challenger League ",
     "closed": false
    },
@@ -1032,6 +1028,10 @@
    },
    {
     "t": "Counter-Strike: Detonate vs EMPIRE (BO3) - ESL Challenger League North",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: regain vs Villainous (BO3) - ESL Challenger League Nor",
     "closed": false
    }
   ],
@@ -1554,8 +1554,8 @@
   }
  ],
  "events": 539,
- "markets": 2110,
- "markets_dropped_by_volume_floor": 3772,
+ "markets": 2112,
+ "markets_dropped_by_volume_floor": 3769,
  "day_file": "data/2026/12/2026-12-06T04.jsonl",
  "retention_removed_files": 100,
  "status": "ok"
