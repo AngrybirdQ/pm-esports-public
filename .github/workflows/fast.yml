@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  actions: read        # start guard lists this workflow's in-progress runs
 
 jobs:
   fast:
