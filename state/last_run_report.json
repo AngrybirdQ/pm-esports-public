@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T12:30:05Z",
+ "ts": "2026-12-06T12:45:16Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 50,
+   "events_returned": 49,
    "err": null
   },
   {
@@ -153,7 +153,7 @@
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 23,
+   "events_returned": 22,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -419,11 +419,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Team Liquid vs Team Yandex (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Team Liquid vs Team Yandex (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -431,7 +431,7 @@
     "closed": false
    },
    {
-    "t": "Dota 2: PARIVISION vs Aurora (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -445,23 +445,19 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: NIP vs Legacy (BO3) - PGL Major Singapore Stage 3",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singa",
     "closed": false
    },
    {
     "t": "Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: XMETA vs GenOne (BO3) - CCT Europe Series #15 Playoffs",
+    "closed": false
    }
   ],
   "search:League of Legends": [
-   {
-    "t": "Will Caedrel Reach Challenger Before the End of the Year?",
-    "closed": false
-   },
    {
     "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
     "closed": false
@@ -476,6 +472,10 @@
    },
    {
     "t": "LoL: Karmine Corp Blue Stars vs Project Conquerors (BO5) - Nexus Leagu",
+    "closed": false
+   },
+   {
+    "t": "Hall of Legends 2027 Inductee",
     "closed": false
    }
   ],
@@ -493,11 +493,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: REJECT vs Fennel (BO3) - VCT Pacific Kickoff: Japan - Qualif",
+    "t": "Valorant: SCARZ vs REJECT (BO3) - VCT Pacific Kickoff: Japan - Qualifi",
     "closed": false
    },
    {
-    "t": "Valorant: SCARZ vs REJECT (BO3) - VCT Pacific Kickoff: Japan - Qualifi",
+    "t": "Valorant: Galatasaray Esports vs Eternal Fire (BO5) - VCT EMEA Kickoff",
     "closed": false
    }
   ],
@@ -591,10 +591,6 @@
   ],
   "search:PGL": [
    {
-    "t": "Counter-Strike: NIP vs Legacy (BO3) - PGL Major Singapore Stage 3",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singa",
     "closed": false
    },
@@ -608,6 +604,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: MVP",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Qualify to Playoffs",
     "closed": false
    }
   ],
@@ -649,6 +649,10 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Team Liquid vs Team Yandex (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -657,11 +661,7 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: PARIVISION vs Aurora (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -983,10 +983,6 @@
     "closed": false
    },
    {
-    "t": "Valorant: REJECT vs Fennel (BO3) - VCT Pacific Kickoff: Japan - Qualif",
-    "closed": false
-   },
-   {
     "t": "Valorant: SCARZ vs REJECT (BO3) - VCT Pacific Kickoff: Japan - Qualifi",
     "closed": false
    },
@@ -996,6 +992,10 @@
    },
    {
     "t": "Valorant: Jade Lions vs Sharper Esport (BO3) - VCT Pacific Kickoff: So",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Fancy United vs M&M (BO3) - VCT Pacific Kickoff: Southeast A",
     "closed": false
    }
   ],
@@ -1561,9 +1561,9 @@
    ]
   }
  ],
- "events": 532,
- "markets": 2144,
- "markets_dropped_by_volume_floor": 4036,
+ "events": 531,
+ "markets": 2158,
+ "markets_dropped_by_volume_floor": 4035,
  "day_file": "data/2026/12/2026-12-06T12.jsonl",
  "retention_removed_files": 100,
  "status": "ok"
