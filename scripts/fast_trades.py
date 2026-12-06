@@ -16,7 +16,9 @@ nothing in the main pipeline:
                       via the contents API — no git worktree, no rebase, no
                       push race with the main pipeline (separate branch)
     4. heartbeat     : state/fast_heartbeat.json @ branch fast (liveness for
-                      the local watchdog; quiet periods produce no chunks)
+                      the local watchdog; written at the top of EVERY loop so
+                      a slow poll cannot delay it; quiet periods produce no
+                      chunks)
     5. hourly squash : the branch is rewritten as ONE parentless commit that
                       keeps only the last KEEP_HOURS of chunks + index +
                       heartbeat, so the branch never grows.
@@ -51,7 +53,9 @@ DATA_API = "https://data-api.polymarket.com/v2/trades"
 BATCH = 20          # data-api /v2/trades: <=20 condition ids per request
 THREADS = 8
 HOT_MIN = 20        # a market traded within this window is polled every loop
-HEARTBEAT_S = 100
+# < LOOP_S: beaten at the top of every loop (~45s). 12-06: at 100 it was only
+# due every 3rd loop (~136s), a hair under the watchdog's 150s stale threshold.
+HEARTBEAT_S = 40
 INDEX_TTL_S = 600
 WORKFLOW_FILE = "fast.yml"   # in-progress runs listing for the start guard
 SETTLE_S = 6                 # give the runs listing time to show this job
@@ -391,6 +395,7 @@ def main():
     hb_sha, last_hb = None, 0.0
     iter_no, squashed_slot, total_new, total_req, total_err = 0, None, 0, 0, 0
     empty_since = None
+    stats = [0, 0, 0, 0]      # last loop's (polled, req, errs, markets) for beat()
 
     def beat(polled, nreq, nerr, markets):
         """Heartbeat: after a chunk, every HEARTBEAT_S when quiet, and while
@@ -413,6 +418,7 @@ def main():
     while time.time() - started < BUDGET_S:
         t0 = time.time()
         try:
+            beat(*stats)     # liveness first: a slow poll must not delay it
             meta = load_index(state)
             now = now_utc()
             if not meta:
@@ -478,7 +484,8 @@ def main():
                 log("iter %d: polled %d mk / %d req, no new trades, errs %d "
                     "(%.1fs)" % (iter_no, len(cids), nreq, len(errors),
                                  time.time() - t0))
-            beat(len(cids), nreq, len(errors), len(meta))
+            stats[:] = [len(cids), nreq, len(errors), len(meta)]
+            beat(*stats)     # again only if this loop ran longer than HEARTBEAT_S
         except ApiHttp as e:
             log("iterate error (api): %s" % e)
             time.sleep(5)
