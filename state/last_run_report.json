@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T22:50:29Z",
+ "ts": "2026-12-06T23:05:30Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 20,
+   "events_returned": 19,
    "err": null
   },
   {
@@ -416,7 +416,7 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: Yellow Submarine vs Team Lynx (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: LGD Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
@@ -646,7 +646,7 @@
   "search:DreamLeague": [
    {
     "t": "Dota 2: Yellow Submarine vs Team Lynx (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: LGD Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
@@ -765,10 +765,6 @@
   ],
   "search:ESEA": [
    {
-    "t": "Counter-Strike: Fire Flux Esports vs Spirit Academy Green (BO3) - ESEA",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: OldBoys vs B8 Academy (BO3) - ESEA Advanced Europe Pla",
     "closed": false
    },
@@ -782,6 +778,10 @@
    },
    {
     "t": "Counter-Strike: Banger Gang vs Honvéd (BO1) - ESEA Advanced Europe Reg",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Diamant Esports vs eSuba (BO3) - ESEA Advanced Europe ",
     "closed": false
    }
   ],
@@ -1107,11 +1107,11 @@
     "closed": false
    },
    {
-    "t": "Pro Football: Falcons 2026 Win Total",
+    "t": "Will Team Falcons Make a Roster Change by December 31?",
     "closed": false
    },
    {
-    "t": "Will Team Falcons Make a Roster Change by December 31?",
+    "t": "Pro Football: Falcons 2026 Win Total",
     "closed": false
    }
   ],
@@ -1139,11 +1139,11 @@
   ],
   "search:Natus Vincere": [
    {
-    "t": "Will Natus Vincere Make a Roster Change by December 31?",
+    "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Group Stage",
+    "t": "Will Natus Vincere Make a Roster Change by December 31?",
     "closed": false
    },
    {
@@ -1544,10 +1544,10 @@
    ]
   }
  ],
- "events": 539,
- "markets": 2031,
- "markets_dropped_by_volume_floor": 3817,
- "day_file": "data/2026/12/2026-12-06T22.jsonl",
+ "events": 538,
+ "markets": 1998,
+ "markets_dropped_by_volume_floor": 3764,
+ "day_file": "data/2026/12/2026-12-06T23.jsonl",
  "retention_removed_files": 100,
  "status": "ok"
 }
