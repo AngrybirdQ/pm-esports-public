@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T19:35:26Z",
+ "ts": "2026-12-06T19:50:24Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 49,
+   "events_returned": 48,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 26,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 1,
    "err": null
   },
   {
@@ -481,10 +481,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Fnatic vs Bilibili Gaming (BO5) - Esports Shanghai Masters P",
-    "closed": false
-   },
-   {
     "t": "Valorant: Galatasaray Esports vs Eternal Fire (BO5) - VCT EMEA Kickoff",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: YFP Gaming vs Shopify Rebellion Black (BO5) - VCT Americas K",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Gesichtenhausen vs Enisorail (BO3) - Spike Series Convergenc",
     "closed": false
    }
   ],
@@ -519,7 +519,7 @@
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 Western Conference #1 Seed",
+    "t": "NBA: 2026-27 Most Improved Player",
     "closed": false
    }
   ],
@@ -574,7 +574,7 @@
    },
    {
     "t": "Counter-Strike: TYLOO vs Kaleido Gaming (BO3) - ESL Challenger League ",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: BARCA vs Procyon Gaming (BO3) - ESL Challenger League ",
@@ -1019,23 +1019,7 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: DENDELE CS vs ShindeN (BO3) - ESL Challenger League So",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: paiN vs Turma do Pagode (BO3) - ESL Challenger League ",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: TYLOO vs Kaleido Gaming (BO3) - ESL Challenger League ",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: BARCA vs Procyon Gaming (BO3) - ESL Challenger League ",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Avengers vs Morningstar (BO3) - ESL Challenger League ",
+    "t": "Counter-Strike: Virtus.pro vs Johnny Speeds (BO3) - ESL Challenger Lea",
     "closed": false
    }
   ],
@@ -1123,7 +1107,7 @@
     "closed": false
    },
    {
-    "t": "Pro Football: Falcons 2026 Win Total",
+    "t": "Will Team Falcons Make a Roster Change by December 31?",
     "closed": false
    }
   ],
@@ -1555,9 +1539,9 @@
    ]
   }
  ],
- "events": 525,
- "markets": 2116,
- "markets_dropped_by_volume_floor": 3981,
+ "events": 531,
+ "markets": 2126,
+ "markets_dropped_by_volume_floor": 3912,
  "day_file": "data/2026/12/2026-12-06T19.jsonl",
  "retention_removed_files": 100,
  "status": "ok"
