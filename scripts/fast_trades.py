@@ -20,6 +20,10 @@ nothing in the main pipeline:
     5. hourly squash : the branch is rewritten as ONE parentless commit that
                       keeps only the last KEEP_HOURS of chunks + index +
                       heartbeat, so the branch never grows.
+    3b. start guard  : a non-chain start that finds an earlier run of this
+                      workflow still in progress exits at once (12-06: when
+                      heartbeats could not be written, the watchdog stacked
+                      one job per dispatch). Needs permissions actions:read.
 
 Chunk rows use the exact collect.py trade schema, so PG's trade_key
 (sha256 of tx|outcome|size|ts) dedupes against the slow lane. Stdlib only.
@@ -49,6 +53,8 @@ THREADS = 8
 HOT_MIN = 20        # a market traded within this window is polled every loop
 HEARTBEAT_S = 100
 INDEX_TTL_S = 600
+WORKFLOW_FILE = "fast.yml"   # in-progress runs listing for the start guard
+SETTLE_S = 6                 # give the runs listing time to show this job
 
 
 def now_utc():
@@ -221,6 +227,33 @@ def put_file(path, content, sha=None, message="fast"):
     return res.get("content", {}).get("sha")
 
 
+def file_sha(path):
+    """Current blob sha of a file on BRANCH (None if absent)."""
+    try:
+        return api("GET", "/contents/%s?ref=%s" % (path, BRANCH)).get("sha")
+    except ApiHttp as e:
+        if e.code == 404:
+            return None
+        raise
+
+
+def put_heartbeat(content, sha):
+    """The heartbeat is one shared file that outlives every job. A fresh job
+    holds no sha for it, and a PUT without sha on an existing file is a 422
+    (12-06 restart stall: every heartbeat PUT failed from the 2nd job on, the
+    watchdog kept seeing a stale heartbeat and stacked one job per dispatch).
+    Resolve the sha first; on 409 (another job moved it) resolve once more."""
+    if not sha:
+        sha = file_sha(HEARTBEAT_PATH)
+    try:
+        return put_file(HEARTBEAT_PATH, content, sha=sha, message="fast: heartbeat")
+    except ApiHttp as e:
+        if e.code != 409:
+            raise
+    return put_file(HEARTBEAT_PATH, content, sha=file_sha(HEARTBEAT_PATH),
+                    message="fast: heartbeat")
+
+
 def hour_dir(dt):
     return "data/fast/%s" % dt.strftime("%Y/%m/%d/%H")
 
@@ -292,6 +325,25 @@ def squash():
     return len(drop)
 
 
+def running_runs():
+    """Ids of this workflow's in-progress runs, oldest first ([] if none;
+    None if the listing is unavailable -> the caller relies on the heartbeat)."""
+    try:
+        res = api("GET", "/actions/workflows/%s/runs?status=in_progress&per_page=30"
+                  % WORKFLOW_FILE)
+    except ApiHttp as e:
+        if e.code in (403, 404):
+            return None
+        raise
+    ids = []
+    for r in res.get("workflow_runs") or []:
+        try:
+            ids.append(int(r["id"]))
+        except (KeyError, TypeError, ValueError):
+            continue
+    return sorted(ids)
+
+
 # ---------------------------------------------------------------- main loop
 def main():
     started = time.time()
@@ -316,12 +368,48 @@ def main():
         return 0
     log("lane start run=%s chain=%s loop=%ss budget=%ss (hb age %.0fs)"
         % (run_id, chain, LOOP_S, BUDGET_S, age))
+    # 12-06: heartbeat-independent single-instance guard. If heartbeats cannot
+    # be written the heartbeat says "dead" while a job is still running and
+    # every dispatch stacks another job (5 were running at 12-06T02:55). A
+    # non-chain start yields to any earlier run still in progress; a chained
+    # start is meant to overlap ONE ending job, so it yields only at >= 2.
+    time.sleep(SETTLE_S)
+    try:
+        peers = running_runs()
+    except ApiHttp as e:
+        log("runs listing failed (%s) - heartbeat guard only" % e)
+        peers = None
+    if peers is not None:
+        me = int(run_id) if run_id.isdigit() else 0
+        older = [r for r in peers if r != me and (not me or r < me)]
+        if len(older) >= (2 if chain else 1):
+            log("another lane job in progress (runs %s) - exiting" % older[:3])
+            return 0
 
     state = {"index": {}, "index_ts": 0.0}
     seen, hot = set(), {}
     hb_sha, last_hb = None, 0.0
     iter_no, squashed_slot, total_new, total_req, total_err = 0, None, 0, 0, 0
     empty_since = None
+
+    def beat(polled, nreq, nerr, markets):
+        """Heartbeat: after a chunk, every HEARTBEAT_S when quiet, and while
+        the index is empty. Resolves the shared file's sha itself, so it also
+        works on a restart (12-06: PUT without sha on the existing file = 422)."""
+        nonlocal hb_sha, last_hb
+        if time.time() - last_hb < HEARTBEAT_S:
+            return
+        hb = {"ts": now_utc().strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "run": run_id, "iter": iter_no, "polled": polled,
+              "req": nreq, "errs": nerr,
+              "new_total": total_new, "markets": markets}
+        try:
+            hb_sha = put_heartbeat(json.dumps(hb, ensure_ascii=False), hb_sha)
+            last_hb = time.time()
+        except ApiHttp as e:
+            hb_sha = None       # moved under us / listing hiccup: re-resolve
+            log("heartbeat failed: %s" % e)
+
     while time.time() - started < BUDGET_S:
         t0 = time.time()
         try:
@@ -334,6 +422,7 @@ def main():
                     log("index still empty after 10min - giving up so the "
                         "watchdog can redispatch")
                     return 1
+                beat(0, 0, 0, 0)     # alive even with nothing to poll
                 time.sleep(LOOP_S)
                 continue
             # hourly squash: first iteration of each UTC hour
@@ -389,22 +478,7 @@ def main():
                 log("iter %d: polled %d mk / %d req, no new trades, errs %d "
                     "(%.1fs)" % (iter_no, len(cids), nreq, len(errors),
                                  time.time() - t0))
-            # heartbeat: after a chunk, or every HEARTBEAT_S when quiet
-            if time.time() - last_hb >= HEARTBEAT_S:
-                hb = {"ts": now_utc().strftime("%Y-%m-%dT%H:%M:%SZ"),
-                      "run": run_id, "iter": iter_no, "polled": len(cids),
-                      "req": nreq, "errs": len(errors),
-                      "new_total": total_new, "markets": len(meta)}
-                try:
-                    hb_sha = put_file(HEARTBEAT_PATH,
-                                      json.dumps(hb, ensure_ascii=False),
-                                      sha=hb_sha, message="fast: heartbeat")
-                    last_hb = time.time()
-                except ApiHttp as e:
-                    if e.code == 409:      # blob sha changed under us
-                        hb_sha = None
-                    else:
-                        log("heartbeat failed: %s" % e)
+            beat(len(cids), nreq, len(errors), len(meta))
         except ApiHttp as e:
             log("iterate error (api): %s" % e)
             time.sleep(5)
