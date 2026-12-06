@@ -308,6 +308,9 @@ jobs:
         run: |
           git config user.name "pm-esports-collector"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 12-06: 检出时的基线。冲突恢复时据此甄别"本run改过 / 没碰过"的路径。
+          BASE=$(git rev-parse HEAD)
+          LIST=$(mktemp)
           git add -A data state
           if git diff --cached --quiet; then
             echo "nothing new"
@@ -320,6 +323,25 @@ jobs:
               git rebase --abort 2>/dev/null || true
               git fetch origin main
               git reset --soft origin/main
+              # 12-06: reset --soft 保留的索引 = 本job检出时的旧树+自己的改动, 相对远端提交
+              # 会把"检出之后别人的提交"全部当成删除/回退写回 main(12-05T20:03 实锤: fast lane
+              # 的 scripts/fast_trades.py 与 .github/workflows/fast.yml 被抹掉, collect.py 的
+              # 补丁被回退; 每轮都走此路径时, 任何一方在一轮运行期间的提交都会被静默撤销)。
+              # 逐路径甄别: 索引内容仍等于基线的路径 = 本run没改过 → 索引取远端版本;
+              # 只有本run真正暂存的路径(新增/追加/删除)才保留本job版本。比索引而非工作区:
+              # data/state 之外的未暂存改动本job不会提交, 不能算作"本run改过"。
+              # --no-renames: 删除+新增被识别成改名时只列新名, 旧名的删除会漏判。
+              git diff --cached --name-only -z --no-renames origin/main > "$LIST"
+              while IFS= read -r -d '' p; do
+                if git diff --quiet --cached "$BASE" -- "$p" 2>/dev/null; then
+                  git reset -q origin/main -- "$p" 2>/dev/null || true
+                fi
+              done < "$LIST"
+              rm -f "$LIST"
+              if git diff --cached --quiet; then
+                echo "nothing of ours after recovery"
+                exit 0
+              fi
               git commit -m "data: $(date -u '+%Y-%m-%dT%H:%M:%SZ') rebase-conflict-recovered"
             fi
             git push origin HEAD:main || echo "push race - next run retries"
