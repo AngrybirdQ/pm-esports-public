@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T14:35:17Z",
+ "ts": "2026-12-06T14:50:19Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,19 +147,19 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 19,
    "err": null
   },
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 22,
+   "events_returned": 21,
    "err": null
   },
   {
    "url": "search:Worlds 2026",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 42,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 19,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -423,11 +423,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: RISE vs Team Tidebound (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: RISE vs Team Tidebound (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -450,7 +450,7 @@
    },
    {
     "t": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singa",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Johnny Speeds vs Leo Team (BO3) - CCT Europe Group Sta",
@@ -595,10 +595,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singa",
-    "closed": false
-   },
-   {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
@@ -608,6 +604,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: MVP",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Reach the Grand Final",
     "closed": false
    }
   ],
@@ -653,11 +653,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: RISE vs Team Tidebound (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: RISE vs Team Tidebound (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -1155,10 +1155,6 @@
   ],
   "search:Natus Vincere": [
    {
-    "t": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singa",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -1172,6 +1168,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Qualify to Playoffs",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Reach the Grand Final",
     "closed": false
    }
   ],
@@ -1560,9 +1560,9 @@
    ]
   }
  ],
- "events": 531,
- "markets": 2147,
- "markets_dropped_by_volume_floor": 4034,
+ "events": 532,
+ "markets": 2149,
+ "markets_dropped_by_volume_floor": 4035,
  "day_file": "data/2026/12/2026-12-06T14.jsonl",
  "retention_removed_files": 100,
  "status": "ok"
