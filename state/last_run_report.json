@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T20:20:32Z",
+ "ts": "2026-12-06T20:35:30Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 24,
+   "events_returned": 23,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 22,
+   "events_returned": 21,
    "err": null
   },
   {
@@ -578,11 +578,11 @@
    },
    {
     "t": "Counter-Strike: Wept Xyloid Melancholy vs bLight NV (BO3) - ESL Challe",
-    "closed": false
+    "closed": true
    },
    {
-    "t": "Counter-Strike: NEXVOID vs ex-Alter Ego (BO3) - ESL Challenger League ",
-    "closed": true
+    "t": "Counter-Strike: Axorfy Gaming vs ALKA (BO3) - ESL Challenger League So",
+    "closed": false
    }
   ],
   "search:PGL": [
@@ -823,10 +823,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: WBT vs LUNTIKI (BO3) - CCT Europe Series #15 Playoffs",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Infinite vs UNiTY esports (BO3) - CCT Europe Series #1",
     "closed": false
    },
@@ -836,6 +832,10 @@
    },
    {
     "t": "Counter-Strike: Butterfly vs ex-RUSTEC (BO3) - CCT Europe Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    }
   ],
@@ -1539,9 +1539,9 @@
    ]
   }
  ],
- "events": 528,
- "markets": 2111,
- "markets_dropped_by_volume_floor": 3906,
+ "events": 525,
+ "markets": 2108,
+ "markets_dropped_by_volume_floor": 3899,
  "day_file": "data/2026/12/2026-12-06T20.jsonl",
  "retention_removed_files": 100,
  "status": "ok"
