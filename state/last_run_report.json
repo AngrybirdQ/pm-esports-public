@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T18:10:21Z",
+ "ts": "2026-12-06T18:25:26Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 39,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -419,15 +419,15 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Team Liquid vs Team Yandex (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: RISE vs Team Tidebound (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
     "t": "Dota 2: PARIVISION vs Aurora (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Yellow Submarine vs Team Lynx (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -570,7 +570,7 @@
    },
    {
     "t": "Counter-Strike: 5dads vs Zylic Gaming (BO3) - ESL Challenger League Oc",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: TYLOO vs Kaleido Gaming (BO3) - ESL Challenger League ",
@@ -645,15 +645,15 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Team Liquid vs Team Yandex (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: RISE vs Team Tidebound (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
     "t": "Dota 2: PARIVISION vs Aurora (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Yellow Submarine vs Team Lynx (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -1024,7 +1024,7 @@
    },
    {
     "t": "Counter-Strike: 5dads vs Zylic Gaming (BO3) - ESL Challenger League Oc",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: TYLOO vs Kaleido Gaming (BO3) - ESL Challenger League ",
@@ -1217,10 +1217,6 @@
   ],
   "search:Liquid": [
    {
-    "t": "Dota 2: Team Liquid vs Team Yandex (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Team Liquid vs. Team Tidebound",
     "closed": true
    },
@@ -1234,6 +1230,10 @@
    },
    {
     "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "closed": false
+   },
+   {
+    "t": "VALORANT Offseason: Chronicle Next Team",
     "closed": false
    }
   ]
@@ -1556,9 +1556,9 @@
    ]
   }
  ],
- "events": 526,
- "markets": 2074,
- "markets_dropped_by_volume_floor": 4061,
+ "events": 525,
+ "markets": 2075,
+ "markets_dropped_by_volume_floor": 4055,
  "day_file": "data/2026/12/2026-12-06T18.jsonl",
  "retention_removed_files": 100,
  "status": "ok"
