@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T22:20:34Z",
+ "ts": "2026-12-06T22:35:34Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 46,
+   "events_returned": 45,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 20,
+   "events_returned": 19,
    "err": null
   },
   {
@@ -573,11 +573,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: BARCA vs Procyon Gaming (BO3) - ESL Challenger League ",
+    "t": "Counter-Strike: paiN vs Turma do Pagode (BO3) - ESL Challenger League ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: paiN vs Turma do Pagode (BO3) - ESL Challenger League ",
+    "t": "Counter-Strike: BARCA vs Procyon Gaming (BO3) - ESL Challenger League ",
     "closed": false
    },
    {
@@ -645,10 +645,6 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Yellow Submarine vs Team Lynx (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: Team Spirit vs LEGION (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Team Resilience vs Froglings (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -919,11 +919,11 @@
     "closed": false
    },
    {
-    "t": "Dem sweep & US stake in OpenAI or Anthropic by end of 2027?",
+    "t": "Which companies will the US take a stake in by December 31, 2027?",
     "closed": false
    },
    {
-    "t": "Which companies will the US take a stake in by December 31, 2027?",
+    "t": "Dem sweep & US stake in OpenAI or Anthropic by end of 2027?",
     "closed": false
    }
   ],
@@ -935,7 +935,7 @@
   ],
   "search:BLAST Slam": [
    {
-    "t": "Rainbow Six Siege: Cloud9 vs DarkZero Esports (BO1) - BLAST R6 Major O",
+    "t": "UEFA Champions League: League Phase Last Place",
     "closed": false
    }
   ],
@@ -1077,15 +1077,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Will Team Spirit Make a Roster Change by December 31?",
     "closed": false
    },
    {
     "t": "Will Team Spirit sign a Deadlock roster before 2028?",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -1228,6 +1228,7 @@
  },
  "winning_sources": [
   "search:BLAST",
+  "search:BLAST Slam",
   "search:CCT Europe",
   "search:CCT South America",
   "search:Counter-Strike",
@@ -1544,8 +1545,8 @@
   }
  ],
  "events": 533,
- "markets": 2006,
- "markets_dropped_by_volume_floor": 3810,
+ "markets": 2015,
+ "markets_dropped_by_volume_floor": 3826,
  "day_file": "data/2026/12/2026-12-06T22.jsonl",
  "retention_removed_files": 100,
  "status": "ok"
