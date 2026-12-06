@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T02:05:48Z",
+ "ts": "2026-12-06T03:19:59Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 20,
+   "events_returned": 22,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 25,
+   "events_returned": 24,
    "err": null
   },
   {
@@ -279,7 +279,7 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 8,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 20,
+   "events_returned": 22,
    "err": null
   },
   {
@@ -415,11 +415,15 @@
  "search_samples": {
   "search:Dota 2": [
    {
+    "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Dota 2: RISE vs Team Tidebound (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Team Liquid vs Team Yandex (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -427,11 +431,7 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Amaru Gaming vs Team Synapse (BO3) - Esports Pro Circuit  Deci",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: PlayTime vs Team Nemesis (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -449,11 +449,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: FORZE Reload vs Donstu Esports (BO3) - CCT Europe Grou",
+    "t": "Counter-Strike: Procyon Gaming vs Low Cortisol (BO3) - ESL Challenger ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Procyon Gaming vs Low Cortisol (BO3) - ESL Challenger ",
+    "t": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singa",
     "closed": false
    }
   ],
@@ -515,11 +515,11 @@
     "closed": false
    },
    {
-    "t": "NBA: 2026 NBA Cup MVP",
+    "t": "NBA: 2027 Eastern Conference Champion",
     "closed": false
    },
    {
-    "t": "NBA: 2027 Eastern Conference Champion",
+    "t": "NBA: 2026-27 Most Improved Player",
     "closed": false
    }
   ],
@@ -613,6 +613,10 @@
   ],
   "search:Worlds 2026": [
    {
+    "t": "ON Worlds 2026 Skin Champion",
+    "closed": false
+   },
+   {
     "t": "Bin Worlds 2026 Skin Champion",
     "closed": false
    },
@@ -622,10 +626,6 @@
    },
    {
     "t": "Viper Worlds 2026 Skin Champion",
-    "closed": false
-   },
-   {
-    "t": "ON Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -645,11 +645,15 @@
   ],
   "search:DreamLeague": [
    {
+    "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Dota 2: RISE vs Team Tidebound (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Team Liquid vs Team Yandex (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -657,11 +661,7 @@
     "closed": false
    },
    {
-    "t": "DreamLeague Season 30: Winner",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: PlayTime vs Team Nemesis (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -769,6 +769,10 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: OldBoys vs B8 Academy (BO3) - ESEA Advanced Europe Pla",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: BOJONG vs Fraternity (BO1) - ESEA Advanced Europe Regu",
     "closed": false
    },
@@ -778,10 +782,6 @@
    },
    {
     "t": "Counter-Strike: MTX vs The Chosen Few (BO1) - ESEA Advanced Europe Reg",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Banger Gang vs Honvéd (BO1) - ESEA Advanced Europe Reg",
     "closed": false
    }
   ],
@@ -815,10 +815,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: FORZE Reload vs Donstu Esports (BO3) - CCT Europe Grou",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: XMETA vs GenOne (BO3) - CCT Europe Series #15 Playoffs",
     "closed": false
    },
@@ -832,6 +828,10 @@
    },
    {
     "t": "Counter-Strike: Phantom vs Hype Tech (BO3) - CCT Europe Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Infinite vs UNiTY esports (BO3) - CCT Europe Series #1",
     "closed": false
    }
   ],
@@ -1141,7 +1141,7 @@
     "closed": false
    },
    {
-    "t": "VALORANT Offseason: Skuba Next Team",
+    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
     "closed": false
    }
   ],
@@ -1554,9 +1554,9 @@
   }
  ],
  "events": 538,
- "markets": 2111,
- "markets_dropped_by_volume_floor": 3778,
- "day_file": "data/2026/12/2026-12-06T02.jsonl",
+ "markets": 2108,
+ "markets_dropped_by_volume_floor": 3769,
+ "day_file": "data/2026/12/2026-12-06T03.jsonl",
  "retention_removed_files": 100,
  "status": "ok"
 }
