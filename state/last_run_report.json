@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T16:35:35Z",
+ "ts": "2026-12-06T16:51:09Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 48,
+   "events_returned": 47,
    "err": null
   },
   {
@@ -219,13 +219,13 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 42,
+   "events_returned": 41,
    "err": null
   },
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 23,
+   "events_returned": 22,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -423,15 +423,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Dota 2: RISE vs Team Tidebound (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
     "t": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -493,11 +493,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: SCARZ vs REJECT (BO3) - VCT Pacific Kickoff: Japan - Qualifi",
-    "closed": true
+    "t": "Valorant: YFP Gaming vs Shopify Rebellion Black (BO5) - VCT Americas K",
+    "closed": false
    },
    {
-    "t": "Valorant: YFP Gaming vs Shopify Rebellion Black (BO5) - VCT Americas K",
+    "t": "Valorant: 9z Team vs EL LEGADO (BO5) - VCT Americas Kickoff: LATAM Sou",
     "closed": false
    }
   ],
@@ -801,10 +801,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Fire Flux Esports vs Teletubisie (BO3) - United21 Play",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group B",
     "closed": false
    },
@@ -815,16 +811,16 @@
    {
     "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: Young Ninjas vs Fire Flux Esports (BO3) - United21 Pla",
+    "closed": false
    }
   ],
   "search:CCT Europe": [
    {
     "t": "Counter-Strike: Johnny Speeds vs Leo Team (BO3) - CCT Europe Group Sta",
     "closed": false
-   },
-   {
-    "t": "Counter-Strike: XMETA vs GenOne (BO3) - CCT Europe Series #15 Playoffs",
-    "closed": true
    },
    {
     "t": "Counter-Strike: WBT vs LUNTIKI (BO3) - CCT Europe Series #15 Playoffs",
@@ -836,6 +832,10 @@
    },
    {
     "t": "Counter-Strike: Phantom vs Hype Tech (BO3) - CCT Europe Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Infinite vs UNiTY esports (BO3) - CCT Europe Series #1",
     "closed": false
    }
   ],
@@ -965,19 +965,15 @@
     "closed": false
    },
    {
-    "t": "Valorant: 2GAME Esports vs Elevate (BO5) - VCT Americas Kickoff: Brazi",
+    "t": "Valorant: Leones vs Fuego (BO5) - VCT Americas Kickoff: LATAM North - ",
     "closed": false
    },
    {
-    "t": "Valorant: Leones vs Fuego (BO5) - VCT Americas Kickoff: LATAM North - ",
+    "t": "Valorant: 2GAME Esports vs Elevate (BO5) - VCT Americas Kickoff: Brazi",
     "closed": false
    }
   ],
   "search:VCT Pacific": [
-   {
-    "t": "Valorant: SCARZ vs REJECT (BO3) - VCT Pacific Kickoff: Japan - Qualifi",
-    "closed": true
-   },
    {
     "t": "Valorant: Team Secret x BOOM Esports vs Xipto Esports (BO3) - VCT Paci",
     "closed": false
@@ -992,6 +988,10 @@
    },
    {
     "t": "Valorant: Fancy United vs M&M (BO3) - VCT Pacific Kickoff: Southeast A",
+    "closed": false
+   },
+   {
+    "t": "Valorant: GODX vs Oasis Gaming (BO3) - VCT Pacific Kickoff: Southeast ",
     "closed": false
    }
   ],
@@ -1556,9 +1556,9 @@
    ]
   }
  ],
- "events": 527,
- "markets": 2132,
- "markets_dropped_by_volume_floor": 4021,
+ "events": 526,
+ "markets": 2128,
+ "markets_dropped_by_volume_floor": 4020,
  "day_file": "data/2026/12/2026-12-06T16.jsonl",
  "retention_removed_files": 100,
  "status": "ok"
