@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-06T19:13:15Z",
+ "ts": "2026-12-06T19:24:19Z",
  "sources": [],
  "errors": [],
  "stage": "flow",
- "markets": 2116,
- "trades_markets_queried": 98,
- "trades_watchlist_markets": 0,
- "trades_collected": 3329,
- "anomalies_detected": 147,
- "anomalies_new": 147,
+ "markets": 2113,
+ "trades_markets_queried": 270,
+ "trades_watchlist_markets": 267,
+ "trades_collected": 2733,
+ "anomalies_detected": 172,
+ "anomalies_new": 172,
  "history_debug": [
   {
    "cid": "0x01920f97",
@@ -17,17 +17,17 @@
   },
   {
    "cid": "0x0185e840",
-   "pts": 0,
-   "variant": "none"
+   "pts": 1,
+   "variant": "interval=all&fidelity=1000"
   },
   {
    "cid": "0x019d645a",
-   "pts": 0,
-   "variant": "none"
+   "pts": 1,
+   "variant": "interval=all&fidelity=1000"
   }
  ],
- "history_conditions_new": 1,
- "books_markets": 20,
- "books_rows": 12,
+ "history_conditions_new": 3,
+ "books_markets": 405,
+ "books_rows": 452,
  "status": "ok"
 }
