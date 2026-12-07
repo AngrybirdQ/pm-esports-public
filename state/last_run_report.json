@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T23:06:44Z",
+ "ts": "2026-12-07T23:20:50Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 19,
+   "events_returned": 18,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 22,
+   "events_returned": 21,
    "err": null
   },
   {
@@ -303,7 +303,7 @@
   {
    "url": "search:Vitality",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -765,10 +765,6 @@
   ],
   "search:ESEA": [
    {
-    "t": "Counter-Strike: JUMBO TEAM vs Vitality Academy (BO3) - ESEA Advanced E",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: OLDBOYS- vs Al Ahli (BO3) - ESEA Advanced Europe Playo",
     "closed": false
    },
@@ -782,6 +778,10 @@
    },
    {
     "t": "Counter-Strike: Diamant Esports vs eSuba (BO3) - ESEA Advanced Europe ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: BOJONG vs Fraternity (BO1) - ESEA Advanced Europe Regu",
     "closed": false
    }
   ],
@@ -819,10 +819,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: ex-ASTRAL vs BakS eSports (BO3) - CCT Europe Group Sta",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: FORZE Reload vs BASEMENT BOYS (BO3) - CCT Europe Group",
     "closed": false
    },
@@ -832,6 +828,10 @@
    },
    {
     "t": "Counter-Strike: Nice Try vs Leo Team (BO3) - CCT Europe Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Butterfly vs Donstu Esports (BO3) - CCT Europe Group S",
     "closed": false
    }
   ],
@@ -1005,10 +1005,6 @@
   ],
   "search:Vitality": [
    {
-    "t": "Counter-Strike: JUMBO TEAM vs Vitality Academy (BO3) - ESEA Advanced E",
-    "closed": false
-   },
-   {
     "t": "Will Team Vitality Make a Roster Change by December 31?",
     "closed": false
    },
@@ -1022,6 +1018,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Reach the Grand Final",
+    "closed": false
+   },
+   {
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ],
@@ -1181,12 +1181,12 @@
   ],
   "search:Liquid": [
    {
-    "t": "Dota 2: Team Liquid vs. Team Tidebound",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
     "closed": false
+   },
+   {
+    "t": "Dota 2: Team Liquid vs. Team Tidebound",
+    "closed": true
    },
    {
     "t": "PGL Major Singapore 2026: Winner",
@@ -1519,9 +1519,9 @@
    ]
   }
  ],
- "events": 530,
- "markets": 1913,
- "markets_dropped_by_volume_floor": 3090,
+ "events": 528,
+ "markets": 1894,
+ "markets_dropped_by_volume_floor": 3093,
  "day_file": "data/2026/12/2026-12-07T23.jsonl",
  "retention_removed_files": 113,
  "status": "ok"
