@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T21:21:15Z",
+ "ts": "2026-12-07T21:36:24Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 38,
+   "events_returned": 40,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 25,
+   "events_returned": 23,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 17,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -415,15 +415,15 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: GamerLegion vs Team Nemesis (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
+    "closed": true
+   },
+   {
+    "t": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -431,8 +431,8 @@
     "closed": false
    },
    {
-    "t": "Dota 2: HULIGANI vs LEGION (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "t": "Dota 2: Aurora vs Yellow Submarine (BO3) - DreamLeague Group Stage",
+    "closed": true
    }
   ],
   "search:Counter-Strike": [
@@ -445,15 +445,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Acend vs Infinite (BO3) - ESL Challenger League Europe",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Nuclear TigeRES vs UNiTY esports (BO3) - CCT Europe Se",
     "closed": false
    },
    {
     "t": "Counter-Strike: QUAZAR vs Movistar KOI (BO3) - ESL Challenger League E",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: ex-ASTRAL vs BakS eSports (BO3) - CCT Europe Group Sta",
     "closed": false
    }
   ],
@@ -493,11 +493,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
+    "t": "VALORANT Radiant International Invitational 2026: Winner",
     "closed": false
    },
    {
-    "t": "VALORANT Radiant International Invitational 2026: Winner",
+    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
     "closed": false
    }
   ],
@@ -793,6 +793,10 @@
   ],
   "search:United21": [
    {
+    "t": "Counter-Strike: Teletubisie vs Esport Academy Copenhagen (BO3) - Unite",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group B",
     "closed": false
    },
@@ -806,10 +810,6 @@
    },
    {
     "t": "Counter-Strike: Young Ninjas vs Fire Flux Esports (BO3) - United21 Pla",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Passion Academy vs LPH Gaming (BO3) - United21 Group A",
     "closed": false
    }
   ],
@@ -1049,10 +1049,6 @@
   ],
   "search:Team Spirit": [
    {
-    "t": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Will Team Spirit Make a Roster Change by December 31?",
     "closed": false
    },
@@ -1066,6 +1062,10 @@
    },
    {
     "t": "CS2 Offseason: kyousuke Next Team",
+    "closed": false
+   },
+   {
+    "t": "DreamLeague Season 30: Winner",
     "closed": false
    }
   ],
@@ -1123,15 +1123,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
+    "closed": false
+   },
+   {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
    {
     "t": "DreamLeague Season 30: Winner",
-    "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Reach the Grand Final",
     "closed": false
    }
   ],
@@ -1185,6 +1185,10 @@
     "closed": true
    },
    {
+    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
+    "closed": false
+   },
+   {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
@@ -1195,10 +1199,6 @@
    {
     "t": "DreamLeague Season 30: Winner",
     "closed": false
-   },
-   {
-    "t": "LCS 2027 Split 1: Winner",
-    "closed": false
    }
   ]
  },
@@ -1208,6 +1208,7 @@
   "search:CCT South America",
   "search:Counter-Strike",
   "search:Dota 2",
+  "search:DreamLeague",
   "search:ESEA",
   "search:ESL Challenger",
   "search:Elisa Open Suomi",
@@ -1519,9 +1520,9 @@
    ]
   }
  ],
- "events": 524,
- "markets": 1901,
- "markets_dropped_by_volume_floor": 3087,
+ "events": 526,
+ "markets": 1905,
+ "markets_dropped_by_volume_floor": 3090,
  "day_file": "data/2026/12/2026-12-07T21.jsonl",
  "retention_removed_files": 113,
  "status": "ok"
