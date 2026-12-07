@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T18:11:41Z",
+ "ts": "2026-12-07T18:26:10Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 40,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 35,
+   "events_returned": 34,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 24,
+   "events_returned": 23,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -415,15 +415,11 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
-    "t": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: GamerLegion vs Team Nemesis (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: GamerLegion vs Team Nemesis (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: Team Tidebound vs Team Resilience (BO3) - DreamLeague Group St",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -453,7 +453,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: magic vs WBT Academy (BO3) - ESL Challenger League Eur",
+    "t": "Counter-Strike: Lazer Cats vs Alliance (BO3) - ESL Challenger League E",
     "closed": false
    }
   ],
@@ -497,7 +497,7 @@
     "closed": false
    },
    {
-    "t": "Valorant: Fancy United vs M&M (BO3) - VCT Pacific Kickoff: Southeast A",
+    "t": "Valorant: Gesichtenhausen vs FRG (BO3) - Spike Series Convergence EMEA",
     "closed": false
    }
   ],
@@ -577,11 +577,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: magic vs WBT Academy (BO3) - ESL Challenger League Eur",
+    "t": "Counter-Strike: Lazer Cats vs Alliance (BO3) - ESL Challenger League E",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Lazer Cats vs Alliance (BO3) - ESL Challenger League E",
+    "t": "Counter-Strike: magic vs WBT Academy (BO3) - ESL Challenger League Eur",
     "closed": false
    },
    {
@@ -645,15 +645,11 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
-    "t": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: GamerLegion vs Team Nemesis (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: GamerLegion vs Team Nemesis (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: Team Tidebound vs Team Resilience (BO3) - DreamLeague Group St",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -743,10 +743,6 @@
   ],
   "search:European Pro League": [
    {
-    "t": "Counter-Strike: Fire Flux Esports vs GLITCH (BO3) - European Pro Leagu",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: NAVI Junior vs Prestige (BO3) - European Pro League Gr",
     "closed": false
    },
@@ -760,6 +756,10 @@
    },
    {
     "t": "Counter-Strike: XI Esport vs Sangal ALTERS (BO3) - European Pro League",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Imperial Academy vs AaB Esport (BO3) - European Pro Le",
     "closed": false
    }
   ],
@@ -819,19 +819,19 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Johnny Speeds vs Lunacy Team (BO3) - CCT Europe Group ",
-    "closed": true
+    "t": "Counter-Strike: Nuclear TigeRES vs UNiTY esports (BO3) - CCT Europe Se",
+    "closed": false
    },
    {
     "t": "Counter-Strike: WBT vs UNiTY esports (BO3) - CCT Europe Series #15 Pla",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Nuclear TigeRES vs UNiTY esports (BO3) - CCT Europe Se",
+    "t": "Counter-Strike: FORZE Reload vs BASEMENT BOYS (BO3) - CCT Europe Group",
     "closed": false
    },
    {
-    "t": "Counter-Strike: FORZE Reload vs BASEMENT BOYS (BO3) - CCT Europe Group",
+    "t": "Counter-Strike: Nice Try vs Leo Team (BO3) - CCT Europe Group Stage",
     "closed": false
    }
   ],
@@ -927,7 +927,7 @@
   ],
   "search:BLAST Slam": [
    {
-    "t": "Rainbow Six Siege: Cloud9 vs DarkZero Esports (BO1) - BLAST R6 Major O",
+    "t": "UEFA Champions League: League Phase Last Place",
     "closed": false
    }
   ],
@@ -1025,7 +1025,7 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Reach the Grand Final",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ],
@@ -1039,11 +1039,11 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Reach the Grand Final",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "PGL Major Singapore 2026: Reach the Grand Final",
     "closed": false
    },
    {
@@ -1109,19 +1109,15 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Reach the Grand Final",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "PGL Major Singapore 2026: Reach the Grand Final",
     "closed": false
    }
   ],
   "search:Natus Vincere": [
-   {
-    "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
    {
     "t": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapo",
     "closed": false
@@ -1136,6 +1132,10 @@
    },
    {
     "t": "DreamLeague Season 30: Winner",
+    "closed": false
+   },
+   {
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ],
@@ -1185,10 +1185,6 @@
   ],
   "search:Liquid": [
    {
-    "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Team Liquid vs. Team Tidebound",
     "closed": true
    },
@@ -1203,11 +1199,16 @@
    {
     "t": "DreamLeague Season 30: Winner",
     "closed": false
+   },
+   {
+    "t": "LCS 2027 Split 1: Winner",
+    "closed": false
    }
   ]
  },
  "winning_sources": [
   "search:BLAST",
+  "search:BLAST Slam",
   "search:CCT Europe",
   "search:CCT South America",
   "search:Counter-Strike",
@@ -1523,9 +1524,9 @@
    ]
   }
  ],
- "events": 529,
- "markets": 1955,
- "markets_dropped_by_volume_floor": 3088,
+ "events": 530,
+ "markets": 1973,
+ "markets_dropped_by_volume_floor": 3106,
  "day_file": "data/2026/12/2026-12-07T18.jsonl",
  "retention_removed_files": 113,
  "status": "ok"
