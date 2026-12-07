@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T00:20:28Z",
+ "ts": "2026-12-07T00:35:24Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 45,
+   "events_returned": 43,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -419,19 +419,19 @@
     "closed": false
    },
    {
-    "t": "Dota 2: GamerLegion vs Inner Circle (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Team Spirit vs LEGION (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Resilience vs Froglings (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
     "t": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -449,17 +449,21 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Infinite vs UNiTY esports (BO3) - CCT Europe Series #1",
+    "t": "Counter-Strike: paiN vs Turma do Pagode (BO3) - ESL Challenger League ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: paiN vs Turma do Pagode (BO3) - ESL Challenger League ",
+    "t": "Counter-Strike: Infinite vs UNiTY esports (BO3) - CCT Europe Series #1",
     "closed": false
    }
   ],
   "search:League of Legends": [
    {
     "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
+    "closed": false
+   },
+   {
+    "t": "Will Caedrel Reach Challenger Before the End of the Year?",
     "closed": false
    },
    {
@@ -472,10 +476,6 @@
    },
    {
     "t": "LoL: Karmine Corp Blue Stars vs Project Conquerors (BO5) - Nexus Leagu",
-    "closed": false
-   },
-   {
-    "t": "Hall of Legends 2027 Inductee",
     "closed": false
    }
   ],
@@ -649,19 +649,19 @@
     "closed": false
    },
    {
-    "t": "Dota 2: GamerLegion vs Inner Circle (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Team Spirit vs LEGION (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Resilience vs Froglings (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
     "t": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -823,15 +823,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: Johnny Speeds vs Lunacy Team (BO3) - CCT Europe Group ",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    },
    {
     "t": "Counter-Strike: Favbet vs Oxuji Esports (BO3) - CCT Europe Series 1 Gr",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Clair Obscur vs Julie&cie (BO3) - CCT Europe Closed Qu",
     "closed": false
    }
   ],
@@ -1065,10 +1065,6 @@
   ],
   "search:Team Spirit": [
    {
-    "t": "Dota 2: Team Spirit vs LEGION (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -1082,6 +1078,10 @@
    },
    {
     "t": "CS2 Offseason: m0NESY Next Team",
+    "closed": false
+   },
+   {
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ],
@@ -1536,8 +1536,8 @@
    ]
   }
  ],
- "events": 533,
- "markets": 1958,
+ "events": 531,
+ "markets": 1974,
  "markets_dropped_by_volume_floor": 3283,
  "day_file": "data/2026/12/2026-12-07T00.jsonl",
  "retention_removed_files": 113,
