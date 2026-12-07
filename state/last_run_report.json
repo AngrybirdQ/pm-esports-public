@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T22:05:59Z",
+ "ts": "2026-12-07T22:20:50Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -420,7 +420,7 @@
    },
    {
     "t": "Dota 2: GamerLegion vs Team Nemesis (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
@@ -445,12 +445,12 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Nuclear TigeRES vs UNiTY esports (BO3) - CCT Europe Se",
+    "t": "Counter-Strike: WBT Academy vs Alliance (BO3) - ESL Challenger League ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: QUAZAR vs Movistar KOI (BO3) - ESL Challenger League E",
-    "closed": true
+    "t": "Counter-Strike: Nuclear TigeRES vs UNiTY esports (BO3) - CCT Europe Se",
+    "closed": false
    },
    {
     "t": "Counter-Strike: ex-ASTRAL vs BakS eSports (BO3) - CCT Europe Group Sta",
@@ -649,10 +649,6 @@
     "closed": false
    },
    {
-    "t": "Dota 2: GamerLegion vs Team Nemesis (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: HULIGANI vs LEGION (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Inner Circle vs Froglings (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -1079,11 +1079,11 @@
     "closed": false
    },
    {
-    "t": "Pro Football: Falcons 2026 Win Total",
+    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    },
    {
-    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
+    "t": "Pro Football: Falcons 2026 Win Total",
     "closed": false
    },
    {
@@ -1519,9 +1519,9 @@
    ]
   }
  ],
- "events": 531,
- "markets": 1924,
- "markets_dropped_by_volume_floor": 3089,
+ "events": 530,
+ "markets": 1917,
+ "markets_dropped_by_volume_floor": 3090,
  "day_file": "data/2026/12/2026-12-07T22.jsonl",
  "retention_removed_files": 113,
  "status": "ok"
