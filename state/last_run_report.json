@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T20:41:45Z",
+ "ts": "2026-12-07T21:02:15Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 28,
+   "events_returned": 24,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 2,
+   "events_returned": 1,
    "err": null
   },
   {
@@ -497,7 +497,7 @@
     "closed": false
    },
    {
-    "t": "Valorant: Jade Lions vs Sharper Esport (BO3) - VCT Pacific Kickoff: So",
+    "t": "VALORANT Radiant International Invitational 2026: Winner",
     "closed": false
    }
   ],
@@ -577,16 +577,16 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Lazer Cats vs Alliance (BO3) - ESL Challenger League E",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: magic vs WBT Academy (BO3) - ESL Challenger League Eur",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Team Nemesis vs Inner Circle Academy (BO3) - ESL Chall",
-    "closed": true
+    "t": "Counter-Strike: Turma do Pagode vs BARCA (BO3) - ESL Challenger League",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: WBT Academy vs Alliance (BO3) - ESL Challenger League ",
+    "closed": false
    }
   ],
   "search:PGL": [
@@ -1001,10 +1001,6 @@
    {
     "t": "Counter-Strike: Virtus.pro vs Infinite (BO3) - ESL Challenger League E",
     "closed": false
-   },
-   {
-    "t": "Counter-Strike: Virtus.pro vs Johnny Speeds (BO3) - ESL Challenger Lea",
-    "closed": true
    }
   ],
   "search:Vitality": [
@@ -1213,6 +1209,7 @@
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
+  "search:ESL Challenger",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1522,10 +1519,10 @@
    ]
   }
  ],
- "events": 525,
- "markets": 1932,
- "markets_dropped_by_volume_floor": 3084,
- "day_file": "data/2026/12/2026-12-07T20.jsonl",
+ "events": 526,
+ "markets": 1910,
+ "markets_dropped_by_volume_floor": 3083,
+ "day_file": "data/2026/12/2026-12-07T21.jsonl",
  "retention_removed_files": 113,
  "status": "ok"
 }
