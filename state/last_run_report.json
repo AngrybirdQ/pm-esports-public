@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T13:45:51Z",
+ "ts": "2026-12-07T14:01:33Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 45,
    "err": null
   },
   {
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 42,
+   "events_returned": 41,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 42,
+   "events_returned": 43,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -481,10 +481,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Team Secret x BOOM Esports vs Xipto Esports (BO3) - VCT Paci",
-    "closed": false
-   },
-   {
     "t": "Valorant: GODX vs Oasis Gaming (BO3) - VCT Pacific Kickoff: Southeast ",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "VALORANT Radiant International Invitational 2026: Winner",
+    "closed": false
+   },
+   {
+    "t": "Valorant: CGN Esports vs Enisorail (BO3) - Spike Series Convergence EM",
     "closed": false
    }
   ],
@@ -955,10 +955,6 @@
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: Team Secret x BOOM Esports vs Xipto Esports (BO3) - VCT Paci",
-    "closed": false
-   },
-   {
     "t": "Valorant: GODX vs Oasis Gaming (BO3) - VCT Pacific Kickoff: Southeast ",
     "closed": false
    },
@@ -972,6 +968,10 @@
    },
    {
     "t": "Valorant: FREE RR vs Salamander (BO3) - VCT Pacific Kickoff: Thailand ",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
     "closed": false
    }
   ],
@@ -1519,10 +1519,10 @@
    ]
   }
  ],
- "events": 527,
- "markets": 1935,
- "markets_dropped_by_volume_floor": 3084,
- "day_file": "data/2026/12/2026-12-07T13.jsonl",
+ "events": 531,
+ "markets": 1954,
+ "markets_dropped_by_volume_floor": 3082,
+ "day_file": "data/2026/12/2026-12-07T14.jsonl",
  "retention_removed_files": 113,
  "status": "ok"
 }
