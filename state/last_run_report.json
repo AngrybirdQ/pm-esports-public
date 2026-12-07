@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T01:17:58Z",
+ "ts": "2026-12-07T01:28:38Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 42,
+   "events_returned": 41,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 22,
+   "events_returned": 25,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Resilience vs Froglings (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: RISE vs Team Lynx (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -453,7 +453,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Infinite vs UNiTY esports (BO3) - CCT Europe Series #1",
+    "t": "Counter-Strike: BARCA vs Procyon Gaming (BO3) - ESL Challenger League ",
     "closed": false
    }
   ],
@@ -489,11 +489,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: Mix My Miks vs No Org No Problem (BO5) - VCT EMEA Kickoff: M",
+    "t": "Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North ",
     "closed": false
    },
    {
-    "t": "Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North ",
+    "t": "Valorant: Mix My Miks vs No Org No Problem (BO5) - VCT EMEA Kickoff: M",
     "closed": false
    },
    {
@@ -645,10 +645,6 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: Team Resilience vs Froglings (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Group Stage",
     "closed": false
    },
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: RISE vs Team Lynx (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -755,11 +755,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: XI Esport vs Sangal ALTERS (BO3) - European Pro League",
+    "t": "Counter-Strike: Spectre Esports vs Tulpar (BO3) - European Pro League ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Imperial Academy vs AaB Esport (BO3) - European Pro Le",
+    "t": "Counter-Strike: XI Esport vs Sangal ALTERS (BO3) - European Pro League",
     "closed": false
    }
   ],
@@ -1536,9 +1536,9 @@
    ]
   }
  ],
- "events": 531,
- "markets": 1951,
- "markets_dropped_by_volume_floor": 3281,
+ "events": 533,
+ "markets": 1963,
+ "markets_dropped_by_volume_floor": 3280,
  "day_file": "data/2026/12/2026-12-07T01.jsonl",
  "retention_removed_files": 113,
  "status": "ok"
