@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T12:00:52Z",
+ "ts": "2026-12-07T12:15:44Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -153,7 +153,7 @@
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 20,
+   "events_returned": 21,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -511,15 +511,15 @@
     "closed": false
    },
    {
+    "t": "NBA: 2027 Eastern Conference Champion",
+    "closed": false
+   },
+   {
     "t": "NBA: 2026 NBA Cup Winner",
     "closed": false
    },
    {
     "t": "NBA: 2026-27 Three-Pointers Made Per Game Leader",
-    "closed": false
-   },
-   {
-    "t": "NBA: 2026-27 Rookie of the Year",
     "closed": false
    }
   ],
@@ -734,7 +734,7 @@
    },
    {
     "t": "ICC Cricket World Cup Qualifiers Playoff: Kuwait vs Jersey",
-    "closed": false
+    "closed": true
    },
    {
     "t": "ICC Cricket World Cup Qualifiers Playoff: Canada vs UAE",
@@ -927,7 +927,7 @@
   ],
   "search:BLAST Slam": [
    {
-    "t": "UEFA Champions League: League Phase Last Place",
+    "t": "Rainbow Six Siege: Cloud9 vs DarkZero Esports (BO1) - BLAST R6 Major O",
     "closed": false
    }
   ],
@@ -1123,15 +1123,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapo",
+    "closed": false
+   },
+   {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
    {
     "t": "PGL Major Singapore 2026: Reach the Grand Final",
-    "closed": false
-   },
-   {
-    "t": "DreamLeague Season 30: Winner",
     "closed": false
    }
   ],
@@ -1204,7 +1204,6 @@
  },
  "winning_sources": [
   "search:BLAST",
-  "search:BLAST Slam",
   "search:CCT Europe",
   "search:CCT South America",
   "search:Counter-Strike",
@@ -1519,9 +1518,9 @@
    ]
   }
  ],
- "events": 526,
- "markets": 1909,
- "markets_dropped_by_volume_floor": 3104,
+ "events": 525,
+ "markets": 1918,
+ "markets_dropped_by_volume_floor": 3081,
  "day_file": "data/2026/12/2026-12-07T12.jsonl",
  "retention_removed_files": 113,
  "status": "ok"
