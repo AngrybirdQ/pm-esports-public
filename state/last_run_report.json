@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T21:02:15Z",
+ "ts": "2026-12-07T21:21:15Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 24,
+   "events_returned": 25,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 8,
    "err": null
   },
   {
@@ -415,15 +415,15 @@
  "search_samples": {
   "search:Dota 2": [
    {
+    "t": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Dota 2: GamerLegion vs Team Nemesis (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -431,7 +431,7 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Aurora vs Yellow Submarine (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: HULIGANI vs LEGION (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -446,7 +446,7 @@
    },
    {
     "t": "Counter-Strike: Acend vs Infinite (BO3) - ESL Challenger League Europe",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Nuclear TigeRES vs UNiTY esports (BO3) - CCT Europe Se",
@@ -570,14 +570,10 @@
   "search:ESL Challenger": [
    {
     "t": "Counter-Strike: Acend vs Infinite (BO3) - ESL Challenger League Europe",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: QUAZAR vs Movistar KOI (BO3) - ESL Challenger League E",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: magic vs WBT Academy (BO3) - ESL Challenger League Eur",
     "closed": false
    },
    {
@@ -586,6 +582,10 @@
    },
    {
     "t": "Counter-Strike: WBT Academy vs Alliance (BO3) - ESL Challenger League ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Team Nemesis vs QUAZAR (BO3) - ESL Challenger League E",
     "closed": false
    }
   ],
@@ -645,15 +645,15 @@
   ],
   "search:DreamLeague": [
    {
+    "t": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Dota 2: GamerLegion vs Team Nemesis (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -661,7 +661,7 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Aurora vs Yellow Submarine (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: HULIGANI vs LEGION (BO3) - DreamLeague Group Stage",
     "closed": false
    }
   ],
@@ -1050,7 +1050,7 @@
   "search:Team Spirit": [
    {
     "t": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Will Team Spirit Make a Roster Change by December 31?",
@@ -1519,9 +1519,9 @@
    ]
   }
  ],
- "events": 526,
- "markets": 1910,
- "markets_dropped_by_volume_floor": 3083,
+ "events": 524,
+ "markets": 1901,
+ "markets_dropped_by_volume_floor": 3087,
  "day_file": "data/2026/12/2026-12-07T21.jsonl",
  "retention_removed_files": 113,
  "status": "ok"
