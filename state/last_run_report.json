@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T21:36:24Z",
+ "ts": "2026-12-07T21:51:22Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 43,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 23,
+   "events_returned": 24,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -415,15 +415,15 @@
  "search_samples": {
   "search:Dota 2": [
    {
+    "t": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "closed": false
+   },
+   {
     "t": "Dota 2: GamerLegion vs Team Nemesis (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
-    "t": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "t": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
     "closed": false
    },
    {
@@ -431,8 +431,8 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Aurora vs Yellow Submarine (BO3) - DreamLeague Group Stage",
-    "closed": true
+    "t": "Dota 2: HULIGANI vs LEGION (BO3) - DreamLeague Group Stage",
+    "closed": false
    }
   ],
   "search:Counter-Strike": [
@@ -450,7 +450,7 @@
    },
    {
     "t": "Counter-Strike: QUAZAR vs Movistar KOI (BO3) - ESL Challenger League E",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: ex-ASTRAL vs BakS eSports (BO3) - CCT Europe Group Sta",
@@ -569,11 +569,11 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: Acend vs Infinite (BO3) - ESL Challenger League Europe",
+    "t": "Counter-Strike: QUAZAR vs Movistar KOI (BO3) - ESL Challenger League E",
     "closed": true
    },
    {
-    "t": "Counter-Strike: QUAZAR vs Movistar KOI (BO3) - ESL Challenger League E",
+    "t": "Counter-Strike: WBT Academy vs Alliance (BO3) - ESL Challenger League ",
     "closed": false
    },
    {
@@ -581,11 +581,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: WBT Academy vs Alliance (BO3) - ESL Challenger League ",
+    "t": "Counter-Strike: Team Nemesis vs QUAZAR (BO3) - ESL Challenger League E",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Team Nemesis vs QUAZAR (BO3) - ESL Challenger League E",
+    "t": "Counter-Strike: Inner Circle Academy vs Movistar KOI (BO3) - ESL Chall",
     "closed": false
    }
   ],
@@ -955,11 +955,11 @@
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
+    "t": "Valorant: Jade Lions vs Sharper Esport (BO3) - VCT Pacific Kickoff: So",
     "closed": false
    },
    {
-    "t": "Valorant: Jade Lions vs Sharper Esport (BO3) - VCT Pacific Kickoff: So",
+    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
     "closed": false
    },
    {
@@ -1057,15 +1057,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
+    "closed": false
+   },
+   {
     "t": "CS2 Offseason: m0NESY Next Team",
     "closed": false
    },
    {
     "t": "CS2 Offseason: kyousuke Next Team",
-    "closed": false
-   },
-   {
-    "t": "DreamLeague Season 30: Winner",
     "closed": false
    }
   ],
@@ -1079,11 +1079,11 @@
     "closed": false
    },
    {
-    "t": "Pro Football: Falcons 2026 Win Total",
+    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    },
    {
-    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
+    "t": "Pro Football: Falcons 2026 Win Total",
     "closed": false
    },
    {
@@ -1208,7 +1208,6 @@
   "search:CCT South America",
   "search:Counter-Strike",
   "search:Dota 2",
-  "search:DreamLeague",
   "search:ESEA",
   "search:ESL Challenger",
   "search:Elisa Open Suomi",
@@ -1520,8 +1519,8 @@
    ]
   }
  ],
- "events": 526,
- "markets": 1905,
+ "events": 528,
+ "markets": 1913,
  "markets_dropped_by_volume_floor": 3090,
  "day_file": "data/2026/12/2026-12-07T21.jsonl",
  "retention_removed_files": 113,
