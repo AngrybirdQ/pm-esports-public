@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T20:31:28Z",
+ "ts": "2026-12-08T20:51:11Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 39,
+   "events_returned": 40,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -419,10 +419,6 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Team Lynx vs Team Synapse (BO3) - EPL Masters Play-In Group A",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Hokori vs Troll Division (BO3) - Esports Pro Circuit  Decider",
     "closed": false
    },
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: Zero Tenacity vs Red John (BO3) - EPL Masters Play-In Group B",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Amaru Gaming vs 4ikibamboni (BO3) - Esports Pro Circuit  Decid",
     "closed": false
    }
   ],
@@ -453,8 +453,8 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: PRIVATE vs 33 (BO3) - ESL Challenger League Europe Cup",
-    "closed": true
+    "t": "Counter-Strike: Infinite vs Acend (BO3) - ESL Challenger League Europe",
+    "closed": false
    }
   ],
   "search:League of Legends": [
@@ -493,11 +493,11 @@
     "closed": false
    },
    {
-    "t": "VALORANT Radiant International Invitational 2026: Winner",
+    "t": "Valorant: Gesichtenhausen vs SGE Vision (BO3) - Spike Series Convergen",
     "closed": false
    },
    {
-    "t": "Valorant: Gesichtenhausen vs SGE Vision (BO3) - Spike Series Convergen",
+    "t": "VALORANT Radiant International Invitational 2026: Winner",
     "closed": false
    }
   ],
@@ -573,15 +573,15 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: PRIVATE vs 33 (BO3) - ESL Challenger League Europe Cup",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Infinite vs Acend (BO3) - ESL Challenger League Europe",
     "closed": false
    },
    {
     "t": "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South Am",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Virtus.pro vs WBT Academy (BO3) - ESL Challenger Leagu",
     "closed": false
    },
    {
@@ -959,15 +959,15 @@
     "closed": false
    },
    {
-    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
-    "closed": false
-   },
-   {
     "t": "Valorant: Fancy United vs Jade Lions (BO3) - VCT Pacific Kickoff: Sout",
     "closed": false
    },
    {
     "t": "Valorant: M&M vs Sharper Esport (BO3) - VCT Pacific Kickoff: Southeast",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
     "closed": false
    },
    {
@@ -1518,8 +1518,8 @@
    ]
   }
  ],
- "events": 503,
- "markets": 1889,
+ "events": 505,
+ "markets": 1895,
  "markets_dropped_by_volume_floor": 3266,
  "day_file": "data/2026/12/2026-12-08T20.jsonl",
  "retention_removed_files": 25,
