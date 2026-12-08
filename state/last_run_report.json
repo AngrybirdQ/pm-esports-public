@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T23:01:08Z",
+ "ts": "2026-12-08T23:17:12Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 39,
+   "events_returned": 43,
    "err": null
   },
   {
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 39,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -481,6 +481,10 @@
   ],
   "search:Valorant": [
    {
+    "t": "Valorant: Murash vs QT DIG∞ (BO3) - VCT Pacific Kickoff: Japan - Quali",
+    "closed": false
+   },
+   {
     "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
     "closed": false
    },
@@ -489,15 +493,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: Murash vs QT DIG∞ (BO3) - VCT Pacific Kickoff: Japan - Quali",
+    "t": "VALORANT Radiant International Invitational 2026: Winner",
     "closed": false
    },
    {
-    "t": "Valorant: Gesichtenhausen vs SGE Vision (BO3) - Spike Series Convergen",
-    "closed": true
-   },
-   {
-    "t": "VALORANT Radiant International Invitational 2026: Winner",
+    "t": "Valorant: M&M vs Sharper Esport (BO3) - VCT Pacific Kickoff: Southeast",
     "closed": false
    }
   ],
@@ -585,7 +585,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: magic vs Infinite (BO3) - ESL Challenger League Europe",
+    "t": "Counter-Strike: DENDELE CS vs BARCA (BO3) - ESL Challenger League Sout",
     "closed": false
    }
   ],
@@ -955,11 +955,11 @@
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
+    "t": "Valorant: Murash vs QT DIG∞ (BO3) - VCT Pacific Kickoff: Japan - Quali",
     "closed": false
    },
    {
-    "t": "Valorant: Murash vs QT DIG∞ (BO3) - VCT Pacific Kickoff: Japan - Quali",
+    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
     "closed": false
    },
    {
@@ -1519,9 +1519,9 @@
    ]
   }
  ],
- "events": 505,
- "markets": 1882,
- "markets_dropped_by_volume_floor": 3273,
+ "events": 509,
+ "markets": 1896,
+ "markets_dropped_by_volume_floor": 3274,
  "day_file": "data/2026/12/2026-12-08T23.jsonl",
  "retention_removed_files": 25,
  "status": "ok"
