@@ -1,33 +1,31 @@
 {
- "ts": "2026-12-08T04:25:03Z",
+ "ts": "2026-12-08T04:40:35Z",
  "sources": [],
  "errors": [
-  "API-DEPRECATED 2 urls: 404 https://clob.polymarket.com/book?token_id=81435376624599378748612408890160123790231118256885421620770195171867"
+  "API-DEPRECATED 4 urls: 404 https://clob.polymarket.com/book?token_id=65263899802169321497771951864269597883454865029538029284261926165052"
  ],
  "stage": "flow",
- "markets": 1802,
+ "markets": 1839,
  "trades_markets_queried": 261,
- "trades_watchlist_markets": 194,
- "trades_collected": 1139,
- "anomalies_detected": 42,
- "anomalies_new": 42,
- "history_debug": [
-  {
-   "cid": "0x016e01a0",
-   "pts": 1,
-   "variant": "interval=all&fidelity=1000"
-  }
- ],
- "history_conditions_new": 1,
+ "trades_watchlist_markets": 199,
+ "trades_collected": 1149,
+ "anomalies_detected": 34,
+ "anomalies_new": 34,
+ "history_debug": [],
+ "history_conditions_new": 0,
  "books_errors": [
-  "8143537662: HTTP 404 (api deprecated)",
-  "8143537662: HTTP 404 (api deprecated)"
+  "6526389980: HTTP 404 (api deprecated)",
+  "6526389980: HTTP 404 (api deprecated)",
+  "8852725878: HTTP 404 (api deprecated)",
+  "8852725878: HTTP 404 (api deprecated)"
  ],
- "books_markets": 246,
- "books_rows": 446,
+ "books_markets": 244,
+ "books_rows": 450,
  "status": "ok",
  "api_deprecated": [
-  "404 https://clob.polymarket.com/book?token_id=81435376624599378748612408890160123790231118256885421620770195171867",
-  "404 https://clob.polymarket.com/book?token_id=81435376624599378748612408890160123790231118256885421620770195171867"
+  "404 https://clob.polymarket.com/book?token_id=65263899802169321497771951864269597883454865029538029284261926165052",
+  "404 https://clob.polymarket.com/book?token_id=65263899802169321497771951864269597883454865029538029284261926165052",
+  "404 https://clob.polymarket.com/book?token_id=88527258783143914961194765181135424428346005272706590802460234523583",
+  "404 https://clob.polymarket.com/book?token_id=88527258783143914961194765181135424428346005272706590802460234523583"
  ]
 }

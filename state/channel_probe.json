@@ -2,49 +2,50 @@
  {
   "name": "pinnacle_api",
   "ok": false,
-  "ms": 54,
-  "err": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons"
+  "ms": 185,
+  "err": "HTTPError: HTTP Error 404: Not Found"
  },
  {
   "name": "pinnacle_guest_odds",
   "ok": false,
-  "ms": 47,
+  "ms": 68,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
  },
  {
   "name": "pinnacle_guest_matchups",
   "ok": false,
-  "ms": 19,
+  "ms": 11,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
  },
  {
   "name": "theoddsapi",
   "ok": false,
-  "ms": 103,
+  "ms": 147,
   "err": "HTTPError: HTTP Error 401: Unauthorized"
  },
  {
   "name": "sofascore_esports",
   "ok": false,
-  "ms": 133,
+  "ms": 79,
   "err": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "name": "bet365_home",
   "ok": false,
-  "ms": 91,
+  "ms": 52,
   "err": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "name": "marathonbet",
-  "ok": false,
-  "ms": 218,
-  "err": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons"
+  "ok": true,
+  "code": 200,
+  "ms": 732,
+  "head": "<!DOCTYPE html><html class=\"u-large-scrollbar u-theme-light\" lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-s"
  },
  {
   "name": "ggbench",
   "ok": false,
-  "ms": 235,
+  "ms": 323,
   "err": "HTTPError: HTTP Error 404: Not Found"
  },
  {
@@ -58,7 +59,7 @@
   "name": "kalshi",
   "ok": true,
   "code": 200,
-  "ms": 101,
-  "head": "{\"cursor\":\"CgwIyo_e2AYQmLSr4gISMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNjc0TllJS0pJRE83RFJCVUQtNFZDTUhBV1pW\",\"markets\":[{\"allowed_leg_misses\":0,\"can_close_early\":true,\""
+  "ms": 105,
+  "head": "{\"cursor\":\"CgwIlJfe2AYQqKmc4wISMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNktKTjdaQlhCWVJQTzRDQUUtWlY2SVk3TEJY\",\"markets\":[{\"allowed_leg_misses\":0,\"can_close_early\":true,\""
  }
 ]
