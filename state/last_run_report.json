@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T05:20:38Z",
+ "ts": "2026-12-08T05:36:17Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -446,7 +446,7 @@
    },
    {
     "t": "Counter-Strike: DENDELE CS vs ALKA (BO3) - ESL Challenger League South",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Without a Roof vs Marsborne (BO3) - ESL Challenger Lea",
@@ -570,7 +570,7 @@
   "search:ESL Challenger": [
    {
     "t": "Counter-Strike: DENDELE CS vs ALKA (BO3) - ESL Challenger League South",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Without a Roof vs Marsborne (BO3) - ESL Challenger Lea",
@@ -1000,7 +1000,7 @@
   "search:ESL Pro League": [
    {
     "t": "Counter-Strike: DENDELE CS vs ALKA (BO3) - ESL Challenger League South",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Without a Roof vs Marsborne (BO3) - ESL Challenger Lea",
@@ -1225,6 +1225,7 @@
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
+  "search:ESL Challenger",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1534,9 +1535,9 @@
    ]
   }
  ],
- "events": 510,
- "markets": 1834,
- "markets_dropped_by_volume_floor": 3013,
+ "events": 509,
+ "markets": 1838,
+ "markets_dropped_by_volume_floor": 3011,
  "day_file": "data/2026/12/2026-12-08T05.jsonl",
  "retention_removed_files": 25,
  "status": "ok"
