@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T21:41:36Z",
+ "ts": "2026-12-08T21:56:30Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 17,
    "err": null
   },
   {
@@ -446,15 +446,15 @@
    },
    {
     "t": "Counter-Strike: Inner Circle Academy vs Team Nemesis (BO3) - ESL Chall",
+    "closed": true
+   },
+   {
+    "t": "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South Am",
     "closed": false
    },
    {
     "t": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
     "closed": false
-   },
-   {
-    "t": "Counter-Strike: Infinite vs Acend (BO3) - ESL Challenger League Europe",
-    "closed": true
    }
   ],
   "search:League of Legends": [
@@ -481,10 +481,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: CGN Esports vs Enisorail (BO3) - Spike Series Convergence EM",
-    "closed": true
-   },
-   {
     "t": "Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North ",
     "closed": false
    },
@@ -494,6 +490,10 @@
    },
    {
     "t": "Valorant: Gesichtenhausen vs SGE Vision (BO3) - Spike Series Convergen",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
     "closed": false
    },
    {
@@ -570,10 +570,6 @@
   "search:ESL Challenger": [
    {
     "t": "Counter-Strike: Inner Circle Academy vs Team Nemesis (BO3) - ESL Chall",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Infinite vs Acend (BO3) - ESL Challenger League Europe",
     "closed": true
    },
    {
@@ -586,6 +582,10 @@
    },
    {
     "t": "Counter-Strike: Movistar KOI vs 33 (BO3) - ESL Challenger League Europ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North",
     "closed": false
    }
   ],
@@ -819,10 +819,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Hype Tech vs Spectre Esports (BO3) - CCT Europe Group ",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    },
@@ -832,6 +828,10 @@
    },
    {
     "t": "Counter-Strike: Clair Obscur vs Julie&cie (BO3) - CCT Europe Closed Qu",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: 8Sins vs playersclub (BO3) - CCT Europe Challengers Se",
     "closed": false
    }
   ],
@@ -1519,9 +1519,9 @@
    ]
   }
  ],
- "events": 503,
- "markets": 1878,
- "markets_dropped_by_volume_floor": 3267,
+ "events": 502,
+ "markets": 1875,
+ "markets_dropped_by_volume_floor": 3266,
  "day_file": "data/2026/12/2026-12-08T21.jsonl",
  "retention_removed_files": 25,
  "status": "ok"
