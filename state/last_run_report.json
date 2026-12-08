@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T16:46:04Z",
+ "ts": "2026-12-08T17:01:06Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 40,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -420,18 +420,18 @@
    },
    {
     "t": "Dota 2: Spirit Academy vs PuckChamp (BO3) - EPL Masters Play-In Group ",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: old blood vs Troll Division (BO3) - Esports Pro Circuit  Decid",
     "closed": false
    },
    {
-    "t": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
+    "t": "Dota 2: Zero Tenacity vs V (BO3) - EPL Masters Play-In Group B",
     "closed": false
    },
    {
-    "t": "Dota 2: Zero Tenacity vs V (BO3) - EPL Masters Play-In Group B",
+    "t": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
     "closed": false
    }
   ],
@@ -793,10 +793,6 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: Teletubisie vs Esport Academy Copenhagen (BO3) - Unite",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: STATE vs Esport Academy Copenhagen (BO3) - United21 Pl",
     "closed": false
    },
@@ -810,6 +806,10 @@
    },
    {
     "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Young Ninjas vs Fire Flux Esports (BO3) - United21 Pla",
     "closed": false
    }
   ],
@@ -1536,8 +1536,8 @@
  ],
  "events": 505,
  "markets": 1915,
- "markets_dropped_by_volume_floor": 2973,
- "day_file": "data/2026/12/2026-12-08T16.jsonl",
+ "markets_dropped_by_volume_floor": 2974,
+ "day_file": "data/2026/12/2026-12-08T17.jsonl",
  "retention_removed_files": 25,
  "status": "ok"
 }
