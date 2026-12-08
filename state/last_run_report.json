@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T01:50:38Z",
+ "ts": "2026-12-08T02:05:52Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 39,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -415,15 +415,11 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
-    "t": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
+    "t": "Dota 2: old blood vs Troll Division (BO3) - Esports Pro Circuit  Decid",
     "closed": false
    },
    {
-    "t": "Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs",
+    "t": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
     "closed": false
    },
    {
@@ -431,7 +427,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Spirit Academy vs PuckChamp (BO3) - EPL Masters Play-In Group ",
+    "t": "Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Inner Circle vs Red John (BO3) - EPL Masters Play-In Group B",
     "closed": false
    }
   ],
@@ -519,7 +519,7 @@
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 Three-Pointers Made Per Game Leader",
+    "t": "NBA: 2026 NBA Cup Winner",
     "closed": false
    }
   ],
@@ -645,10 +645,6 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "DreamLeague Season 30: Winner",
     "closed": false
    },
@@ -658,6 +654,10 @@
    },
    {
     "t": "Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
     "closed": false
    },
    {
@@ -1536,9 +1536,9 @@
   }
  ],
  "events": 510,
- "markets": 1776,
- "markets_dropped_by_volume_floor": 3090,
- "day_file": "data/2026/12/2026-12-08T01.jsonl",
+ "markets": 1787,
+ "markets_dropped_by_volume_floor": 3077,
+ "day_file": "data/2026/12/2026-12-08T02.jsonl",
  "retention_removed_files": 25,
  "status": "ok"
 }
