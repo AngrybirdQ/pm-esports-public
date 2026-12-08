@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T19:06:02Z",
+ "ts": "2026-12-08T19:21:08Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 19,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 19,
+   "events_returned": 18,
    "err": null
   },
   {
@@ -449,11 +449,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Nice Try vs Leo Team (BO3) - CCT Europe Group Stage",
-    "closed": true
+    "t": "Counter-Strike: Inner Circle Academy vs Team Nemesis (BO3) - ESL Chall",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: Inner Circle Academy vs Team Nemesis (BO3) - ESL Chall",
+    "t": "Counter-Strike: PRIVATE vs 33 (BO3) - ESL Challenger League Europe Cup",
     "closed": false
    }
   ],
@@ -482,14 +482,14 @@
   "search:Valorant": [
    {
     "t": "Valorant: Xipto Esports vs Oasis Gaming (BO3) - VCT Pacific Kickoff: S",
+    "closed": true
+   },
+   {
+    "t": "Valorant: CGN Esports vs Enisorail (BO3) - Spike Series Convergence EM",
     "closed": false
    },
    {
     "t": "Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North ",
-    "closed": false
-   },
-   {
-    "t": "Valorant: CGN Esports vs Enisorail (BO3) - Spike Series Convergence EM",
     "closed": false
    },
    {
@@ -815,10 +815,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: Nice Try vs Leo Team (BO3) - CCT Europe Group Stage",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Hype Tech vs Spectre Esports (BO3) - CCT Europe Group ",
     "closed": false
    },
@@ -832,6 +828,10 @@
    },
    {
     "t": "Counter-Strike: Favbet vs Oxuji Esports (BO3) - CCT Europe Series 1 Gr",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Clair Obscur vs Julie&cie (BO3) - CCT Europe Closed Qu",
     "closed": false
    }
   ],
@@ -956,7 +956,7 @@
   "search:VCT Pacific": [
    {
     "t": "Valorant: Xipto Esports vs Oasis Gaming (BO3) - VCT Pacific Kickoff: S",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: Murash vs QT DIG∞ (BO3) - VCT Pacific Kickoff: Japan - Quali",
@@ -1518,8 +1518,8 @@
    ]
   }
  ],
- "events": 508,
- "markets": 1929,
+ "events": 509,
+ "markets": 1930,
  "markets_dropped_by_volume_floor": 3256,
  "day_file": "data/2026/12/2026-12-08T19.jsonl",
  "retention_removed_files": 25,
