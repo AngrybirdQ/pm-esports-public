@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T21:21:45Z",
+ "ts": "2026-12-08T21:41:36Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -454,7 +454,7 @@
    },
    {
     "t": "Counter-Strike: Infinite vs Acend (BO3) - ESL Challenger League Europe",
-    "closed": false
+    "closed": true
    }
   ],
   "search:League of Legends": [
@@ -482,7 +482,7 @@
   "search:Valorant": [
    {
     "t": "Valorant: CGN Esports vs Enisorail (BO3) - Spike Series Convergence EM",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North ",
@@ -574,18 +574,18 @@
    },
    {
     "t": "Counter-Strike: Infinite vs Acend (BO3) - ESL Challenger League Europe",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South Am",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Kaleido Gaming vs Wept Xyloid Melancholy (BO3) - ESL C",
-    "closed": true
+    "t": "Counter-Strike: Virtus.pro vs WBT Academy (BO3) - ESL Challenger Leagu",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: Virtus.pro vs WBT Academy (BO3) - ESL Challenger Leagu",
+    "t": "Counter-Strike: Movistar KOI vs 33 (BO3) - ESL Challenger League Europ",
     "closed": false
    }
   ],
@@ -769,11 +769,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Honvéd vs TEAM GELO (BO1) - ESEA Advanced Europe Regul",
+    "t": "Counter-Strike: OLDBOYS- vs Al Ahli (BO3) - ESEA Advanced Europe Playo",
     "closed": false
    },
    {
-    "t": "Counter-Strike: OLDBOYS- vs Al Ahli (BO3) - ESEA Advanced Europe Playo",
+    "t": "Counter-Strike: Honvéd vs TEAM GELO (BO1) - ESEA Advanced Europe Regul",
     "closed": false
    },
    {
@@ -820,7 +820,7 @@
    },
    {
     "t": "Counter-Strike: Hype Tech vs Spectre Esports (BO3) - CCT Europe Group ",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
@@ -959,15 +959,15 @@
     "closed": false
    },
    {
+    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
+    "closed": false
+   },
+   {
     "t": "Valorant: Fancy United vs Jade Lions (BO3) - VCT Pacific Kickoff: Sout",
     "closed": false
    },
    {
     "t": "Valorant: M&M vs Sharper Esport (BO3) - VCT Pacific Kickoff: Southeast",
-    "closed": false
-   },
-   {
-    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
     "closed": false
    },
    {
@@ -1209,6 +1209,7 @@
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
+  "search:ESL Challenger",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1518,9 +1519,9 @@
    ]
   }
  ],
- "events": 505,
- "markets": 1883,
- "markets_dropped_by_volume_floor": 3266,
+ "events": 503,
+ "markets": 1878,
+ "markets_dropped_by_volume_floor": 3267,
  "day_file": "data/2026/12/2026-12-08T21.jsonl",
  "retention_removed_files": 25,
  "status": "ok"

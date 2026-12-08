@@ -1,38 +1,31 @@
 {
- "ts": "2026-12-08T21:27:26Z",
+ "ts": "2026-12-08T21:46:37Z",
  "sources": [],
  "errors": [
-  "API-DEPRECATED 2 urls: 404 https://clob.polymarket.com/book?token_id=82964122828611656136258163524598528204918796334513838666310806731114"
+  "API-DEPRECATED 4 urls: 404 https://clob.polymarket.com/book?token_id=52144924795803678791342400919206312347428952517350767719462983214418"
  ],
  "stage": "flow",
- "markets": 1883,
+ "markets": 1878,
  "trades_markets_queried": 246,
  "trades_watchlist_markets": 178,
- "trades_collected": 2336,
- "anomalies_detected": 50,
- "anomalies_new": 50,
- "history_debug": [
-  {
-   "cid": "0x01628758",
-   "pts": 1,
-   "variant": "interval=all&fidelity=1000"
-  },
-  {
-   "cid": "0x01f6f14d",
-   "pts": 1,
-   "variant": "interval=all&fidelity=1000"
-  }
- ],
- "history_conditions_new": 2,
+ "trades_collected": 1870,
+ "anomalies_detected": 45,
+ "anomalies_new": 45,
+ "history_debug": [],
+ "history_conditions_new": 0,
  "books_errors": [
-  "8296412282: HTTP 404 (api deprecated)",
-  "8296412282: HTTP 404 (api deprecated)"
+  "5214492479: HTTP 404 (api deprecated)",
+  "5214492479: HTTP 404 (api deprecated)",
+  "6526990853: HTTP 404 (api deprecated)",
+  "6526990853: HTTP 404 (api deprecated)"
  ],
- "books_markets": 220,
+ "books_markets": 215,
  "books_rows": 360,
  "status": "ok",
  "api_deprecated": [
-  "404 https://clob.polymarket.com/book?token_id=82964122828611656136258163524598528204918796334513838666310806731114",
-  "404 https://clob.polymarket.com/book?token_id=82964122828611656136258163524598528204918796334513838666310806731114"
+  "404 https://clob.polymarket.com/book?token_id=52144924795803678791342400919206312347428952517350767719462983214418",
+  "404 https://clob.polymarket.com/book?token_id=52144924795803678791342400919206312347428952517350767719462983214418",
+  "404 https://clob.polymarket.com/book?token_id=65269908530769231799511323735421335000446599798863527232016920054260",
+  "404 https://clob.polymarket.com/book?token_id=65269908530769231799511323735421335000446599798863527232016920054260"
  ]
 }
