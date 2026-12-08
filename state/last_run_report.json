@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T01:35:41Z",
+ "ts": "2026-12-08T01:50:38Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 20,
+   "events_returned": 19,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -415,12 +415,8 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: Amaru Gaming vs 4ikibamboni (BO3) - Esports Pro Circuit  Decid",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Spirit Academy vs PuckChamp (BO3) - EPL Masters Play-In Group ",
     "closed": false
    }
   ],
@@ -581,12 +581,12 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Inner Circle Academy vs Movistar KOI (BO3) - ESL Chall",
+    "t": "Counter-Strike: Without a Roof vs Marsborne (BO3) - ESL Challenger Lea",
     "closed": false
    },
    {
-    "t": "Counter-Strike: 33 vs Nice Try (BO3) - ESL Challenger League Europe Cu",
-    "closed": true
+    "t": "Counter-Strike: Abyssal vs Ground Zero (BO3) - ESL Challenger League O",
+    "closed": false
    }
   ],
   "search:PGL": [
@@ -645,12 +645,8 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "DreamLeague Season 30: Winner",
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
     "closed": false
    }
   ],
@@ -815,10 +815,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: FORZE Reload vs BASEMENT BOYS (BO3) - CCT Europe Group",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Butterfly vs Donstu Esports (BO3) - CCT Europe Group S",
     "closed": false
    },
@@ -832,6 +828,10 @@
    },
    {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Favbet vs Oxuji Esports (BO3) - CCT Europe Series 1 Gr",
     "closed": false
    }
   ],
@@ -1011,12 +1011,12 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Inner Circle Academy vs Movistar KOI (BO3) - ESL Chall",
+    "t": "Counter-Strike: Without a Roof vs Marsborne (BO3) - ESL Challenger Lea",
     "closed": false
    },
    {
-    "t": "Counter-Strike: 33 vs Nice Try (BO3) - ESL Challenger League Europe Cu",
-    "closed": true
+    "t": "Counter-Strike: Abyssal vs Ground Zero (BO3) - ESL Challenger League O",
+    "closed": false
    }
   ],
   "search:Vitality": [
@@ -1033,11 +1033,11 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Reach the Grand Final",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "PGL Major Singapore 2026: Reach the Grand Final",
     "closed": false
    }
   ],
@@ -1051,11 +1051,11 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Reach the Grand Final",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "PGL Major Singapore 2026: Reach the Grand Final",
     "closed": false
    },
    {
@@ -1121,11 +1121,11 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Reach the Grand Final",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "PGL Major Singapore 2026: Reach the Grand Final",
     "closed": false
    }
   ],
@@ -1535,9 +1535,9 @@
    ]
   }
  ],
- "events": 512,
- "markets": 1780,
- "markets_dropped_by_volume_floor": 3089,
+ "events": 510,
+ "markets": 1776,
+ "markets_dropped_by_volume_floor": 3090,
  "day_file": "data/2026/12/2026-12-08T01.jsonl",
  "retention_removed_files": 25,
  "status": "ok"
