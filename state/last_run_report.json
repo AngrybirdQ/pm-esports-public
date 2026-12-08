@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T09:05:46Z",
+ "ts": "2026-12-08T09:21:37Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,13 +147,13 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 22,
+   "events_returned": 23,
    "err": null
   },
   {
@@ -446,7 +446,7 @@
    },
    {
     "t": "Counter-Strike: Without a Roof vs Marsborne (BO3) - ESL Challenger Lea",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
@@ -485,11 +485,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North ",
+    "t": "Valorant: Jade Lions vs Sharper Esport (BO3) - VCT Pacific Kickoff: So",
     "closed": false
    },
    {
-    "t": "Valorant: Jade Lions vs Sharper Esport (BO3) - VCT Pacific Kickoff: So",
+    "t": "Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North ",
     "closed": false
    },
    {
@@ -569,11 +569,11 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: Without a Roof vs Marsborne (BO3) - ESL Challenger Lea",
+    "t": "Counter-Strike: Inner Circle Academy vs Team Nemesis (BO3) - ESL Chall",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Inner Circle Academy vs Team Nemesis (BO3) - ESL Chall",
+    "t": "Counter-Strike: PRIVATE vs 33 (BO3) - ESL Challenger League Europe Cup",
     "closed": false
    },
    {
@@ -581,7 +581,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: PRIVATE vs 33 (BO3) - ESL Challenger League Europe Cup",
+    "t": "Counter-Strike: Rooster vs MARKandLARRY (BO3) - ESL Challenger League ",
     "closed": false
    },
    {
@@ -927,7 +927,7 @@
   ],
   "search:BLAST Slam": [
    {
-    "t": "Rainbow Six Siege: Cloud9 vs DarkZero Esports (BO1) - BLAST R6 Major O",
+    "t": "UEFA Champions League: League Phase Last Place",
     "closed": false
    }
   ],
@@ -967,11 +967,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
+    "t": "Valorant: Murash vs QT DIG∞ (BO3) - VCT Pacific Kickoff: Japan - Quali",
     "closed": false
    },
    {
-    "t": "Valorant: Murash vs QT DIG∞ (BO3) - VCT Pacific Kickoff: Japan - Quali",
+    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
     "closed": false
    }
   ],
@@ -1000,7 +1000,7 @@
   "search:ESL Pro League": [
    {
     "t": "Counter-Strike: Without a Roof vs Marsborne (BO3) - ESL Challenger Lea",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Inner Circle Academy vs Team Nemesis (BO3) - ESL Chall",
@@ -1015,17 +1015,17 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: PRIVATE vs 33 (BO3) - ESL Challenger League Europe Cup",
+    "t": "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South Am",
     "closed": false
    }
   ],
   "search:Vitality": [
    {
-    "t": "Will Team Vitality Make a Roster Change by December 31?",
+    "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
+    "t": "Will Team Vitality Make a Roster Change by December 31?",
     "closed": false
    },
    {
@@ -1213,13 +1213,14 @@
     "closed": false
    },
    {
-    "t": "LCS 2027 Season Winner",
+    "t": "DreamLeague Season 30: Winner",
     "closed": false
    }
   ]
  },
  "winning_sources": [
   "search:BLAST",
+  "search:BLAST Slam",
   "search:CCT Europe",
   "search:CCT South America",
   "search:Counter-Strike",
@@ -1534,9 +1535,9 @@
    ]
   }
  ],
- "events": 503,
- "markets": 1828,
- "markets_dropped_by_volume_floor": 2951,
+ "events": 504,
+ "markets": 1869,
+ "markets_dropped_by_volume_floor": 2971,
  "day_file": "data/2026/12/2026-12-08T09.jsonl",
  "retention_removed_files": 25,
  "status": "ok"
