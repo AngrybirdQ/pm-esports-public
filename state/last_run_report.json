@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T16:16:25Z",
+ "ts": "2026-12-08T16:31:15Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 40,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -454,7 +454,7 @@
    },
    {
     "t": "Counter-Strike: G2 Ares vs Spirit Academy Green (BO3) - European Pro L",
-    "closed": false
+    "closed": true
    }
   ],
   "search:League of Legends": [
@@ -481,10 +481,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Jade Lions vs Sharper Esport (BO3) - VCT Pacific Kickoff: So",
-    "closed": true
-   },
-   {
     "t": "Valorant: Xipto Esports vs Oasis Gaming (BO3) - VCT Pacific Kickoff: S",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: Murash vs QT DIG∞ (BO3) - VCT Pacific Kickoff: Japan - Quali",
+    "closed": false
+   },
+   {
+    "t": "VALORANT Radiant International Invitational 2026: Winner",
     "closed": false
    }
   ],
@@ -569,11 +569,11 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South Am",
+    "t": "Counter-Strike: PRIVATE vs 33 (BO3) - ESL Challenger League Europe Cup",
     "closed": false
    },
    {
-    "t": "Counter-Strike: PRIVATE vs 33 (BO3) - ESL Challenger League Europe Cup",
+    "t": "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South Am",
     "closed": false
    },
    {
@@ -585,7 +585,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Lazer Cats vs WBT Academy (BO3) - ESL Challenger Leagu",
+    "t": "Counter-Strike: Kaleido Gaming vs Wept Xyloid Melancholy (BO3) - ESL C",
     "closed": false
    }
   ],
@@ -737,7 +737,7 @@
     "closed": false
    },
    {
-    "t": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Uganda",
+    "t": "ICC Cricket World Cup Qualifiers Playoff: Canada vs Italy",
     "closed": false
    }
   ],
@@ -748,7 +748,7 @@
    },
    {
     "t": "Counter-Strike: G2 Ares vs Spirit Academy Green (BO3) - European Pro L",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Leo Team vs Donstu Esports (BO3) - European Pro League",
@@ -794,6 +794,10 @@
   "search:United21": [
    {
     "t": "Counter-Strike: Teletubisie vs Esport Academy Copenhagen (BO3) - Unite",
+    "closed": true
+   },
+   {
+    "t": "Counter-Strike: STATE vs Esport Academy Copenhagen (BO3) - United21 Pl",
     "closed": false
    },
    {
@@ -806,10 +810,6 @@
    },
    {
     "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Young Ninjas vs Fire Flux Esports (BO3) - United21 Pla",
     "closed": false
    }
   ],
@@ -955,10 +955,6 @@
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: Jade Lions vs Sharper Esport (BO3) - VCT Pacific Kickoff: So",
-    "closed": true
-   },
-   {
     "t": "Valorant: Xipto Esports vs Oasis Gaming (BO3) - VCT Pacific Kickoff: S",
     "closed": false
    },
@@ -968,6 +964,10 @@
    },
    {
     "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Fancy United vs Jade Lions (BO3) - VCT Pacific Kickoff: Sout",
     "closed": false
    },
    {
@@ -999,11 +999,11 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South Am",
+    "t": "Counter-Strike: PRIVATE vs 33 (BO3) - ESL Challenger League Europe Cup",
     "closed": false
    },
    {
-    "t": "Counter-Strike: PRIVATE vs 33 (BO3) - ESL Challenger League Europe Cup",
+    "t": "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South Am",
     "closed": false
    },
    {
@@ -1015,7 +1015,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Lazer Cats vs WBT Academy (BO3) - ESL Challenger Leagu",
+    "t": "Counter-Strike: Kaleido Gaming vs Wept Xyloid Melancholy (BO3) - ESL C",
     "closed": false
    }
   ],
@@ -1154,7 +1154,7 @@
   "search:G2": [
    {
     "t": "Counter-Strike: G2 Ares vs Spirit Academy Green (BO3) - European Pro L",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
@@ -1534,8 +1534,8 @@
    ]
   }
  ],
- "events": 508,
- "markets": 1927,
+ "events": 505,
+ "markets": 1919,
  "markets_dropped_by_volume_floor": 2972,
  "day_file": "data/2026/12/2026-12-08T16.jsonl",
  "retention_removed_files": 25,
