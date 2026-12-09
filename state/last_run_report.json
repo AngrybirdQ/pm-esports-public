@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T04:46:20Z",
+ "ts": "2026-12-09T05:01:24Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -445,11 +445,11 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South Am",
-    "closed": true
+    "t": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North",
+    "t": "Counter-Strike: Overtake vs Marsborne (BO3) - ESL Challenger League No",
     "closed": false
    },
    {
@@ -497,7 +497,7 @@
     "closed": false
    },
    {
-    "t": "Valorant: M&M vs Sharper Esport (BO3) - VCT Pacific Kickoff: Southeast",
+    "t": "Valorant: Fancy United vs Jade Lions (BO3) - VCT Pacific Kickoff: Sout",
     "closed": false
    }
   ],
@@ -569,10 +569,6 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South Am",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North",
     "closed": false
    },
@@ -586,6 +582,10 @@
    },
    {
     "t": "Counter-Strike: Abyssal vs Rooster (BO3) - ESL Challenger League Ocean",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: magic vs 33 (BO3) - ESL Challenger League Europe Cup #",
     "closed": false
    }
   ],
@@ -999,10 +999,6 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South Am",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North",
     "closed": false
    },
@@ -1016,6 +1012,10 @@
    },
    {
     "t": "Counter-Strike: Abyssal vs Rooster (BO3) - ESL Challenger League Ocean",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: magic vs 33 (BO3) - ESL Challenger League Europe Cup #",
     "closed": false
    }
   ],
@@ -1055,11 +1055,11 @@
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "CS2 Offseason: m0NESY Next Team",
     "closed": false
    },
    {
-    "t": "CS2 Offseason: m0NESY Next Team",
+    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
     "closed": false
    }
   ],
@@ -1187,11 +1187,11 @@
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "CS2 Offseason: m0NESY Next Team",
     "closed": false
    },
    {
-    "t": "CS2 Offseason: m0NESY Next Team",
+    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
     "closed": false
    }
   ],
@@ -1538,7 +1538,7 @@
  "events": 500,
  "markets": 1742,
  "markets_dropped_by_volume_floor": 3327,
- "day_file": "data/2026/12/2026-12-09T04.jsonl",
+ "day_file": "data/2026/12/2026-12-09T05.jsonl",
  "retention_removed_files": 72,
  "status": "ok"
 }
