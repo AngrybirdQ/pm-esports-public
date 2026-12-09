@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T09:56:28Z",
+ "ts": "2026-12-09T10:16:24Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -445,15 +445,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
     "closed": false
    },
    {
     "t": "Counter-Strike: WBT Academy vs Team Nemesis (BO3) - ESL Challenger Lea",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playof",
     "closed": false
    }
   ],
@@ -569,10 +569,6 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: WBT Academy vs Team Nemesis (BO3) - ESL Challenger Lea",
     "closed": false
    },
@@ -587,11 +583,19 @@
    {
     "t": "Counter-Strike: Avengers vs Wept Xyloid Melancholy (BO3) - ESL Challen",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: Voca vs Marsborne (BO3) - ESL Challenger League North ",
+    "closed": false
    }
   ],
   "search:PGL": [
    {
     "t": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playof",
     "closed": false
    },
    {
@@ -604,10 +608,6 @@
    },
    {
     "t": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playof",
     "closed": false
    }
   ],
@@ -743,11 +743,11 @@
   ],
   "search:European Pro League": [
    {
-    "t": "Counter-Strike: Leo Team vs Donstu Esports (BO3) - European Pro League",
+    "t": "Counter-Strike: Spectre Esports vs Tulpar (BO3) - European Pro League ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Spectre Esports vs Tulpar (BO3) - European Pro League ",
+    "t": "Counter-Strike: Leo Team vs Donstu Esports (BO3) - European Pro League",
     "closed": false
    },
    {
@@ -999,10 +999,6 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: WBT Academy vs Team Nemesis (BO3) - ESL Challenger Lea",
     "closed": false
    },
@@ -1016,6 +1012,10 @@
    },
    {
     "t": "Counter-Strike: Avengers vs Wept Xyloid Melancholy (BO3) - ESL Challen",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Voca vs Marsborne (BO3) - ESL Challenger League North ",
     "closed": false
    }
   ],
@@ -1535,9 +1535,9 @@
   }
  ],
  "events": 502,
- "markets": 1768,
- "markets_dropped_by_volume_floor": 3317,
- "day_file": "data/2026/12/2026-12-09T09.jsonl",
+ "markets": 1770,
+ "markets_dropped_by_volume_floor": 3315,
+ "day_file": "data/2026/12/2026-12-09T10.jsonl",
  "retention_removed_files": 72,
  "status": "ok"
 }
