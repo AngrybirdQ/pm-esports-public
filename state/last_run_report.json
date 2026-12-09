@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T15:37:26Z",
+ "ts": "2026-12-09T15:56:21Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 40,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -449,11 +449,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+    "t": "Counter-Strike: magic vs 33 (BO3) - ESL Challenger League Europe Cup #",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Abyssal vs Rooster (BO3) - ESL Challenger League Ocean",
+    "t": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
     "closed": false
    }
   ],
@@ -481,10 +481,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
-    "closed": true
-   },
-   {
     "t": "Valorant: M&M vs Sharper Esport (BO3) - VCT Pacific Kickoff: Southeast",
     "closed": false
    },
@@ -493,11 +489,15 @@
     "closed": false
    },
    {
+    "t": "Valorant: Leviatán Esports vs Trace Esports (BO5) - VALORANT Radiant I",
+    "closed": false
+   },
+   {
     "t": "Valorant: Murash vs QT DIG∞ (BO3) - VCT Pacific Kickoff: Japan - Quali",
     "closed": false
    },
    {
-    "t": "Valorant: Leviatán Esports vs Trace Esports (BO5) - VALORANT Radiant I",
+    "t": "VALORANT Radiant International Invitational 2026: Winner",
     "closed": false
    }
   ],
@@ -573,11 +573,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Abyssal vs Rooster (BO3) - ESL Challenger League Ocean",
+    "t": "Counter-Strike: magic vs 33 (BO3) - ESL Challenger League Europe Cup #",
     "closed": false
    },
    {
-    "t": "Counter-Strike: magic vs 33 (BO3) - ESL Challenger League Europe Cup #",
+    "t": "Counter-Strike: Abyssal vs Rooster (BO3) - ESL Challenger League Ocean",
     "closed": false
    },
    {
@@ -927,7 +927,7 @@
   ],
   "search:BLAST Slam": [
    {
-    "t": "UEFA Champions League: League Phase Last Place",
+    "t": "Rainbow Six Siege: Cloud9 vs DarkZero Esports (BO1) - BLAST R6 Major O",
     "closed": false
    }
   ],
@@ -955,10 +955,6 @@
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
-    "closed": true
-   },
-   {
     "t": "Valorant: M&M vs Sharper Esport (BO3) - VCT Pacific Kickoff: Southeast",
     "closed": false
    },
@@ -972,6 +968,10 @@
    },
    {
     "t": "Valorant: Jade Lions vs GODX (BO3) - VCT Pacific Kickoff: Southeast As",
+    "closed": false
+   },
+   {
+    "t": "Valorant: FREE RR vs Salamander (BO3) - VCT Pacific Kickoff: Thailand ",
     "closed": false
    }
   ],
@@ -1003,11 +1003,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Abyssal vs Rooster (BO3) - ESL Challenger League Ocean",
+    "t": "Counter-Strike: magic vs 33 (BO3) - ESL Challenger League Europe Cup #",
     "closed": false
    },
    {
-    "t": "Counter-Strike: magic vs 33 (BO3) - ESL Challenger League Europe Cup #",
+    "t": "Counter-Strike: Abyssal vs Rooster (BO3) - ESL Challenger League Ocean",
     "closed": false
    },
    {
@@ -1147,7 +1147,7 @@
     "closed": false
    },
    {
-    "t": "LEC Winter 2027: Winner",
+    "t": "LoL Offseason: Diable Next Team",
     "closed": false
    }
   ],
@@ -1220,13 +1220,11 @@
  },
  "winning_sources": [
   "search:BLAST",
-  "search:BLAST Slam",
   "search:CCT Europe",
   "search:CCT South America",
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
-  "search:ESL Challenger",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1536,9 +1534,9 @@
    ]
   }
  ],
- "events": 504,
- "markets": 1875,
- "markets_dropped_by_volume_floor": 3305,
+ "events": 503,
+ "markets": 1870,
+ "markets_dropped_by_volume_floor": 3289,
  "day_file": "data/2026/12/2026-12-09T15.jsonl",
  "retention_removed_files": 72,
  "status": "ok"
