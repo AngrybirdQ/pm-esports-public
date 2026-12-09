@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T00:46:56Z",
+ "ts": "2026-12-09T01:06:33Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -453,8 +453,8 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Virtus.pro vs WBT Academy (BO3) - ESL Challenger Leagu",
-    "closed": true
+    "t": "Counter-Strike: Movistar KOI vs 33 (BO3) - ESL Challenger League Europ",
+    "closed": false
    }
   ],
   "search:League of Legends": [
@@ -493,11 +493,11 @@
     "closed": false
    },
    {
-    "t": "VALORANT Radiant International Invitational 2026: Winner",
+    "t": "Valorant: Leviatán Esports vs Trace Esports (BO5) - VALORANT Radiant I",
     "closed": false
    },
    {
-    "t": "Valorant: Leviatán Esports vs Trace Esports (BO5) - VALORANT Radiant I",
+    "t": "VALORANT Radiant International Invitational 2026: Winner",
     "closed": false
    }
   ],
@@ -573,10 +573,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Virtus.pro vs WBT Academy (BO3) - ESL Challenger Leagu",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Movistar KOI vs 33 (BO3) - ESL Challenger League Europ",
     "closed": false
    },
@@ -586,6 +582,10 @@
    },
    {
     "t": "Counter-Strike: DENDELE CS vs BARCA (BO3) - ESL Challenger League Sout",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Overtake vs Marsborne (BO3) - ESL Challenger League No",
     "closed": false
    }
   ],
@@ -999,8 +999,24 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: Virtus.pro vs WBT Academy (BO3) - ESL Challenger Leagu",
-    "closed": true
+    "t": "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South Am",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Movistar KOI vs 33 (BO3) - ESL Challenger League Europ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: DENDELE CS vs BARCA (BO3) - ESL Challenger League Sout",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Overtake vs Marsborne (BO3) - ESL Challenger League No",
+    "closed": false
    }
   ],
   "search:Vitality": [
@@ -1519,10 +1535,10 @@
    ]
   }
  ],
- "events": 507,
- "markets": 1882,
- "markets_dropped_by_volume_floor": 3275,
- "day_file": "data/2026/12/2026-12-09T00.jsonl",
+ "events": 505,
+ "markets": 1836,
+ "markets_dropped_by_volume_floor": 3301,
+ "day_file": "data/2026/12/2026-12-09T01.jsonl",
  "retention_removed_files": 72,
  "status": "ok"
 }
