@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T23:11:33Z",
+ "ts": "2026-12-09T23:31:58Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 42,
+   "events_returned": 41,
    "err": null
   },
   {
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 34,
+   "events_returned": 33,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 26,
+   "events_returned": 25,
    "err": null
   },
   {
@@ -427,11 +427,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Amaru Gaming vs Hokori (BO3) - Esports Pro Circuit  Decider",
-    "closed": true
+    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
+    "closed": false
    },
    {
-    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
+    "t": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Playoffs",
     "closed": false
    }
   ],
@@ -445,15 +445,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Johnny Speeds vs Spectre Esports (BO3) - CCT Europe Gr",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: paiN vs DENDELE CS (BO3) - ESL Challenger League South",
     "closed": false
    },
    {
     "t": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
     "closed": false
    }
   ],
@@ -489,11 +489,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: Enisorail vs Gesichtenhausen (BO3) - Spike Series Convergenc",
+    "t": "Valorant: Leviatán Esports vs Trace Esports (BO5) - VALORANT Radiant I",
     "closed": false
    },
    {
-    "t": "Valorant: Leviatán Esports vs Trace Esports (BO5) - VALORANT Radiant I",
+    "t": "Valorant: Enisorail vs Gesichtenhausen (BO3) - Spike Series Convergenc",
     "closed": false
    },
    {
@@ -766,7 +766,7 @@
   "search:ESEA": [
    {
     "t": "Counter-Strike: OLDBOYS- vs Al Ahli (BO3) - ESEA Advanced Europe Playo",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Fire Flux Esports vs JUMBO TEAM (BO3) - ESEA Advanced ",
@@ -815,11 +815,15 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: Johnny Speeds vs Spectre Esports (BO3) - CCT Europe Gr",
-    "closed": true
+    "t": "Counter-Strike: Butterfly vs Leo Team (BO3) - CCT Europe Group Stage",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: Butterfly vs Leo Team (BO3) - CCT Europe Group Stage",
+    "t": "Counter-Strike: Envy vs Johnny Speeds (BO3) - CCT Europe Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Betclic Apogee Esports vs ex-ASTRAL (BO3) - CCT Europe",
     "closed": false
    },
    {
@@ -828,10 +832,6 @@
    },
    {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Favbet vs Oxuji Esports (BO3) - CCT Europe Series 1 Gr",
     "closed": false
    }
   ],
@@ -1535,7 +1535,7 @@
   }
  ],
  "events": 518,
- "markets": 1924,
+ "markets": 1919,
  "markets_dropped_by_volume_floor": 3329,
  "day_file": "data/2026/12/2026-12-09T23.jsonl",
  "retention_removed_files": 72,
