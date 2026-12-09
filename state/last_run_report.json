@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T21:56:29Z",
+ "ts": "2026-12-09T22:16:35Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 34,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 26,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -419,11 +419,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: PuckChamp vs Team Lynx (BO3) - EPL Masters Play-In Group A",
+    "t": "Dota 2: MODUS vs Team Synapse (BO3) - EPL Masters Play-In Group A",
     "closed": false
    },
    {
-    "t": "Dota 2: MODUS vs Team Synapse (BO3) - EPL Masters Play-In Group A",
+    "t": "Dota 2: PuckChamp vs Team Lynx (BO3) - EPL Masters Play-In Group A",
     "closed": false
    },
    {
@@ -445,15 +445,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: magic vs 33 (BO3) - ESL Challenger League Europe Cup #",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Johnny Speeds vs Spectre Esports (BO3) - CCT Europe Gr",
     "closed": false
    },
    {
     "t": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: WBT Academy vs 33 (BO3) - ESL Challenger League Europe",
     "closed": false
    }
   ],
@@ -485,11 +485,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: Leviatán Esports vs Trace Esports (BO5) - VALORANT Radiant I",
+    "t": "Valorant: Enisorail vs Gesichtenhausen (BO3) - Spike Series Convergenc",
     "closed": false
    },
    {
-    "t": "Valorant: Enisorail vs Gesichtenhausen (BO3) - Spike Series Convergenc",
+    "t": "Valorant: Leviatán Esports vs Trace Esports (BO5) - VALORANT Radiant I",
     "closed": false
    },
    {
@@ -569,10 +569,6 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: magic vs 33 (BO3) - ESL Challenger League Europe Cup #",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: WBT Academy vs 33 (BO3) - ESL Challenger League Europe",
     "closed": false
    },
@@ -586,6 +582,10 @@
    },
    {
     "t": "Counter-Strike: Voca vs Marsborne (BO3) - ESL Challenger League North ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: TYLOO vs Avengers (BO3) - ESL Challenger League Asia C",
     "closed": false
    }
   ],
@@ -999,10 +999,6 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: magic vs 33 (BO3) - ESL Challenger League Europe Cup #",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: WBT Academy vs 33 (BO3) - ESL Challenger League Europe",
     "closed": false
    },
@@ -1016,6 +1012,10 @@
    },
    {
     "t": "Counter-Strike: Voca vs Marsborne (BO3) - ESL Challenger League North ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: TYLOO vs Avengers (BO3) - ESL Challenger League Asia C",
     "closed": false
    }
   ],
@@ -1157,6 +1157,10 @@
     "closed": false
    },
    {
+    "t": "Valorant: T1 vs G2 Esports (BO3) - Red Bull Home Ground Group Brimston",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: G2 Ares vs Prestige (BO3) - European Pro League Group ",
     "closed": false
    },
@@ -1166,10 +1170,6 @@
    },
    {
     "t": "Will G2 Esports Make a Roster Change by December 31?",
-    "closed": false
-   },
-   {
-    "t": "Valorant: T1 vs G2 Esports (BO3) - Red Bull Home Ground Group Brimston",
     "closed": false
    }
   ],
@@ -1534,10 +1534,10 @@
    ]
   }
  ],
- "events": 506,
- "markets": 1872,
+ "events": 518,
+ "markets": 1920,
  "markets_dropped_by_volume_floor": 3331,
- "day_file": "data/2026/12/2026-12-09T21.jsonl",
+ "day_file": "data/2026/12/2026-12-09T22.jsonl",
  "retention_removed_files": 72,
  "status": "ok"
 }
