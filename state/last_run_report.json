@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T20:57:28Z",
+ "ts": "2026-12-09T21:16:30Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 8,
    "err": null
   },
   {
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 19,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 8,
    "err": null
   },
   {
@@ -327,7 +327,7 @@
   {
    "url": "search:FURIA",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -424,7 +424,7 @@
    },
    {
     "t": "Dota 2: Legends Gaming vs Spirit Academy (BO3) - EPL Masters Play-In G",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: PuckChamp vs Team Lynx (BO3) - EPL Masters Play-In Group A",
@@ -449,11 +449,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: WBT Academy vs Team Nemesis (BO3) - ESL Challenger Lea",
-    "closed": true
+    "t": "Counter-Strike: Johnny Speeds vs Spectre Esports (BO3) - CCT Europe Gr",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: Johnny Speeds vs Spectre Esports (BO3) - CCT Europe Gr",
+    "t": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
     "closed": false
    }
   ],
@@ -573,11 +573,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: WBT Academy vs Team Nemesis (BO3) - ESL Challenger Lea",
-    "closed": true
+    "t": "Counter-Strike: Team Nemesis vs magic (BO3) - ESL Challenger League Eu",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: Team Nemesis vs magic (BO3) - ESL Challenger League Eu",
+    "t": "Counter-Strike: WBT Academy vs 33 (BO3) - ESL Challenger League Europe",
     "closed": false
    },
    {
@@ -585,7 +585,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: WBT Academy vs 33 (BO3) - ESL Challenger League Europe",
+    "t": "Counter-Strike: paiN vs DENDELE CS (BO3) - ESL Challenger League South",
     "closed": false
    }
   ],
@@ -599,11 +599,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playof",
+    "t": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+    "t": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playof",
     "closed": false
    },
    {
@@ -653,15 +653,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
+    "closed": false
+   },
+   {
     "t": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
     "closed": false
    },
    {
-    "t": "DreamLeague Season 30: Winner",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
+    "t": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Playoffs",
     "closed": false
    }
   ],
@@ -1003,11 +1003,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: WBT Academy vs Team Nemesis (BO3) - ESL Challenger Lea",
-    "closed": true
+    "t": "Counter-Strike: Team Nemesis vs magic (BO3) - ESL Challenger League Eu",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: Team Nemesis vs magic (BO3) - ESL Challenger League Eu",
+    "t": "Counter-Strike: WBT Academy vs 33 (BO3) - ESL Challenger League Europe",
     "closed": false
    },
    {
@@ -1015,7 +1015,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: WBT Academy vs 33 (BO3) - ESL Challenger League Europe",
+    "t": "Counter-Strike: paiN vs DENDELE CS (BO3) - ESL Challenger League South",
     "closed": false
    }
   ],
@@ -1113,10 +1113,6 @@
     "closed": false
    },
    {
-    "t": "Rocket League: All Gamers vs FURIA Esports (BO5) - RLCS Club Champions",
-    "closed": true
-   },
-   {
     "t": "Will FURIA Make a Roster Change by December 31?",
     "closed": false
    },
@@ -1126,6 +1122,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Reach the Grand Final",
+    "closed": false
+   },
+   {
+    "t": "VALORANT Offseason: Skuba Next Team",
     "closed": false
    }
   ],
@@ -1535,9 +1535,9 @@
   }
  ],
  "events": 500,
- "markets": 1853,
- "markets_dropped_by_volume_floor": 3321,
- "day_file": "data/2026/12/2026-12-09T20.jsonl",
+ "markets": 1854,
+ "markets_dropped_by_volume_floor": 3316,
+ "day_file": "data/2026/12/2026-12-09T21.jsonl",
  "retention_removed_files": 72,
  "status": "ok"
 }
