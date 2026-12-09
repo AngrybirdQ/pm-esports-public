@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T13:16:40Z",
+ "ts": "2026-12-09T13:37:22Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -428,7 +428,7 @@
    },
    {
     "t": "Dota 2: Team Synapse vs Troll Division (BO3) - Esports Pro Circuit  De",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Team Synapse vs old blood (BO3) - Esports Pro Circuit  Decider",
@@ -591,11 +591,11 @@
   ],
   "search:PGL": [
    {
-    "t": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+    "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Winner",
+    "t": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
     "closed": false
    },
    {
@@ -1226,6 +1226,7 @@
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
+  "search:ESL Challenger",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1536,8 +1537,8 @@
   }
  ],
  "events": 507,
- "markets": 1874,
- "markets_dropped_by_volume_floor": 3306,
+ "markets": 1881,
+ "markets_dropped_by_volume_floor": 3303,
  "day_file": "data/2026/12/2026-12-09T13.jsonl",
  "retention_removed_files": 72,
  "status": "ok"
