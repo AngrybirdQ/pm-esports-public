@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T01:26:08Z",
+ "ts": "2026-12-09T01:41:19Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -416,7 +416,7 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: Amaru Gaming vs 4ikibamboni (BO3) - Esports Pro Circuit  Decid",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Zero Tenacity vs Red John (BO3) - EPL Masters Play-In Group B",
@@ -453,8 +453,8 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Movistar KOI vs 33 (BO3) - ESL Challenger League Europ",
-    "closed": true
+    "t": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North",
+    "closed": false
    }
   ],
   "search:League of Legends": [
@@ -481,11 +481,11 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Murash vs QT DIG∞ (BO3) - VCT Pacific Kickoff: Japan - Quali",
+    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
     "closed": false
    },
    {
-    "t": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kicko",
+    "t": "Valorant: Murash vs QT DIG∞ (BO3) - VCT Pacific Kickoff: Japan - Quali",
     "closed": false
    },
    {
@@ -493,11 +493,11 @@
     "closed": false
    },
    {
-    "t": "VALORANT Radiant International Invitational 2026: Winner",
+    "t": "Valorant: M&M vs Sharper Esport (BO3) - VCT Pacific Kickoff: Southeast",
     "closed": false
    },
    {
-    "t": "Valorant: Fancy United vs Jade Lions (BO3) - VCT Pacific Kickoff: Sout",
+    "t": "VALORANT Radiant International Invitational 2026: Winner",
     "closed": false
    }
   ],
@@ -573,10 +573,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Movistar KOI vs 33 (BO3) - ESL Challenger League Europ",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North",
     "closed": false
    },
@@ -586,6 +582,10 @@
    },
    {
     "t": "Counter-Strike: Overtake vs Marsborne (BO3) - ESL Challenger League No",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: WBT Academy vs Team Nemesis (BO3) - ESL Challenger Lea",
     "closed": false
    }
   ],
@@ -963,11 +963,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: Fancy United vs Jade Lions (BO3) - VCT Pacific Kickoff: Sout",
+    "t": "Valorant: M&M vs Sharper Esport (BO3) - VCT Pacific Kickoff: Southeast",
     "closed": false
    },
    {
-    "t": "Valorant: M&M vs Sharper Esport (BO3) - VCT Pacific Kickoff: Southeast",
+    "t": "Valorant: Fancy United vs Jade Lions (BO3) - VCT Pacific Kickoff: Sout",
     "closed": false
    },
    {
@@ -1003,10 +1003,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Movistar KOI vs 33 (BO3) - ESL Challenger League Europ",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North",
     "closed": false
    },
@@ -1016,6 +1012,10 @@
    },
    {
     "t": "Counter-Strike: Overtake vs Marsborne (BO3) - ESL Challenger League No",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: WBT Academy vs Team Nemesis (BO3) - ESL Challenger Lea",
     "closed": false
    }
   ],
@@ -1535,9 +1535,9 @@
    ]
   }
  ],
- "events": 504,
- "markets": 1828,
- "markets_dropped_by_volume_floor": 3302,
+ "events": 503,
+ "markets": 1824,
+ "markets_dropped_by_volume_floor": 3293,
  "day_file": "data/2026/12/2026-12-09T01.jsonl",
  "retention_removed_files": 72,
  "status": "ok"
