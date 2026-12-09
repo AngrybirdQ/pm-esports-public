@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T17:16:34Z",
+ "ts": "2026-12-09T17:36:30Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -419,10 +419,6 @@
     "closed": false
    },
    {
-    "t": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Legends Gaming vs Spirit Academy (BO3) - EPL Masters Play-In G",
     "closed": false
    },
@@ -431,7 +427,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Team Synapse vs old blood (BO3) - Esports Pro Circuit  Decider",
+    "t": "Dota 2: 4ikibamboni vs Hokori (BO3) - Esports Pro Circuit  Decider",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: PuckChamp vs Team Lynx (BO3) - EPL Masters Play-In Group A",
     "closed": false
    }
   ],
@@ -649,10 +649,6 @@
     "closed": false
    },
    {
-    "t": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
     "closed": false
    },
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
     "closed": false
    }
   ],
@@ -1095,15 +1095,15 @@
     "closed": false
    },
    {
+    "t": "Rocket League: Team Falcons vs Pioneers (BO5) - RLCS Club Championship",
+    "closed": false
+   },
+   {
     "t": "Kansas City Roos vs. Air Force Falcons (W)",
     "closed": false
    },
    {
-    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
-    "closed": false
-   },
-   {
-    "t": "Pro Football: Falcons 2026 Win Total",
+    "t": "Bowling Green Falcons vs. Notre Dame Fighting Irish (W)",
     "closed": false
    }
   ],
@@ -1225,6 +1225,7 @@
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
+  "search:ESL Challenger",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1534,7 +1535,7 @@
    ]
   }
  ],
- "events": 501,
+ "events": 502,
  "markets": 1874,
  "markets_dropped_by_volume_floor": 3270,
  "day_file": "data/2026/12/2026-12-09T17.jsonl",
