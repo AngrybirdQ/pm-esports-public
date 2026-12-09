@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T21:16:30Z",
+ "ts": "2026-12-09T21:36:27Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 37,
+   "events_returned": 34,
    "err": null
   },
   {
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 39,
+   "events_returned": 49,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -339,7 +339,7 @@
   {
    "url": "search:G2",
    "ok": true,
-   "events_returned": 30,
+   "events_returned": 32,
    "err": null
   },
   {
@@ -419,19 +419,19 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Legends Gaming vs Spirit Academy (BO3) - EPL Masters Play-In G",
-    "closed": true
-   },
-   {
     "t": "Dota 2: PuckChamp vs Team Lynx (BO3) - EPL Masters Play-In Group A",
     "closed": false
    },
    {
     "t": "Dota 2: MODUS vs Team Synapse (BO3) - EPL Masters Play-In Group A",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Amaru Gaming vs Hokori (BO3) - Esports Pro Circuit  Decider",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
     "closed": false
    }
   ],
@@ -573,16 +573,16 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Team Nemesis vs magic (BO3) - ESL Challenger League Eu",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: WBT Academy vs 33 (BO3) - ESL Challenger League Europe",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Avengers vs Wept Xyloid Melancholy (BO3) - ESL Challen",
+    "t": "Counter-Strike: Team Nemesis vs magic (BO3) - ESL Challenger League Eu",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: Avengers vs Wept Xyloid Melancholy (BO3) - ESL Challen",
+    "closed": true
    },
    {
     "t": "Counter-Strike: paiN vs DENDELE CS (BO3) - ESL Challenger League South",
@@ -649,10 +649,6 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
     "closed": false
    },
@@ -662,6 +658,10 @@
    },
    {
     "t": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Playoffs",
+    "closed": false
+   },
+   {
+    "t": "DreamLeague Season 30: Winner",
     "closed": false
    }
   ],
@@ -1003,16 +1003,16 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Team Nemesis vs magic (BO3) - ESL Challenger League Eu",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: WBT Academy vs 33 (BO3) - ESL Challenger League Europe",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Avengers vs Wept Xyloid Melancholy (BO3) - ESL Challen",
+    "t": "Counter-Strike: Team Nemesis vs magic (BO3) - ESL Challenger League Eu",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: Avengers vs Wept Xyloid Melancholy (BO3) - ESL Challen",
+    "closed": true
    },
    {
     "t": "Counter-Strike: paiN vs DENDELE CS (BO3) - ESL Challenger League South",
@@ -1100,7 +1100,7 @@
    },
    {
     "t": "Rocket League: Team Falcons vs Pioneers (BO5) - RLCS Club Championship",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Kansas City Roos vs. Air Force Falcons (W)",
@@ -1169,7 +1169,7 @@
     "closed": false
    },
    {
-    "t": "Will G2 Esports win a VALORANT international in 2027?",
+    "t": "Valorant: T1 vs G2 Esports (BO3) - Red Bull Home Ground Group Brimston",
     "closed": false
    }
   ],
@@ -1534,9 +1534,9 @@
    ]
   }
  ],
- "events": 500,
- "markets": 1854,
- "markets_dropped_by_volume_floor": 3316,
+ "events": 506,
+ "markets": 1876,
+ "markets_dropped_by_volume_floor": 3314,
  "day_file": "data/2026/12/2026-12-09T21.jsonl",
  "retention_removed_files": 72,
  "status": "ok"
