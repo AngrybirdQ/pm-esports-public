@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T15:27:04Z",
+ "ts": "2026-12-10T15:47:31Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -141,7 +141,7 @@
   {
    "url": "search:BLAST",
    "ok": true,
-   "events_returned": 5,
+   "events_returned": 4,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -428,7 +428,7 @@
    },
    {
     "t": "Dota 2: 4ikibamboni vs Troll Division (BO3) - Esports Pro Circuit  Dec",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: InterActive Philippines vs V (BO3) - EPL Masters Play-In Group",
@@ -449,11 +449,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Leo Team vs Donstu Esports (BO3) - European Pro League",
+    "t": "Counter-Strike: Envy vs Johnny Speeds (BO3) - CCT Europe Playoffs",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Envy vs Johnny Speeds (BO3) - CCT Europe Playoffs",
+    "t": "Counter-Strike: TYLOO vs Avengers (BO3) - ESL Challenger League Asia C",
     "closed": false
    }
   ],
@@ -551,10 +551,6 @@
     "closed": false
    },
    {
-    "t": "Kerala Blasters FC vs. SC Delhi",
-    "closed": true
-   },
-   {
     "t": "Kuwait Kerala Premier League T20: Palakad Patriots vs Blasters Cochin",
     "closed": false
    },
@@ -649,15 +645,15 @@
     "closed": false
    },
    {
-    "t": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
     "closed": false
    },
    {
-    "t": "DreamLeague Season 30: Winner",
+    "t": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
     "closed": false
    }
   ],
@@ -701,7 +697,7 @@
     "closed": false
    },
    {
-    "t": "First Stand 2027: Winning Region",
+    "t": "MSI 2027: Winning Region",
     "closed": false
    }
   ],
@@ -951,10 +947,6 @@
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: Jade Lions vs GODX (BO3) - VCT Pacific Kickoff: Southeast As",
-    "closed": true
-   },
-   {
     "t": "Valorant: Oasis Gaming vs Sharper Esport (BO3) - VCT Pacific Kickoff: ",
     "closed": false
    },
@@ -968,6 +960,10 @@
    },
    {
     "t": "Valorant: GODX vs Sharper Esport (BO3) - VCT Pacific Kickoff: Southeas",
+    "closed": false
+   },
+   {
+    "t": "Valorant: FREE RR vs Salamander (BO3) - VCT Pacific Kickoff: Thailand ",
     "closed": false
    }
   ],
@@ -1145,11 +1141,11 @@
   ],
   "search:G2": [
    {
-    "t": "Counter-Strike: G2 Ares vs Prestige (BO3) - European Pro League Group ",
+    "t": "Valorant: YFP Gaming vs G2 Esports (BO3) - Red Bull Home Ground Group ",
     "closed": false
    },
    {
-    "t": "Valorant: YFP Gaming vs G2 Esports (BO3) - Red Bull Home Ground Group ",
+    "t": "Counter-Strike: G2 Ares vs Prestige (BO3) - European Pro League Group ",
     "closed": false
    },
    {
@@ -1157,11 +1153,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 Ares vs ENRAGE (BO3) - ESEA Advanced Europe Playoff",
+    "t": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playof",
     "closed": false
    },
    {
-    "t": "Will G2 Esports Make a Roster Change by December 31?",
+    "t": "Counter-Strike: G2 Ares vs ENRAGE (BO3) - ESEA Advanced Europe Playoff",
     "closed": false
    }
   ],
@@ -1526,9 +1522,9 @@
    ]
   }
  ],
- "events": 514,
- "markets": 2052,
- "markets_dropped_by_volume_floor": 3378,
+ "events": 513,
+ "markets": 2033,
+ "markets_dropped_by_volume_floor": 3381,
  "day_file": "data/2026/12/2026-12-10T15.jsonl",
  "retention_removed_files": 89,
  "status": "ok"
