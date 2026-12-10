@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T21:17:36Z",
+ "ts": "2026-12-10T21:36:43Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 33,
+   "events_returned": 32,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 22,
+   "events_returned": 21,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -423,15 +423,15 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Spirit Academy vs Team Lynx (BO3) - EPL Masters Play-In Group ",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Red John vs Kalmychata (BO3) - EPL Masters Play-In Group B",
     "closed": false
    },
    {
     "t": "Dota 2: Amaru Gaming vs old blood (BO3) - Esports Pro Circuit  Decider",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
     "closed": false
    }
   ],
@@ -445,15 +445,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Envy vs Johnny Speeds (BO3) - CCT Europe Playoffs",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Betclic Apogee Esports vs ex-ASTRAL (BO3) - CCT Europe",
     "closed": false
    },
    {
     "t": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playof",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
     "closed": false
    }
   ],
@@ -799,10 +799,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: Envy vs Johnny Speeds (BO3) - CCT Europe Playoffs",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Betclic Apogee Esports vs ex-ASTRAL (BO3) - CCT Europe",
     "closed": false
    },
@@ -816,6 +812,10 @@
    },
    {
     "t": "Counter-Strike: Metizport vs Donstu Esports (BO3) - CCT Europe Playoff",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Infinite vs Hype Tech (BO3) - CCT Europe Playoffs",
     "closed": false
    }
   ],
@@ -1023,11 +1023,11 @@
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ],
@@ -1093,7 +1093,7 @@
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
     "closed": false
    }
   ],
@@ -1155,11 +1155,11 @@
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ],
@@ -1502,9 +1502,9 @@
    ]
   }
  ],
- "events": 497,
- "markets": 2002,
- "markets_dropped_by_volume_floor": 3394,
+ "events": 496,
+ "markets": 1999,
+ "markets_dropped_by_volume_floor": 3395,
  "day_file": "data/2026/12/2026-12-10T21.jsonl",
  "retention_removed_files": 89,
  "status": "ok"
