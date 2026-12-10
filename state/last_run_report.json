@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T17:41:46Z",
+ "ts": "2026-12-10T18:02:31Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Playoffs",
     "closed": false
    },
@@ -427,11 +423,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Spirit Academy vs Team Lynx (BO3) - EPL Masters Play-In Group ",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
     "closed": false
    },
    {
-    "t": "Dota 2: Spirit Academy vs Team Lynx (BO3) - EPL Masters Play-In Group ",
+    "t": "Dota 2: MODUS vs Legends Gaming (BO3) - EPL Masters Play-In Group A",
     "closed": false
    }
   ],
@@ -497,7 +497,7 @@
     "closed": false
    },
    {
-    "t": "Valorant: Shopify Rebellion Black vs ZETA DIVISION (BO3) - Red Bull Ho",
+    "t": "Valorant: LOUD vs Sentinels (BO3) - Red Bull Home Ground Group Sage",
     "closed": false
    }
   ],
@@ -601,11 +601,11 @@
   ],
   "search:Worlds 2026": [
    {
-    "t": "Xun Worlds 2026 Skin Champion",
+    "t": "ON Worlds 2026 Skin Champion",
     "closed": false
    },
    {
-    "t": "ON Worlds 2026 Skin Champion",
+    "t": "Xun Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -633,10 +633,6 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Playoffs",
     "closed": false
    },
@@ -650,6 +646,10 @@
    },
    {
     "t": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
+    "closed": false
+   },
+   {
+    "t": "DreamLeague Season 30: Winner",
     "closed": false
    }
   ],
@@ -1009,11 +1009,11 @@
     "closed": false
    },
    {
-    "t": "Will Team Vitality Make a Roster Change by December 31?",
+    "t": "Valorant: All Gamers vs Team Vitality (BO5) - VALORANT Radiant Interna",
     "closed": false
    },
    {
-    "t": "Valorant: All Gamers vs Team Vitality (BO5) - VALORANT Radiant Interna",
+    "t": "Will Team Vitality Make a Roster Change by December 31?",
     "closed": false
    },
    {
@@ -1079,11 +1079,11 @@
     "closed": false
    },
    {
-    "t": "Rocket League: Team Falcons vs Ninjas in Pyjamas (BO5) - RLCS Club Cha",
-    "closed": true
+    "t": "Bowling Green Falcons vs. Notre Dame Fighting Irish (W)",
+    "closed": false
    },
    {
-    "t": "Bowling Green Falcons vs. Notre Dame Fighting Irish (W)",
+    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    }
   ],
@@ -1177,10 +1177,6 @@
   ],
   "search:Liquid": [
    {
-    "t": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
     "closed": false
    },
@@ -1194,6 +1190,10 @@
    },
    {
     "t": "LoL Offseason: Diable Next Team",
+    "closed": false
+   },
+   {
+    "t": "DreamLeague Season 30: Winner",
     "closed": false
    }
   ]
@@ -1515,9 +1515,9 @@
   }
  ],
  "events": 504,
- "markets": 1954,
- "markets_dropped_by_volume_floor": 3382,
- "day_file": "data/2026/12/2026-12-10T17.jsonl",
+ "markets": 1952,
+ "markets_dropped_by_volume_floor": 3390,
+ "day_file": "data/2026/12/2026-12-10T18.jsonl",
  "retention_removed_files": 89,
  "status": "ok"
 }
