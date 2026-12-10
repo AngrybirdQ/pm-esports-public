@@ -1,17 +1,39 @@
 {
- "ts": "2026-12-10T18:48:34Z",
+ "ts": "2026-12-10T19:09:56Z",
  "sources": [],
- "errors": [],
+ "errors": [
+  "API-DEPRECATED 8 urls: 404 https://clob.polymarket.com/book?token_id=74094929593166369773186479916557628094228443335117102440701803903924"
+ ],
  "stage": "flow",
- "markets": 1964,
+ "markets": 1960,
  "trades_markets_queried": 270,
- "trades_watchlist_markets": 367,
- "trades_collected": 1849,
- "anomalies_detected": 56,
- "anomalies_new": 56,
+ "trades_watchlist_markets": 354,
+ "trades_collected": 1703,
+ "anomalies_detected": 78,
+ "anomalies_new": 78,
  "history_debug": [],
  "history_conditions_new": 0,
- "books_markets": 396,
- "books_rows": 646,
- "status": "ok"
+ "books_errors": [
+  "7409492959: HTTP 404 (api deprecated)",
+  "7409492959: HTTP 404 (api deprecated)",
+  "6429281708: HTTP 404 (api deprecated)",
+  "6429281708: HTTP 404 (api deprecated)",
+  "8158945082: HTTP 404 (api deprecated)",
+  "8158945082: HTTP 404 (api deprecated)",
+  "6343886182: HTTP 404 (api deprecated)",
+  "6343886182: HTTP 404 (api deprecated)"
+ ],
+ "books_markets": 386,
+ "books_rows": 638,
+ "status": "ok",
+ "api_deprecated": [
+  "404 https://clob.polymarket.com/book?token_id=74094929593166369773186479916557628094228443335117102440701803903924",
+  "404 https://clob.polymarket.com/book?token_id=74094929593166369773186479916557628094228443335117102440701803903924",
+  "404 https://clob.polymarket.com/book?token_id=64292817086720242019694485795967521654169678658197188285699794181268",
+  "404 https://clob.polymarket.com/book?token_id=64292817086720242019694485795967521654169678658197188285699794181268",
+  "404 https://clob.polymarket.com/book?token_id=81589450821719710440561665458778162981424635881641420823790932021000",
+  "404 https://clob.polymarket.com/book?token_id=81589450821719710440561665458778162981424635881641420823790932021000",
+  "404 https://clob.polymarket.com/book?token_id=63438861827241995121287345821878145250787755911536616383890796502488",
+  "404 https://clob.polymarket.com/book?token_id=63438861827241995121287345821878145250787755911536616383890796502488"
+ ]
 }
