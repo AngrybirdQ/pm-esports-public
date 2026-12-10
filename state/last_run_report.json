@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T16:52:10Z",
+ "ts": "2026-12-10T17:16:37Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 49,
+   "events_returned": 48,
    "err": null
   },
   {
@@ -147,13 +147,13 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 3,
    "err": null
   },
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 24,
+   "events_returned": 23,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 3,
    "err": null
   },
   {
@@ -428,10 +428,10 @@
    },
    {
     "t": "Dota 2: InterActive Philippines vs V (BO3) - EPL Masters Play-In Group",
-    "closed": false
+    "closed": true
    },
    {
-    "t": "Dota 2: MODUS vs Legends Gaming (BO3) - EPL Masters Play-In Group A",
+    "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
     "closed": false
    }
   ],
@@ -449,11 +449,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: TYLOO vs Avengers (BO3) - ESL Challenger League Asia C",
+    "t": "Counter-Strike: Envy vs Johnny Speeds (BO3) - CCT Europe Playoffs",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Envy vs Johnny Speeds (BO3) - CCT Europe Playoffs",
+    "t": "Counter-Strike: TYLOO vs Avengers (BO3) - ESL Challenger League Asia C",
     "closed": false
    }
   ],
@@ -481,15 +481,7 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Leviatán Esports vs Trace Esports (BO5) - VALORANT Radiant I",
-    "closed": true
-   },
-   {
     "t": "Valorant: Team Envy vs Fnatic (BO3) - Red Bull Home Ground Group Brims",
-    "closed": false
-   },
-   {
-    "t": "Valorant: Oasis Gaming vs Sharper Esport (BO3) - VCT Pacific Kickoff: ",
     "closed": false
    },
    {
@@ -497,7 +489,15 @@
     "closed": false
    },
    {
+    "t": "Valorant: Oasis Gaming vs Sharper Esport (BO3) - VCT Pacific Kickoff: ",
+    "closed": false
+   },
+   {
     "t": "Valorant: Team Envy vs T1 (BO3) - Red Bull Home Ground Group Brimstone",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Shopify Rebellion Black vs ZETA DIVISION (BO3) - Red Bull Ho",
     "closed": false
    }
   ],
@@ -566,10 +566,6 @@
   "search:ESL Challenger": [
    {
     "t": "Counter-Strike: TYLOO vs Avengers (BO3) - ESL Challenger League Asia C",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Ground Zero vs Abyssal (BO3) - ESL Challenger League O",
     "closed": false
    },
    {
@@ -785,10 +781,6 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: WRAITH PCIFIC vs STATE (BO3) - United21 Playoffs",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group B",
     "closed": false
    },
@@ -802,6 +794,10 @@
    },
    {
     "t": "Counter-Strike: Young Ninjas vs Fire Flux Esports (BO3) - United21 Pla",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Passion Academy vs LPH Gaming (BO3) - United21 Group A",
     "closed": false
    }
   ],
@@ -992,10 +988,6 @@
   "search:ESL Pro League": [
    {
     "t": "Counter-Strike: TYLOO vs Avengers (BO3) - ESL Challenger League Asia C",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Ground Zero vs Abyssal (BO3) - ESL Challenger League O",
     "closed": false
    },
    {
@@ -1522,10 +1514,10 @@
    ]
   }
  ],
- "events": 511,
- "markets": 1999,
- "markets_dropped_by_volume_floor": 3384,
- "day_file": "data/2026/12/2026-12-10T16.jsonl",
+ "events": 507,
+ "markets": 1967,
+ "markets_dropped_by_volume_floor": 3386,
+ "day_file": "data/2026/12/2026-12-10T17.jsonl",
  "retention_removed_files": 89,
  "status": "ok"
 }
