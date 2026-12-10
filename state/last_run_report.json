@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T00:51:16Z",
+ "ts": "2026-12-10T01:11:25Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -315,7 +315,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -416,7 +416,7 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: MODUS vs Team Synapse (BO3) - EPL Masters Play-In Group A",
@@ -642,7 +642,7 @@
   "search:DreamLeague": [
    {
     "t": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Playoffs",
@@ -1057,10 +1057,6 @@
   ],
   "search:Team Spirit": [
    {
-    "t": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Will Team Spirit Make a Roster Change by December 31?",
     "closed": false
    },
@@ -1074,6 +1070,10 @@
    },
    {
     "t": "CS2 Offseason: m0NESY Next Team",
+    "closed": false
+   },
+   {
+    "t": "DreamLeague Season 30: Winner",
     "closed": false
    }
   ],
@@ -1123,10 +1123,6 @@
   ],
   "search:Natus Vincere": [
    {
-    "t": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapo",
     "closed": false
    },
@@ -1140,6 +1136,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Reach the Grand Final",
+    "closed": false
+   },
+   {
+    "t": "LoL Offseason: Diable Next Team",
     "closed": false
    }
   ],
@@ -1526,10 +1526,10 @@
    ]
   }
  ],
- "events": 513,
+ "events": 512,
  "markets": 1886,
- "markets_dropped_by_volume_floor": 3332,
- "day_file": "data/2026/12/2026-12-10T00.jsonl",
+ "markets_dropped_by_volume_floor": 3327,
+ "day_file": "data/2026/12/2026-12-10T01.jsonl",
  "retention_removed_files": 89,
  "status": "ok"
 }
