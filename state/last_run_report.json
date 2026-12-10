@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T01:27:30Z",
+ "ts": "2026-12-10T01:46:39Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 25,
+   "events_returned": 24,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -583,6 +583,10 @@
    {
     "t": "Counter-Strike: Ground Zero vs Abyssal (BO3) - ESL Challenger League O",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: ShindeN vs DENDELE CS (BO3) - ESL Challenger League So",
+    "closed": false
    }
   ],
   "search:PGL": [
@@ -599,11 +603,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playof",
+    "t": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapo",
     "closed": false
    },
    {
-    "t": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapo",
+    "t": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playof",
     "closed": false
    }
   ],
@@ -729,11 +733,11 @@
     "closed": false
    },
    {
-    "t": "ICC Cricket World Cup Qualifiers Playoff: Kuwait vs Namibia",
+    "t": "ICC Cricket World Cup Qualifiers Playoff: Nepal vs UAE",
     "closed": false
    },
    {
-    "t": "ICC Cricket World Cup Qualifiers Playoff: Nepal vs UAE",
+    "t": "ICC Cricket World Cup Qualifiers Playoff: Kuwait vs Namibia",
     "closed": false
    }
   ],
@@ -743,11 +747,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Spirit Academy Green vs NAVI Junior (BO3) - European P",
+    "t": "Counter-Strike: G2 Ares vs Prestige (BO3) - European Pro League Group ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 Ares vs Prestige (BO3) - European Pro League Group ",
+    "t": "Counter-Strike: Spirit Academy Green vs NAVI Junior (BO3) - European P",
     "closed": false
    },
    {
@@ -811,10 +815,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: Butterfly vs Leo Team (BO3) - CCT Europe Group Stage",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Envy vs Johnny Speeds (BO3) - CCT Europe Playoffs",
     "closed": false
    },
@@ -828,6 +828,10 @@
    },
    {
     "t": "Counter-Strike: GenOne vs ex-RUSTEC (BO3) - CCT Europe Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Acend vs Nice Try (BO3) - CCT Europe Playoffs",
     "closed": false
    }
   ],
@@ -1009,6 +1013,10 @@
    {
     "t": "Counter-Strike: Ground Zero vs Abyssal (BO3) - ESL Challenger League O",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: ShindeN vs DENDELE CS (BO3) - ESL Challenger League So",
+    "closed": false
    }
   ],
   "search:Vitality": [
@@ -1149,11 +1157,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: T1 vs G2 Esports (BO3) - Red Bull Home Ground Group Brimston",
+    "t": "Counter-Strike: G2 Ares vs Prestige (BO3) - European Pro League Group ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 Ares vs Prestige (BO3) - European Pro League Group ",
+    "t": "Valorant: T1 vs G2 Esports (BO3) - Red Bull Home Ground Group Brimston",
     "closed": false
    },
    {
@@ -1217,6 +1225,7 @@
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
+  "search:ESL Challenger",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1527,7 +1536,7 @@
   }
  ],
  "events": 512,
- "markets": 1886,
+ "markets": 1885,
  "markets_dropped_by_volume_floor": 3327,
  "day_file": "data/2026/12/2026-12-10T01.jsonl",
  "retention_removed_files": 89,
