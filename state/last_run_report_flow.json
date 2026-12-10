@@ -1,27 +1,37 @@
 {
- "ts": "2026-12-10T16:14:04Z",
+ "ts": "2026-12-10T16:37:17Z",
  "sources": [],
  "errors": [
-  "API-DEPRECATED 2 urls: 404 https://clob.polymarket.com/book?token_id=77308747239571650390092831465236525107504370998175747696550682557440"
+  "API-DEPRECATED 4 urls: 404 https://clob.polymarket.com/book?token_id=49483308972697161845565973074017078594452217183034102154432094990063"
  ],
  "stage": "flow",
- "markets": 2031,
+ "markets": 2011,
  "trades_markets_queried": 270,
- "trades_watchlist_markets": 391,
- "trades_collected": 1854,
- "anomalies_detected": 106,
- "anomalies_new": 106,
- "history_debug": [],
- "history_conditions_new": 0,
- "books_errors": [
-  "7730874723: HTTP 404 (api deprecated)",
-  "7730874723: HTTP 404 (api deprecated)"
+ "trades_watchlist_markets": 393,
+ "trades_collected": 1842,
+ "anomalies_detected": 67,
+ "anomalies_new": 67,
+ "history_debug": [
+  {
+   "cid": "0x01f2ebc9",
+   "pts": 1,
+   "variant": "interval=all&fidelity=1000"
+  }
  ],
- "books_markets": 405,
- "books_rows": 678,
+ "history_conditions_new": 1,
+ "books_errors": [
+  "4948330897: HTTP 404 (api deprecated)",
+  "5585674630: HTTP 404 (api deprecated)",
+  "8362777962: HTTP 404 (api deprecated)",
+  "8362777962: HTTP 404 (api deprecated)"
+ ],
+ "books_markets": 401,
+ "books_rows": 668,
  "status": "ok",
  "api_deprecated": [
-  "404 https://clob.polymarket.com/book?token_id=77308747239571650390092831465236525107504370998175747696550682557440",
-  "404 https://clob.polymarket.com/book?token_id=77308747239571650390092831465236525107504370998175747696550682557440"
+  "404 https://clob.polymarket.com/book?token_id=49483308972697161845565973074017078594452217183034102154432094990063",
+  "404 https://clob.polymarket.com/book?token_id=55856746303304964076948422549010283510640222065212061976329770420594",
+  "404 https://clob.polymarket.com/book?token_id=83627779627049689728905459957678094779309922909613025203110787361655",
+  "404 https://clob.polymarket.com/book?token_id=83627779627049689728905459957678094779309922909613025203110787361655"
  ]
 }
