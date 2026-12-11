@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T16:31:50Z",
+ "ts": "2026-12-11T16:52:08Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -153,7 +153,7 @@
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 21,
+   "events_returned": 22,
    "err": null
   },
   {
@@ -327,7 +327,7 @@
   {
    "url": "search:FURIA",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -599,11 +599,11 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Most AWP Kills",
+    "t": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playof",
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playof",
+    "t": "PGL Major Singapore 2026: Most AWP Kills",
     "closed": false
    }
   ],
@@ -733,8 +733,8 @@
     "closed": false
    },
    {
-    "t": "Women's T20 World Cup Qualifier: Papua New Guinea Women vs Bangladesh ",
-    "closed": true
+    "t": "ICC Cricket World Cup Qualifiers Playoff: Nepal vs Jersey",
+    "closed": false
    }
   ],
   "search:European Pro League": [
@@ -823,11 +823,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC (BO3) - CCT Europe",
+    "t": "Counter-Strike: Nuclear TigeRES vs Acend (BO3) - CCT Europe Playoffs",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Nuclear TigeRES vs Acend (BO3) - CCT Europe Playoffs",
+    "t": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC (BO3) - CCT Europe",
     "closed": false
    }
   ],
@@ -1105,6 +1105,10 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+    "closed": false
+   },
+   {
     "t": "Rocket League: FURIA Esports vs Gentle Mates (BO7) - RLCS Club Champio",
     "closed": false
    },
@@ -1115,19 +1119,15 @@
    {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Reach the Grand Final",
-    "closed": false
    }
   ],
   "search:Natus Vincere": [
    {
-    "t": "Dota 2: Natus Vincere vs DO KONCA (BO3) - DreamLeague Playoffs",
+    "t": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playof",
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playof",
+    "t": "Dota 2: Natus Vincere vs DO KONCA (BO3) - DreamLeague Playoffs",
     "closed": false
    },
    {
@@ -1213,6 +1213,7 @@
  "winning_sources": [
   "search:BLAST",
   "search:CCT Europe",
+  "search:CCT South America",
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
@@ -1527,9 +1528,9 @@
    ]
   }
  ],
- "events": 526,
- "markets": 2223,
- "markets_dropped_by_volume_floor": 3279,
+ "events": 527,
+ "markets": 2187,
+ "markets_dropped_by_volume_floor": 3274,
  "day_file": "data/2026/12/2026-12-11T16.jsonl",
  "retention_removed_files": 110,
  "status": "ok"
