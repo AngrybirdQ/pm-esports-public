@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T21:35:27Z",
+ "ts": "2026-12-11T21:51:11Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 23,
+   "events_returned": 22,
    "err": null
   },
   {
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 19,
    "err": null
   },
   {
@@ -446,7 +446,7 @@
    },
    {
     "t": "Counter-Strike: Infinite vs Hype Tech (BO3) - CCT Europe Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
@@ -573,15 +573,15 @@
     "closed": false
    },
    {
-    "t": "Royal Excelsior Virton vs. RFC Liege",
-    "closed": true
-   },
-   {
     "t": "Sporting Hasselt vs. RSC Anderlecht Futures",
     "closed": false
    },
    {
     "t": "Royal Francs Borains vs. Patro Eisden Maasmechelen",
+    "closed": false
+   },
+   {
+    "t": "KSC Lokeren-Temse vs. Club NXT",
     "closed": false
    }
   ],
@@ -765,10 +765,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: OLDBOYS- vs B8 Academy (BO3) - ESEA Advanced Europe Pl",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: MTX vs The Chosen Few (BO1) - ESEA Advanced Europe Reg",
     "closed": false
    },
@@ -778,6 +774,10 @@
    },
    {
     "t": "Counter-Strike: Banger Gang vs Honvéd (BO1) - ESEA Advanced Europe Reg",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Diamant Esports vs eSuba (BO3) - ESEA Advanced Europe ",
     "closed": false
    }
   ],
@@ -812,7 +812,7 @@
   "search:CCT Europe": [
    {
     "t": "Counter-Strike: Infinite vs Hype Tech (BO3) - CCT Europe Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Metizport vs Donstu Esports (BO3) - CCT Europe Playoff",
@@ -1524,8 +1524,8 @@
   }
  ],
  "events": 519,
- "markets": 2149,
- "markets_dropped_by_volume_floor": 3277,
+ "markets": 2146,
+ "markets_dropped_by_volume_floor": 3275,
  "day_file": "data/2026/12/2026-12-11T21.jsonl",
  "retention_removed_files": 110,
  "status": "ok"
