@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T19:57:21Z",
+ "ts": "2026-12-11T20:16:49Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -327,7 +327,7 @@
   {
    "url": "search:FURIA",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -445,15 +445,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Infinite vs Hype Tech (BO3) - CCT Europe Playoffs",
     "closed": false
    },
    {
     "t": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Metizport vs Donstu Esports (BO3) - CCT Europe Playoff",
     "closed": false
    }
   ],
@@ -485,11 +485,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: T1 vs Fnatic (BO3) - Red Bull Home Ground Group Brimstone",
+    "t": "Valorant: Shopify Rebellion Black vs LOUD (BO3) - Red Bull Home Ground",
     "closed": false
    },
    {
-    "t": "Valorant: Shopify Rebellion Black vs LOUD (BO3) - Red Bull Home Ground",
+    "t": "Valorant: T1 vs Fnatic (BO3) - Red Bull Home Ground Group Brimstone",
     "closed": false
    },
    {
@@ -588,7 +588,7 @@
   "search:PGL": [
    {
     "t": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "PGL Major Singapore 2026: Winner",
@@ -819,15 +819,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: Envy vs UNiTY esports (BO3) - CCT Europe Playoffs",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: Nuclear TigeRES vs Acend (BO3) - CCT Europe Playoffs",
     "closed": false
    },
    {
     "t": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC (BO3) - CCT Europe",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Envy vs UNiTY esports (BO3) - CCT Europe Playoffs",
     "closed": false
    }
   ],
@@ -1097,10 +1097,6 @@
   ],
   "search:FURIA": [
    {
-    "t": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
     "closed": false
    },
@@ -1114,6 +1110,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Winner",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Reach the Grand Final",
     "closed": false
    }
   ],
@@ -1141,11 +1141,11 @@
   ],
   "search:G2": [
    {
-    "t": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playof",
+    "t": "Valorant: Fnatic vs G2 Esports (BO3) - Red Bull Home Ground Group Brim",
     "closed": false
    },
    {
-    "t": "Valorant: Fnatic vs G2 Esports (BO3) - Red Bull Home Ground Group Brim",
+    "t": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playof",
     "closed": false
    },
    {
@@ -1209,7 +1209,6 @@
  "winning_sources": [
   "search:BLAST",
   "search:CCT Europe",
-  "search:CCT South America",
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
@@ -1524,10 +1523,10 @@
    ]
   }
  ],
- "events": 522,
- "markets": 2153,
+ "events": 521,
+ "markets": 2154,
  "markets_dropped_by_volume_floor": 3269,
- "day_file": "data/2026/12/2026-12-11T19.jsonl",
+ "day_file": "data/2026/12/2026-12-11T20.jsonl",
  "retention_removed_files": 110,
  "status": "ok"
 }
