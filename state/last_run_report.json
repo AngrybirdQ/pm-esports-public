@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T08:46:35Z",
+ "ts": "2026-12-11T09:07:46Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 50,
    "err": null
   },
   {
@@ -454,7 +454,7 @@
    },
    {
     "t": "Counter-Strike: LAG Gaming vs Voca (BO3) - ESL Challenger League North",
-    "closed": false
+    "closed": true
    }
   ],
   "search:League of Legends": [
@@ -481,11 +481,11 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Murash vs QT DIG∞ (BO3) - VCT Pacific Kickoff: Japan - Quali",
+    "t": "Valorant: All Gamers vs Team Vitality (BO5) - VALORANT Radiant Interna",
     "closed": false
    },
    {
-    "t": "Valorant: All Gamers vs Team Vitality (BO5) - VALORANT Radiant Interna",
+    "t": "Valorant: Murash vs QT DIG∞ (BO3) - VCT Pacific Kickoff: Japan - Quali",
     "closed": false
    },
    {
@@ -566,7 +566,7 @@
   "search:ESL Challenger": [
    {
     "t": "Counter-Strike: LAG Gaming vs Voca (BO3) - ESL Challenger League North",
-    "closed": false
+    "closed": true
    }
   ],
   "search:PGL": [
@@ -633,11 +633,11 @@
     "closed": false
    },
    {
-    "t": "DreamLeague Season 30: Winner",
+    "t": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
     "closed": false
    },
    {
-    "t": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
+    "t": "DreamLeague Season 30: Winner",
     "closed": false
    },
    {
@@ -979,7 +979,23 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: LAG Gaming vs Voca (BO3) - ESL Challenger League North",
+    "t": "Belgium Pro League: Team to qualify for the 2027-28 UEFA Conference Le",
+    "closed": false
+   },
+   {
+    "t": "Belgium Pro League: Team to qualify for the 2027-28 UEFA Europa League",
+    "closed": false
+   },
+   {
+    "t": "Belgium Pro League: Team to qualify for the 2027-28 UEFA Champions Lea",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: G2 Ares vs Prestige (BO3) - European Pro League Group ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Spirit Academy Green vs NAVI Junior (BO3) - European P",
     "closed": false
    }
   ],
@@ -1189,6 +1205,7 @@
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
+  "search:ESL Pro League",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1498,10 +1515,10 @@
    ]
   }
  ],
- "events": 500,
- "markets": 2058,
- "markets_dropped_by_volume_floor": 3211,
- "day_file": "data/2026/12/2026-12-11T08.jsonl",
+ "events": 517,
+ "markets": 2071,
+ "markets_dropped_by_volume_floor": 3306,
+ "day_file": "data/2026/12/2026-12-11T09.jsonl",
  "retention_removed_files": 110,
  "status": "ok"
 }
