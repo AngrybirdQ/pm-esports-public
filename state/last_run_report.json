@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T21:17:09Z",
+ "ts": "2026-12-11T21:35:27Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 24,
+   "events_returned": 23,
    "err": null
   },
   {
@@ -574,14 +574,14 @@
    },
    {
     "t": "Royal Excelsior Virton vs. RFC Liege",
-    "closed": false
-   },
-   {
-    "t": "KAS Eupen vs. Jeugd KAA Gent B",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Sporting Hasselt vs. RSC Anderlecht Futures",
+    "closed": false
+   },
+   {
+    "t": "Royal Francs Borains vs. Patro Eisden Maasmechelen",
     "closed": false
    }
   ],
@@ -613,11 +613,11 @@
     "closed": false
    },
    {
-    "t": "ON Worlds 2026 Skin Champion",
+    "t": "Xun Worlds 2026 Skin Champion",
     "closed": false
    },
    {
-    "t": "Xun Worlds 2026 Skin Champion",
+    "t": "ON Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -1524,8 +1524,8 @@
   }
  ],
  "events": 519,
- "markets": 2159,
- "markets_dropped_by_volume_floor": 3269,
+ "markets": 2149,
+ "markets_dropped_by_volume_floor": 3277,
  "day_file": "data/2026/12/2026-12-11T21.jsonl",
  "retention_removed_files": 110,
  "status": "ok"

@@ -2,64 +2,63 @@
  {
   "name": "pinnacle_api",
   "ok": false,
-  "ms": 171,
-  "err": "HTTPError: HTTP Error 404: Not Found"
+  "ms": 36,
+  "err": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons"
  },
  {
   "name": "pinnacle_guest_odds",
   "ok": false,
-  "ms": 76,
+  "ms": 49,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
  },
  {
   "name": "pinnacle_guest_matchups",
   "ok": false,
-  "ms": 34,
+  "ms": 45,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
  },
  {
   "name": "theoddsapi",
   "ok": false,
-  "ms": 73,
+  "ms": 67,
   "err": "HTTPError: HTTP Error 401: Unauthorized"
  },
  {
   "name": "sofascore_esports",
   "ok": false,
-  "ms": 126,
+  "ms": 53,
   "err": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "name": "bet365_home",
   "ok": false,
-  "ms": 129,
+  "ms": 74,
   "err": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "name": "marathonbet",
-  "ok": true,
-  "code": 200,
-  "ms": 384,
-  "head": "<!DOCTYPE html><html class=\"u-large-scrollbar u-theme-light\" lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-s"
+  "ok": false,
+  "ms": 183,
+  "err": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons"
  },
  {
   "name": "ggbench",
   "ok": false,
-  "ms": 454,
+  "ms": 577,
   "err": "HTTPError: HTTP Error 404: Not Found"
  },
  {
   "name": "polymarket_gamma",
   "ok": true,
   "code": 200,
-  "ms": 55,
+  "ms": 28,
   "head": "[{\"id\":\"2890\",\"ticker\":\"nba-will-the-mavericks-beat-the-grizzlies-by-more-than-5pt5-points-in-their-december-4-matchup\",\"slug\":\"nba-will-the-mavericks-beat-the-"
  },
  {
   "name": "kalshi",
   "ok": true,
   "code": 200,
-  "ms": 75,
-  "head": "{\"cursor\":\"CgwIhtfx2AYQuPPMkQESOEtYTVZFQ1JPU1NDQVRFR09SWS0xTUlTUy1TMjAyNkhZVEY1U1ZKQTZEVkJMMlMtNDVRQ1Q0S0ZM\",\"markets\":[{\"allowed_leg_misses\":1,\"can_close_early"
+  "ms": 22,
+  "head": "{\"cursor\":\"CgwIy97x2AYQ8PyqkAESM0tYTVZFQ1JPU1NDQVRFR09SWTAtUzIwMjZZWDc1Vlo3RDJMWFlGVU1aLUVRTVBPNFdLUg\",\"markets\":[{\"allowed_leg_misses\":0,\"can_close_early\":true"
  }
 ]
