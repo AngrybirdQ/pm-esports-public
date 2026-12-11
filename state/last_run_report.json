@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T21:51:11Z",
+ "ts": "2026-12-11T22:12:02Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 19,
+   "events_returned": 18,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 22,
+   "events_returned": 21,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Natus Vincere vs DO KONCA (BO3) - DreamLeague Playoffs",
     "closed": false
    },
@@ -427,11 +423,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Inner Circle vs Red John (BO3) - EPL Masters Play-In Group B",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
     "closed": false
    },
    {
-    "t": "Dota 2: Inner Circle vs Red John (BO3) - EPL Masters Play-In Group B",
+    "t": "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
     "closed": false
    }
   ],
@@ -445,15 +445,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Infinite vs Hype Tech (BO3) - CCT Europe Playoffs",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
     "closed": false
    },
    {
     "t": "Counter-Strike: Metizport vs Donstu Esports (BO3) - CCT Europe Playoff",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playof",
     "closed": false
    }
   ],
@@ -485,15 +485,15 @@
     "closed": false
    },
    {
+    "t": "Valorant: T1 vs Fnatic (BO3) - Red Bull Home Ground Group Brimstone",
+    "closed": false
+   },
+   {
     "t": "Valorant: Shopify Rebellion Black vs LOUD (BO3) - Red Bull Home Ground",
     "closed": false
    },
    {
     "t": "Valorant: 100 Thieves vs Sentinels (BO3) - Red Bull Home Ground Group ",
-    "closed": false
-   },
-   {
-    "t": "Valorant: T1 vs Fnatic (BO3) - Red Bull Home Ground Group Brimstone",
     "closed": false
    },
    {
@@ -603,7 +603,7 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
+    "t": "PGL Major Singapore 2026: Most AWP Kills",
     "closed": false
    }
   ],
@@ -613,11 +613,11 @@
     "closed": false
    },
    {
-    "t": "Xun Worlds 2026 Skin Champion",
+    "t": "ON Worlds 2026 Skin Champion",
     "closed": false
    },
    {
-    "t": "ON Worlds 2026 Skin Champion",
+    "t": "Xun Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -641,10 +641,6 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Natus Vincere vs DO KONCA (BO3) - DreamLeague Playoffs",
     "closed": false
    },
@@ -658,6 +654,10 @@
    },
    {
     "t": "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Amaru Gaming vs Zero Tenacity (BO3) - DreamLeague Division 2 G",
     "closed": false
    }
   ],
@@ -761,7 +761,11 @@
   ],
   "search:ESEA": [
    {
-    "t": "Counter-Strike: Fire Flux Esports vs JUMBO TEAM (BO3) - ESEA Advanced ",
+    "t": "Counter-Strike: TTG Esports vs JUMBO TEAM (BO3) - ESEA Advanced Europe",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: ZOTIX vs OLDBOYS- (BO3) - ESEA Advanced Europe Playoff",
     "closed": false
    },
    {
@@ -774,10 +778,6 @@
    },
    {
     "t": "Counter-Strike: Banger Gang vs Honvéd (BO1) - ESEA Advanced Europe Reg",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Diamant Esports vs eSuba (BO3) - ESEA Advanced Europe ",
     "closed": false
    }
   ],
@@ -811,10 +811,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: Infinite vs Hype Tech (BO3) - CCT Europe Playoffs",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Metizport vs Donstu Esports (BO3) - CCT Europe Playoff",
     "closed": false
    },
@@ -828,6 +824,10 @@
    },
    {
     "t": "Counter-Strike: Nuclear TigeRES vs Acend (BO3) - CCT Europe Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    }
   ],
@@ -951,11 +951,11 @@
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: Fancy United vs Sharper Esport (BO5) - VCT Pacific Kickoff: ",
+    "t": "Valorant: QT DIG∞ vs Murash (BO5) - VCT Pacific Kickoff: Japan - Quali",
     "closed": false
    },
    {
-    "t": "Valorant: QT DIG∞ vs Murash (BO5) - VCT Pacific Kickoff: Japan - Quali",
+    "t": "Valorant: Fancy United vs Sharper Esport (BO5) - VCT Pacific Kickoff: ",
     "closed": false
    },
    {
@@ -1053,10 +1053,6 @@
   ],
   "search:Team Spirit": [
    {
-    "t": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
     "closed": false
    },
@@ -1070,6 +1066,10 @@
    },
    {
     "t": "CS2 Offseason: kyousuke Next Team",
+    "closed": false
+   },
+   {
+    "t": "CS2 Offseason: m0NESY Next Team",
     "closed": false
    }
   ],
@@ -1523,10 +1523,10 @@
    ]
   }
  ],
- "events": 519,
- "markets": 2146,
- "markets_dropped_by_volume_floor": 3275,
- "day_file": "data/2026/12/2026-12-11T21.jsonl",
+ "events": 518,
+ "markets": 2143,
+ "markets_dropped_by_volume_floor": 3274,
+ "day_file": "data/2026/12/2026-12-11T22.jsonl",
  "retention_removed_files": 110,
  "status": "ok"
 }
