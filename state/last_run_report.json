@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T16:52:08Z",
+ "ts": "2026-12-11T17:12:02Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 47,
+   "events_returned": 46,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 3,
    "err": null
   },
   {
@@ -424,7 +424,7 @@
    },
    {
     "t": "Dota 2: Team Lynx vs MODUS (BO3) - EPL Masters Play-In Group A",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Inner Circle vs Kalmychata (BO3) - EPL Masters Play-In Group B",
@@ -485,10 +485,6 @@
     "closed": false
    },
    {
-    "t": "Valorant: GODX vs Sharper Esport (BO3) - VCT Pacific Kickoff: Southeas",
-    "closed": false
-   },
-   {
     "t": "Valorant: Shopify Rebellion Black vs LOUD (BO3) - Red Bull Home Ground",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: Shopify Rebellion Black vs Sentinels (BO3) - Red Bull Home G",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Team Envy vs G2 Esports (BO3) - Red Bull Home Ground Group B",
     "closed": false
    }
   ],
@@ -663,11 +663,11 @@
   ],
   "search:LCK": [
    {
-    "t": "LCK 2027 Season Winner",
+    "t": "LCK Cup 2027: Winner",
     "closed": false
    },
    {
-    "t": "LCK Cup 2027: Winner",
+    "t": "LCK 2027 Season Winner",
     "closed": false
    },
    {
@@ -729,11 +729,11 @@
     "closed": false
    },
    {
-    "t": "ICC Cricket World Cup Qualifiers Playoff: Namibia vs Canada",
+    "t": "ICC Cricket World Cup Qualifiers Playoff: Nepal vs Jersey",
     "closed": false
    },
    {
-    "t": "ICC Cricket World Cup Qualifiers Playoff: Nepal vs Jersey",
+    "t": "ICC Cricket World Cup Qualifiers Playoff: Namibia vs Canada",
     "closed": false
    }
   ],
@@ -950,10 +950,6 @@
    }
   ],
   "search:VCT Pacific": [
-   {
-    "t": "Valorant: GODX vs Sharper Esport (BO3) - VCT Pacific Kickoff: Southeas",
-    "closed": false
-   },
    {
     "t": "Valorant: Fancy United vs Sharper Esport (BO5) - VCT Pacific Kickoff: ",
     "closed": false
@@ -1205,7 +1201,7 @@
     "closed": false
    },
    {
-    "t": "LCS 2027 Season Winner",
+    "t": "DreamLeague Season 30: Winner",
     "closed": false
    }
   ]
@@ -1528,10 +1524,10 @@
    ]
   }
  ],
- "events": 527,
- "markets": 2187,
- "markets_dropped_by_volume_floor": 3274,
- "day_file": "data/2026/12/2026-12-11T16.jsonl",
+ "events": 525,
+ "markets": 2140,
+ "markets_dropped_by_volume_floor": 3283,
+ "day_file": "data/2026/12/2026-12-11T17.jsonl",
  "retention_removed_files": 110,
  "status": "ok"
 }
