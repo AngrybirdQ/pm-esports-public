@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T06:06:48Z",
+ "ts": "2026-12-11T06:26:40Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -339,7 +339,7 @@
   {
    "url": "search:G2",
    "ok": true,
-   "events_returned": 34,
+   "events_returned": 33,
    "err": null
   },
   {
@@ -481,10 +481,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: T1 vs G2 Esports (BO3) - Red Bull Home Ground Group Brimston",
-    "closed": false
-   },
-   {
     "t": "Valorant: Team Envy vs T1 (BO3) - Red Bull Home Ground Group Brimstone",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: Murash vs QT DIG∞ (BO3) - VCT Pacific Kickoff: Japan - Quali",
+    "closed": false
+   },
+   {
+    "t": "Valorant: All Gamers vs Team Vitality (BO5) - VALORANT Radiant Interna",
     "closed": false
    }
   ],
@@ -515,11 +515,11 @@
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 Rookie of the Year",
+    "t": "NBA: 2026-27 Three-Pointers Made Per Game Leader",
     "closed": false
    },
    {
-    "t": "NBA: 2027 Eastern Conference Champion",
+    "t": "NBA: 2026-27 Rookie of the Year",
     "closed": false
    }
   ],
@@ -949,6 +949,10 @@
    {
     "t": "Valorant: FREE RR vs Salamander (BO3) - VCT Pacific Kickoff: Thailand ",
     "closed": false
+   },
+   {
+    "t": "Valorant: Murash vs SCARZ (BO3) - VCT Pacific Kickoff: Japan - Qualifi",
+    "closed": false
    }
   ],
   "search:Challengers League": [
@@ -1113,10 +1117,6 @@
   ],
   "search:G2": [
    {
-    "t": "Valorant: T1 vs G2 Esports (BO3) - Red Bull Home Ground Group Brimston",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playof",
     "closed": false
    },
@@ -1130,6 +1130,10 @@
    },
    {
     "t": "Counter-Strike: G2 Ares vs ENRAGE (BO3) - ESEA Advanced Europe Playoff",
+    "closed": false
+   },
+   {
+    "t": "Will G2 Esports Make a Roster Change by December 31?",
     "closed": false
    }
   ],
@@ -1495,8 +1499,8 @@
   }
  ],
  "events": 500,
- "markets": 2048,
- "markets_dropped_by_volume_floor": 3209,
+ "markets": 2065,
+ "markets_dropped_by_volume_floor": 3204,
  "day_file": "data/2026/12/2026-12-11T06.jsonl",
  "retention_removed_files": 110,
  "status": "ok"
