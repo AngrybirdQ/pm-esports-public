@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T09:07:46Z",
+ "ts": "2026-12-11T09:26:41Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 24,
    "err": null
   },
   {
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 32,
+   "events_returned": 33,
    "err": null
   },
   {
@@ -423,11 +423,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Team Synapse vs Spirit Academy (BO3) - EPL Masters Play-In Gro",
+    "t": "Dota 2: Team Lynx vs MODUS (BO3) - EPL Masters Play-In Group A",
     "closed": false
    },
    {
-    "t": "Dota 2: Team Lynx vs MODUS (BO3) - EPL Masters Play-In Group A",
+    "t": "Dota 2: Team Synapse vs Spirit Academy (BO3) - EPL Masters Play-In Gro",
     "closed": false
    },
    {
@@ -453,8 +453,8 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: LAG Gaming vs Voca (BO3) - ESL Challenger League North",
-    "closed": true
+    "t": "Counter-Strike: Nuclear TigeRES vs Butterfly (BO3) - CCT Europe Playof",
+    "closed": false
    }
   ],
   "search:League of Legends": [
@@ -485,15 +485,15 @@
     "closed": false
    },
    {
+    "t": "Valorant: Murash vs SCARZ (BO3) - VCT Pacific Kickoff: Japan - Qualifi",
+    "closed": false
+   },
+   {
     "t": "Valorant: Murash vs QT DIG∞ (BO3) - VCT Pacific Kickoff: Japan - Quali",
     "closed": false
    },
    {
     "t": "Valorant: Xipto Esports vs Fancy United (BO3) - VCT Pacific Kickoff: S",
-    "closed": false
-   },
-   {
-    "t": "Valorant: Murash vs SCARZ (BO3) - VCT Pacific Kickoff: Japan - Qualifi",
     "closed": false
    },
    {
@@ -565,8 +565,24 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: LAG Gaming vs Voca (BO3) - ESL Challenger League North",
-    "closed": true
+    "t": "Will Caedrel Reach Challenger Before the End of the Year?",
+    "closed": false
+   },
+   {
+    "t": "Will Caedrel reach Challenger before March 1, 2027?",
+    "closed": false
+   },
+   {
+    "t": "KAS Eupen vs. Jeugd KAA Gent B",
+    "closed": false
+   },
+   {
+    "t": "Sporting Hasselt vs. RSC Anderlecht Futures",
+    "closed": false
+   },
+   {
+    "t": "Royal Francs Borains vs. Patro Eisden Maasmechelen",
+    "closed": false
    }
   ],
   "search:PGL": [
@@ -1201,10 +1217,10 @@
  "winning_sources": [
   "search:BLAST",
   "search:CCT Europe",
-  "search:CCT South America",
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
+  "search:ESL Challenger",
   "search:ESL Pro League",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
@@ -1515,9 +1531,9 @@
    ]
   }
  ],
- "events": 517,
- "markets": 2071,
- "markets_dropped_by_volume_floor": 3306,
+ "events": 520,
+ "markets": 2079,
+ "markets_dropped_by_volume_floor": 3313,
  "day_file": "data/2026/12/2026-12-11T09.jsonl",
  "retention_removed_files": 110,
  "status": "ok"
