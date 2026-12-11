@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T00:56:48Z",
+ "ts": "2026-12-11T01:16:22Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 34,
+   "events_returned": 33,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Red John vs Kalmychata (BO3) - EPL Masters Play-In Group B",
     "closed": false
    },
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: Team Lynx vs MODUS (BO3) - EPL Masters Play-In Group A",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Inner Circle vs Kalmychata (BO3) - EPL Masters Play-In Group B",
     "closed": false
    }
   ],
@@ -449,11 +449,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: ShindeN vs DENDELE CS (BO3) - ESL Challenger League So",
+    "t": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
     "closed": false
    },
    {
-    "t": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+    "t": "Counter-Strike: ShindeN vs DENDELE CS (BO3) - ESL Challenger League So",
     "closed": false
    }
   ],
@@ -486,7 +486,7 @@
    },
    {
     "t": "Valorant: Shopify Rebellion Black vs 100 Thieves (BO3) - Red Bull Home",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: ZETA DIVISION vs Sentinels (BO3) - Red Bull Home Ground Grou",
@@ -629,10 +629,6 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
-    "closed": true
-   },
-   {
     "t": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
     "closed": false
    },
@@ -646,6 +642,10 @@
    },
    {
     "t": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Amaru Gaming vs Zero Tenacity (BO3) - DreamLeague Division 2 G",
     "closed": false
    }
   ],
@@ -997,11 +997,11 @@
     "closed": false
    },
    {
-    "t": "Will Team Vitality Make a Roster Change by December 31?",
+    "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
+    "t": "Will Team Vitality Make a Roster Change by December 31?",
     "closed": false
    },
    {
@@ -1055,11 +1055,11 @@
   ],
   "search:Falcons": [
    {
-    "t": "Falcons vs. Browns",
+    "t": "Air Force Falcons vs. Austin Peay Governors",
     "closed": false
    },
    {
-    "t": "Air Force Falcons vs. Austin Peay Governors",
+    "t": "Falcons vs. Browns",
     "closed": false
    },
    {
@@ -1099,10 +1099,6 @@
   ],
   "search:Natus Vincere": [
    {
-    "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playof",
     "closed": false
    },
@@ -1116,6 +1112,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Reach the Grand Final",
+    "closed": false
+   },
+   {
+    "t": "LoL Offseason: Diable Next Team",
     "closed": false
    }
   ],
@@ -1165,10 +1165,6 @@
   ],
   "search:Liquid": [
    {
-    "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
     "closed": false
    },
@@ -1182,6 +1178,10 @@
    },
    {
     "t": "LoL Offseason: Diable Next Team",
+    "closed": false
+   },
+   {
+    "t": "LCS 2027 Season Winner",
     "closed": false
    }
   ]
@@ -1502,10 +1502,10 @@
    ]
   }
  ],
- "events": 495,
- "markets": 1935,
+ "events": 493,
+ "markets": 1924,
  "markets_dropped_by_volume_floor": 3388,
- "day_file": "data/2026/12/2026-12-11T00.jsonl",
+ "day_file": "data/2026/12/2026-12-11T01.jsonl",
  "retention_removed_files": 110,
  "status": "ok"
 }
