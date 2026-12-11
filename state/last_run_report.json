@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T00:36:37Z",
+ "ts": "2026-12-11T00:56:48Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 21,
+   "events_returned": 20,
    "err": null
   },
   {
@@ -303,7 +303,7 @@
   {
    "url": "search:Vitality",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 18,
    "err": null
   },
   {
@@ -327,7 +327,7 @@
   {
    "url": "search:FURIA",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -416,7 +416,7 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Red John vs Kalmychata (BO3) - EPL Masters Play-In Group B",
@@ -575,11 +575,11 @@
   ],
   "search:PGL": [
    {
-    "t": "PGL Major Singapore 2026: Winner",
+    "t": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playof",
     "closed": false
    },
    {
-    "t": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playof",
+    "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
    {
@@ -630,7 +630,7 @@
   "search:DreamLeague": [
    {
     "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
@@ -799,10 +799,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: Betclic Apogee Esports vs ex-ASTRAL (BO3) - CCT Europe",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Nuclear TigeRES vs Butterfly (BO3) - CCT Europe Playof",
     "closed": false
    },
@@ -816,6 +812,10 @@
    },
    {
     "t": "Counter-Strike: Infinite vs Hype Tech (BO3) - CCT Europe Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    }
   ],
@@ -1005,7 +1005,7 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Winner",
+    "t": "Rocket League: Vitality vs Shopify Rebellion (BO7) - RLCS Club Champio",
     "closed": false
    }
   ],
@@ -1085,22 +1085,22 @@
     "closed": false
    },
    {
+    "t": "Rocket League: FURIA Esports vs Gentle Mates (BO7) - RLCS Club Champio",
+    "closed": false
+   },
+   {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
    },
    {
     "t": "PGL Major Singapore 2026: Reach the Grand Final",
     "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
-    "closed": false
    }
   ],
   "search:Natus Vincere": [
    {
     "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playof",
@@ -1166,7 +1166,7 @@
   "search:Liquid": [
    {
     "t": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
@@ -1503,8 +1503,8 @@
   }
  ],
  "events": 495,
- "markets": 1934,
- "markets_dropped_by_volume_floor": 3399,
+ "markets": 1935,
+ "markets_dropped_by_volume_floor": 3388,
  "day_file": "data/2026/12/2026-12-11T00.jsonl",
  "retention_removed_files": 110,
  "status": "ok"
