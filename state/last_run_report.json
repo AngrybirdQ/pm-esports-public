@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-12T14:21:42Z",
+ "ts": "2026-12-12T14:41:48Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -153,7 +153,7 @@
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 20,
+   "events_returned": 22,
    "err": null
   },
   {
@@ -327,19 +327,19 @@
   {
    "url": "search:FURIA",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 15,
    "err": null
   },
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 16,
    "err": null
   },
   {
    "url": "search:G2",
    "ok": true,
-   "events_returned": 31,
+   "events_returned": 32,
    "err": null
   },
   {
@@ -423,11 +423,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Inner Circle vs Zero Tenacity (BO3) - EPL Masters Play-In Grou",
+    "t": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
     "closed": false
    },
    {
-    "t": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
+    "t": "Dota 2: Inner Circle vs Zero Tenacity (BO3) - EPL Masters Play-In Grou",
     "closed": false
    },
    {
@@ -463,11 +463,11 @@
     "closed": false
    },
    {
-    "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
+    "t": "LoL: VfB eSports vs The Bandits Prime (BO5) - Prime League 2nd Divisio",
     "closed": false
    },
    {
-    "t": "LoL: VfB eSports vs The Bandits Prime (BO5) - Prime League 2nd Divisio",
+    "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
     "closed": false
    },
    {
@@ -490,7 +490,7 @@
    },
    {
     "t": "Valorant: Fancy United vs Sharper Esport (BO5) - VCT Pacific Kickoff: ",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: G2 Esports vs ZETA DIVISION (BO1) - Red Bull Home Ground Pla",
@@ -595,15 +595,15 @@
     "closed": false
    },
    {
+    "t": "PGL Major Singapore 2026: Reach the Grand Final",
+    "closed": false
+   },
+   {
     "t": "PGL Major Singapore 2026: MVP",
     "closed": false
    },
    {
     "t": "PGL Major Singapore 2026: Most AWP Kills",
-    "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Reach the Grand Final",
     "closed": false
    }
   ],
@@ -942,7 +942,7 @@
   "search:VCT Americas": [
    {
     "t": "Valorant: Fancy United vs Sharper Esport (BO5) - VCT Pacific Kickoff: ",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: Xipto Esports vs Sharper Esport (BO5) - VCT Pacific Kickoff:",
@@ -960,7 +960,7 @@
   "search:VCT Pacific": [
    {
     "t": "Valorant: Fancy United vs Sharper Esport (BO5) - VCT Pacific Kickoff: ",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: Xipto Esports vs Sharper Esport (BO5) - VCT Pacific Kickoff:",
@@ -1109,6 +1109,10 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Pla",
+    "closed": false
+   },
+   {
     "t": "Rocket League: FURIA Esports vs Gentle Mates (BO7) - RLCS Club Champio",
     "closed": false
    },
@@ -1119,13 +1123,13 @@
    {
     "t": "PGL Major Singapore 2026: Winner",
     "closed": false
-   },
-   {
-    "t": "PGL Major Singapore 2026: Reach the Grand Final",
-    "closed": false
    }
   ],
   "search:Natus Vincere": [
+   {
+    "t": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Pla",
+    "closed": false
+   },
    {
     "t": "Will Natus Vincere Make a Roster Change by December 31?",
     "closed": false
@@ -1141,10 +1145,6 @@
    {
     "t": "DreamLeague Season 30: Winner",
     "closed": false
-   },
-   {
-    "t": "LoL Offseason: Diable Next Team",
-    "closed": false
    }
   ],
   "search:G2": [
@@ -1157,15 +1157,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: G2 Ares vs ENRAGE (BO3) - ESEA Advanced Europe Playoff",
     "closed": false
    },
    {
     "t": "Will G2 Esports Make a Roster Change by December 31?",
-    "closed": false
-   },
-   {
-    "t": "Will G2 Esports win a VALORANT international in 2027?",
     "closed": false
    }
   ],
@@ -1532,9 +1532,9 @@
    ]
   }
  ],
- "events": 514,
- "markets": 1921,
- "markets_dropped_by_volume_floor": 3381,
+ "events": 515,
+ "markets": 1941,
+ "markets_dropped_by_volume_floor": 3382,
  "day_file": "data/2026/12/2026-12-12T14.jsonl",
  "retention_removed_files": 118,
  "status": "ok"
