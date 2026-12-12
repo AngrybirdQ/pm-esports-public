@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-12T12:02:32Z",
+ "ts": "2026-12-12T12:21:49Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 37,
+   "events_returned": 36,
    "err": null
   },
   {
@@ -279,13 +279,13 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 5,
+   "events_returned": 4,
    "err": null
   },
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 3,
    "err": null
   },
   {
@@ -431,7 +431,7 @@
     "closed": false
    },
    {
-    "t": "Dota 2: InterActive Philippines vs Inner Circle (BO3) - EPL Masters Pl",
+    "t": "Dota 2: Inner Circle vs Zero Tenacity (BO3) - EPL Masters Play-In Grou",
     "closed": false
    }
   ],
@@ -453,7 +453,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: G2 Ares vs Prestige (BO3) - European Pro League Group ",
+    "t": "Counter-Strike: Nuclear TigeRES vs Acend (BO3) - CCT Europe Playoffs",
     "closed": false
    }
   ],
@@ -485,10 +485,6 @@
     "closed": false
    },
    {
-    "t": "Valorant: QT DIG∞ vs Murash (BO5) - VCT Pacific Kickoff: Japan - Quali",
-    "closed": true
-   },
-   {
     "t": "Valorant: Fancy United vs Sharper Esport (BO5) - VCT Pacific Kickoff: ",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: G2 Esports vs ZETA DIVISION (BO1) - Red Bull Home Ground Pla",
+    "closed": false
+   },
+   {
+    "t": "Valorant: LOUD vs Team Envy (BO1) - Red Bull Home Ground Playoffs",
     "closed": false
    }
   ],
@@ -573,15 +573,15 @@
     "closed": false
    },
    {
+    "t": "RFC Seraing vs. K Beerschot VA",
+    "closed": false
+   },
+   {
     "t": "Royal Francs Borains vs. Patro Eisden Maasmechelen",
     "closed": false
    },
    {
     "t": "Sporting Hasselt vs. RSC Anderlecht Futures",
-    "closed": false
-   },
-   {
-    "t": "RFC Seraing vs. K Beerschot VA",
     "closed": false
    }
   ],
@@ -941,10 +941,6 @@
   ],
   "search:VCT Americas": [
    {
-    "t": "Valorant: QT DIG∞ vs Murash (BO5) - VCT Pacific Kickoff: Japan - Quali",
-    "closed": true
-   },
-   {
     "t": "Valorant: Fancy United vs Sharper Esport (BO5) - VCT Pacific Kickoff: ",
     "closed": false
    },
@@ -962,10 +958,6 @@
    }
   ],
   "search:VCT Pacific": [
-   {
-    "t": "Valorant: QT DIG∞ vs Murash (BO5) - VCT Pacific Kickoff: Japan - Quali",
-    "closed": true
-   },
    {
     "t": "Valorant: Fancy United vs Sharper Esport (BO5) - VCT Pacific Kickoff: ",
     "closed": false
@@ -1225,6 +1217,7 @@
  "winning_sources": [
   "search:BLAST",
   "search:CCT Europe",
+  "search:CCT South America",
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
@@ -1539,8 +1532,8 @@
    ]
   }
  ],
- "events": 512,
- "markets": 1905,
+ "events": 513,
+ "markets": 1906,
  "markets_dropped_by_volume_floor": 3394,
  "day_file": "data/2026/12/2026-12-12T12.jsonl",
  "retention_removed_files": 118,
