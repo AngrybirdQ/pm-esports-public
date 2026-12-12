@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-12T21:21:49Z",
+ "ts": "2026-12-12T21:41:54Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 39,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 5,
+   "events_returned": 4,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: DO KONCA vs 1win (BO3) - DreamLeague Playoffs",
     "closed": false
    },
@@ -428,6 +424,10 @@
    },
    {
     "t": "Dota 2: Team Synapse vs PuckChamp (BO3) - EPL Masters Play-In Group A",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
     "closed": false
    },
    {
@@ -449,11 +449,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Metizport vs Infinite (BO3) - CCT Europe Playoffs",
+    "t": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Pla",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Pla",
+    "t": "Counter-Strike: Metizport vs Infinite (BO3) - CCT Europe Playoffs",
     "closed": false
    }
   ],
@@ -641,19 +641,15 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: DO KONCA vs 1win (BO3) - DreamLeague Playoffs",
     "closed": false
    },
    {
-    "t": "DreamLeague Season 30: Winner",
+    "t": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
     "closed": false
    },
    {
-    "t": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
+    "t": "DreamLeague Season 30: Winner",
     "closed": false
    },
    {
@@ -1197,10 +1193,6 @@
   ],
   "search:Liquid": [
    {
-    "t": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
     "closed": false
    },
@@ -1214,6 +1206,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
+    "closed": false
+   },
+   {
+    "t": "DreamLeague Season 30: Winner",
     "closed": false
    }
   ]
@@ -1537,7 +1533,7 @@
  ],
  "events": 512,
  "markets": 1888,
- "markets_dropped_by_volume_floor": 3668,
+ "markets_dropped_by_volume_floor": 3667,
  "day_file": "data/2026/12/2026-12-12T21.jsonl",
  "retention_removed_files": 118,
  "status": "ok"
