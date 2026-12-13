@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T17:36:44Z",
+ "ts": "2026-12-13T17:56:49Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -422,7 +422,7 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
@@ -452,7 +452,7 @@
    },
    {
     "t": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Pla",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Envy vs Infinite (BO3) - CCT Europe Playoffs",
@@ -579,22 +579,22 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: fnatic vs VELQOR (BO3) - ESL Challenger League Europe ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: BASEMENT BOYS vs MOUZ NXT (BO3) - ESL Challenger Leagu",
     "closed": false
    },
    {
-    "t": "Counter-Strike: magic vs Young TigeRES (BO3) - ESL Challenger League E",
+    "t": "Counter-Strike: fnatic vs VELQOR (BO3) - ESL Challenger League Europe ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: WRAITH PCIFIC vs XMETA (BO3) - ESL Challenger League E",
     "closed": false
    }
   ],
   "search:PGL": [
    {
     "t": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Pla",
-    "closed": false
+    "closed": true
    },
    {
     "t": "PGL Major Singapore 2026: Most AWP Kills",
@@ -648,7 +648,7 @@
   "search:DreamLeague": [
    {
     "t": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
@@ -825,7 +825,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: DNK vs MASQ (BO3) - CCT Europe Contenders #12 Playoffs",
+    "t": "Counter-Strike: Nuclear TigeRES vs Envy (BO3) - CCT Europe Playoffs",
     "closed": false
    },
    {
@@ -833,11 +833,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: BoysBand vs Young27 (BO3) - CCT Europe Contenders #12 ",
+    "t": "Counter-Strike: DNK vs MASQ (BO3) - CCT Europe Contenders #12 Playoffs",
     "closed": false
    },
    {
-    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
+    "t": "Counter-Strike: BoysBand vs Young27 (BO3) - CCT Europe Contenders #12 ",
     "closed": false
    }
   ],
@@ -1001,15 +1001,15 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: fnatic vs VELQOR (BO3) - ESL Challenger League Europe ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: BASEMENT BOYS vs MOUZ NXT (BO3) - ESL Challenger Leagu",
     "closed": false
    },
    {
-    "t": "Counter-Strike: magic vs Young TigeRES (BO3) - ESL Challenger League E",
+    "t": "Counter-Strike: fnatic vs VELQOR (BO3) - ESL Challenger League Europe ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: WRAITH PCIFIC vs XMETA (BO3) - ESL Challenger League E",
     "closed": false
    }
   ],
@@ -1104,7 +1104,7 @@
   "search:FURIA": [
    {
     "t": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Pla",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Will FURIA Make a Roster Change by December 31?",
@@ -1126,7 +1126,7 @@
   "search:Natus Vincere": [
    {
     "t": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Pla",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Will Natus Vincere Make a Roster Change by December 31?",
@@ -1187,10 +1187,6 @@
   ],
   "search:Liquid": [
    {
-    "t": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
     "closed": false
    },
@@ -1204,6 +1200,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
+    "closed": false
+   },
+   {
+    "t": "LoL Offseason: Diable Next Team",
     "closed": false
    }
   ]
@@ -1558,9 +1558,9 @@
    ]
   }
  ],
- "events": 503,
- "markets": 1837,
- "markets_dropped_by_volume_floor": 3526,
+ "events": 501,
+ "markets": 1828,
+ "markets_dropped_by_volume_floor": 3527,
  "day_file": "data/2026/12/2026-12-13T17.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
