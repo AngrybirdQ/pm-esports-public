@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T00:02:04Z",
+ "ts": "2026-12-13T00:21:16Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Synapse vs PuckChamp (BO3) - EPL Masters Play-In Group A",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
     "closed": false
    },
@@ -428,6 +424,10 @@
    },
    {
     "t": "Dota 2: MODUS vs PuckChamp (BO3) - EPL Masters Play-In Group A",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Legends Gaming vs V (BO3) - Esports Pro Circuit  Playoffs",
     "closed": false
    },
    {
@@ -811,11 +811,11 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: Nuclear TigeRES vs ex-RUSTEC (BO3) - CCT Europe Playof",
+    "t": "Counter-Strike: Envy vs Infinite (BO3) - CCT Europe Playoffs",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Envy vs Infinite (BO3) - CCT Europe Playoffs",
+    "t": "Counter-Strike: Nuclear TigeRES vs ex-RUSTEC (BO3) - CCT Europe Playof",
     "closed": false
    },
    {
@@ -1527,10 +1527,10 @@
    ]
   }
  ],
- "events": 509,
- "markets": 1884,
- "markets_dropped_by_volume_floor": 3669,
+ "events": 508,
+ "markets": 1887,
+ "markets_dropped_by_volume_floor": 3666,
  "day_file": "data/2026/12/2026-12-13T00.jsonl",
- "retention_removed_files": 240,
+ "retention_removed_files": 122,
  "status": "ok"
 }
