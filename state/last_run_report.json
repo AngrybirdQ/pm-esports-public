@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T20:06:50Z",
+ "ts": "2026-12-13T20:26:47Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 23,
+   "events_returned": 22,
    "err": null
   },
   {
@@ -452,7 +452,7 @@
    },
    {
     "t": "Counter-Strike: Envy vs Infinite (BO3) - CCT Europe Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Nuclear TigeRES vs Envy (BO3) - CCT Europe Playoffs",
@@ -571,6 +571,10 @@
   ],
   "search:ESL Challenger": [
    {
+    "t": "Counter-Strike: WBT Academy vs Spectre Esports (BO3) - ESL Challenger ",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: Metizport vs Fire Flux Esports (BO3) - ESL Challenger ",
     "closed": false
    },
@@ -579,15 +583,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: WBT Academy vs Spectre Esports (BO3) - ESL Challenger ",
+    "t": "Counter-Strike: fnatic vs VELQOR (BO3) - ESL Challenger League Europe ",
     "closed": false
    },
    {
     "t": "Counter-Strike: WRAITH PCIFIC vs XMETA (BO3) - ESL Challenger League E",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: fnatic vs VELQOR (BO3) - ESL Challenger League Europe ",
     "closed": false
    }
   ],
@@ -731,8 +731,8 @@
     "closed": false
    },
    {
-    "t": "Women's T20 World Cup Qualifier: Papua New Guinea Women vs Bangladesh ",
-    "closed": true
+    "t": "ICC Cricket World Cup Qualifiers Playoff: Uganda vs Italy",
+    "closed": false
    }
   ],
   "search:European Pro League": [
@@ -817,10 +817,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: Envy vs Infinite (BO3) - CCT Europe Playoffs",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Nuclear TigeRES vs Envy (BO3) - CCT Europe Playoffs",
     "closed": false
    },
@@ -834,6 +830,10 @@
    },
    {
     "t": "Counter-Strike: BoysBand vs Young27 (BO3) - CCT Europe Contenders #12 ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Rise Esports vs TravaMonaco (BO3) - CCT Europe Contend",
     "closed": false
    }
   ],
@@ -985,6 +985,10 @@
   ],
   "search:ESL Pro League": [
    {
+    "t": "Counter-Strike: WBT Academy vs Spectre Esports (BO3) - ESL Challenger ",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: Metizport vs Fire Flux Esports (BO3) - ESL Challenger ",
     "closed": false
    },
@@ -993,15 +997,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: WBT Academy vs Spectre Esports (BO3) - ESL Challenger ",
+    "t": "Counter-Strike: fnatic vs VELQOR (BO3) - ESL Challenger League Europe ",
     "closed": false
    },
    {
     "t": "Counter-Strike: WRAITH PCIFIC vs XMETA (BO3) - ESL Challenger League E",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: fnatic vs VELQOR (BO3) - ESL Challenger League Europe ",
     "closed": false
    }
   ],
@@ -1550,9 +1550,9 @@
    ]
   }
  ],
- "events": 504,
- "markets": 1860,
- "markets_dropped_by_volume_floor": 3397,
+ "events": 502,
+ "markets": 1849,
+ "markets_dropped_by_volume_floor": 3379,
  "day_file": "data/2026/12/2026-12-13T20.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
