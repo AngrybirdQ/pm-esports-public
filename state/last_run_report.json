@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T09:16:40Z",
+ "ts": "2026-12-13T09:36:47Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 33,
+   "events_returned": 32,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 25,
    "err": null
   },
   {
@@ -427,11 +427,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: MODUS vs PuckChamp (BO3) - EPL Masters Play-In Group A",
+    "t": "Dota 2: InterActive Philippines vs Inner Circle (BO3) - EPL Masters Pl",
     "closed": false
    },
    {
-    "t": "Dota 2: InterActive Philippines vs Inner Circle (BO3) - EPL Masters Pl",
+    "t": "Dota 2: MODUS vs PuckChamp (BO3) - EPL Masters Play-In Group A",
     "closed": false
    }
   ],
@@ -481,10 +481,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Sentinels vs G2 Esports (BO3) - Red Bull Home Ground Playoff",
-    "closed": true
-   },
-   {
     "t": "Valorant: Xipto Esports vs Sharper Esport (BO5) - VCT Pacific Kickoff:",
     "closed": false
    },
@@ -498,6 +494,10 @@
    },
    {
     "t": "Valorant: SEC vs Young Gaming (BO3) - China National Tournament Split ",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Team International vs Glacial Guardians (BO3) - Spike Series",
     "closed": false
    }
   ],
@@ -709,15 +709,15 @@
   ],
   "search:Esports World Cup": [
    {
-    "t": "Country To Be Removed as Host of 2030 World Cup?",
-    "closed": false
-   },
-   {
     "t": "World Cup 2030: Location of Final",
     "closed": false
    },
    {
     "t": "Will FIFA Sell Equity in the World Cup in 2026?",
+    "closed": false
+   },
+   {
+    "t": "Country To Be Removed as Host of 2030 World Cup?",
     "closed": false
    },
    {
@@ -789,11 +789,11 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: ex-Copenhagen Wolves vs BALU TEAM (BO3) - United21 Gro",
+    "t": "Counter-Strike: VOIT vs WIMOK (BO3) - United21 Group C",
     "closed": false
    },
    {
-    "t": "Counter-Strike: VOIT vs WIMOK (BO3) - United21 Group C",
+    "t": "Counter-Strike: ex-Copenhagen Wolves vs BALU TEAM (BO3) - United21 Gro",
     "closed": false
    },
    {
@@ -1213,6 +1213,7 @@
  "winning_sources": [
   "search:BLAST",
   "search:CCT Europe",
+  "search:CCT South America",
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
@@ -1527,9 +1528,9 @@
    ]
   }
  ],
- "events": 505,
- "markets": 1887,
- "markets_dropped_by_volume_floor": 3652,
+ "events": 515,
+ "markets": 1922,
+ "markets_dropped_by_volume_floor": 3650,
  "day_file": "data/2026/12/2026-12-13T09.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
