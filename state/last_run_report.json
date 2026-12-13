@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T17:56:49Z",
+ "ts": "2026-12-13T18:16:43Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 35,
+   "events_returned": 34,
    "err": null
   },
   {
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 31,
+   "events_returned": 32,
    "err": null
   },
   {
@@ -153,7 +153,7 @@
   {
    "url": "search:PGL",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 3,
    "err": null
   },
   {
@@ -279,7 +279,7 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 2,
+   "events_returned": 1,
    "err": null
   },
   {
@@ -327,13 +327,13 @@
   {
    "url": "search:FURIA",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -421,10 +421,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
     "closed": false
    },
@@ -434,6 +430,10 @@
    },
    {
     "t": "Dota 2: Legends Gaming vs V (BO3) - Esports Pro Circuit  Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Zero Tenacity vs Red John (BO3) - Esports Pro Circuit  Playoff",
     "closed": false
    },
    {
@@ -451,15 +451,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Pla",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Envy vs Infinite (BO3) - CCT Europe Playoffs",
     "closed": false
    },
    {
     "t": "Counter-Strike: ZOTIX vs OLDBOYS- (BO3) - ESEA Advanced Europe Playoff",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: regain vs Marsborne (BO5) - CROSSFIRE Playoffs",
     "closed": false
    }
   ],
@@ -593,10 +593,6 @@
   ],
   "search:PGL": [
    {
-    "t": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Pla",
-    "closed": true
-   },
-   {
     "t": "PGL Major Singapore 2026: Most AWP Kills",
     "closed": false
    },
@@ -610,6 +606,10 @@
    },
    {
     "t": "PGL Major Singapore 2026: Total HE Grenade Kills",
+    "closed": false
+   },
+   {
+    "t": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
     "closed": false
    }
   ],
@@ -646,10 +646,6 @@
    }
   ],
   "search:DreamLeague": [
-   {
-    "t": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
-    "closed": true
-   },
    {
     "t": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
     "closed": false
@@ -955,11 +951,7 @@
   ],
   "search:VCT Americas": [
    {
-    "t": "Will Inspire's team qualify for VCT Kickoff 2027?",
-    "closed": false
-   },
-   {
-    "t": "Valorant: FREE RR vs Salamander (BO3) - VCT Pacific Kickoff: Thailand ",
+    "t": "Valorant: 9z Team vs Leones (BO5) - VCT Americas Kickoff - LATAM Final",
     "closed": false
    }
   ],
@@ -1093,19 +1085,15 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
+    "t": "Bowling Green Falcons vs. Notre Dame Fighting Irish (W)",
     "closed": false
    },
    {
-    "t": "Pro Football: Falcons 2026 Win Total",
+    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    }
   ],
   "search:FURIA": [
-   {
-    "t": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Pla",
-    "closed": true
-   },
    {
     "t": "Will FURIA Make a Roster Change by December 31?",
     "closed": false
@@ -1115,19 +1103,19 @@
     "closed": false
    },
    {
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "closed": false
+   },
+   {
     "t": "VALORANT Offseason: Demon1 Next Team",
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "VALORANT Offseason: Skuba Next Team",
     "closed": false
    }
   ],
   "search:Natus Vincere": [
-   {
-    "t": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Pla",
-    "closed": true
-   },
    {
     "t": "Will Natus Vincere Make a Roster Change by December 31?",
     "closed": false
@@ -1142,6 +1130,10 @@
    },
    {
     "t": "LoL Offseason: Diable Next Team",
+    "closed": false
+   },
+   {
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ],
@@ -1558,10 +1550,10 @@
    ]
   }
  ],
- "events": 501,
- "markets": 1828,
- "markets_dropped_by_volume_floor": 3527,
- "day_file": "data/2026/12/2026-12-13T17.jsonl",
+ "events": 502,
+ "markets": 1847,
+ "markets_dropped_by_volume_floor": 3525,
+ "day_file": "data/2026/12/2026-12-13T18.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
