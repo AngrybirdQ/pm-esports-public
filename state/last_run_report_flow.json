@@ -1,16 +1,16 @@
 {
- "ts": "2026-12-13T13:42:07Z",
+ "ts": "2026-12-13T14:02:12Z",
  "sources": [],
  "errors": [
-  "API-DEPRECATED 44 urls: 410 https://clob.polymarket.com/prices-history?market=628411229776628985600343425105281403606571387993651069505433"
+  "API-DEPRECATED 42 urls: 410 https://clob.polymarket.com/prices-history?market=628411229776628985600343425105281403606571387993651069505433"
  ],
  "stage": "flow",
- "markets": 1910,
- "trades_markets_queried": 240,
- "trades_watchlist_markets": 202,
- "trades_collected": 2524,
- "anomalies_detected": 67,
- "anomalies_new": 67,
+ "markets": 1922,
+ "trades_markets_queried": 228,
+ "trades_watchlist_markets": 169,
+ "trades_collected": 2346,
+ "anomalies_detected": 79,
+ "anomalies_new": 79,
  "history_debug": [
   {
    "cid": "0x0163ab0b",
@@ -48,20 +48,18 @@
    "variant": "none"
   },
   {
-   "cid": "0x01b58f94",
+   "cid": "0x011f55dc",
    "pts": 0,
    "variant": "none"
   }
  ],
  "history_conditions_new": 0,
  "books_errors": [
-  "8509462444: HTTP 404 (api deprecated)",
-  "8509462444: HTTP 404 (api deprecated)",
-  "5413982006: HTTP 404 (api deprecated)",
-  "5413982006: HTTP 404 (api deprecated)"
+  "8295118694: HTTP 404 (api deprecated)",
+  "8295118694: HTTP 404 (api deprecated)"
  ],
- "books_markets": 221,
- "books_rows": 314,
+ "books_markets": 211,
+ "books_rows": 292,
  "status": "ok",
  "api_deprecated": [
   "410 https://clob.polymarket.com/prices-history?market=628411229776628985600343425105281403606571387993651069505433",
@@ -71,6 +69,6 @@
   "410 https://clob.polymarket.com/prices-history?market=590730057439317019354236401176470290468466038544985403241130",
   "410 https://clob.polymarket.com/prices-history?market=668169081807449620347429216341921654046875877982300265405883",
   "410 https://clob.polymarket.com/prices-history?market=813650485925400403126630958115601608155551217082185445912226",
-  "410 https://clob.polymarket.com/prices-history?market=773103113612351851179854862169658848778907535524006519142250"
+  "410 https://clob.polymarket.com/prices-history?market=507677703013041373009855777907886900877259412015229038228895"
  ]
 }
