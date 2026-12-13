@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-12T23:41:54Z",
+ "ts": "2026-12-13T00:02:04Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 37,
+   "events_returned": 36,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 3,
    "err": null
   },
   {
@@ -415,10 +415,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: DO KONCA vs 1win (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Synapse vs PuckChamp (BO3) - EPL Masters Play-In Group A",
     "closed": false
    },
@@ -432,6 +428,10 @@
    },
    {
     "t": "Dota 2: MODUS vs PuckChamp (BO3) - EPL Masters Play-In Group A",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Team Synapse vs Legends Gaming (BO3) - EPL Masters Play-In Gro",
     "closed": false
    }
   ],
@@ -489,15 +489,15 @@
     "closed": false
    },
    {
+    "t": "Valorant: Fnatic vs LOUD (BO3) - Red Bull Home Ground Playoffs",
+    "closed": false
+   },
+   {
     "t": "Valorant: Xipto Esports vs Sharper Esport (BO5) - VCT Pacific Kickoff:",
     "closed": false
    },
    {
     "t": "Valorant: CGN Esports vs Gesichtenhausen (BO5) - Spike Series Converge",
-    "closed": false
-   },
-   {
-    "t": "Valorant: SEC vs Young Gaming (BO3) - China National Tournament Split ",
     "closed": false
    }
   ],
@@ -640,10 +640,6 @@
    }
   ],
   "search:DreamLeague": [
-   {
-    "t": "Dota 2: DO KONCA vs 1win (BO3) - DreamLeague Playoffs",
-    "closed": false
-   },
    {
     "t": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
     "closed": false
@@ -819,6 +815,10 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: Envy vs Infinite (BO3) - CCT Europe Playoffs",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    },
@@ -828,10 +828,6 @@
    },
    {
     "t": "Counter-Strike: Clair Obscur vs Julie&cie (BO3) - CCT Europe Closed Qu",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: 8Sins vs playersclub (BO3) - CCT Europe Challengers Se",
     "closed": false
    }
   ],
@@ -1531,10 +1527,10 @@
    ]
   }
  ],
- "events": 510,
- "markets": 1885,
- "markets_dropped_by_volume_floor": 3672,
- "day_file": "data/2026/12/2026-12-12T23.jsonl",
- "retention_removed_files": 118,
+ "events": 509,
+ "markets": 1884,
+ "markets_dropped_by_volume_floor": 3669,
+ "day_file": "data/2026/12/2026-12-13T00.jsonl",
+ "retention_removed_files": 240,
  "status": "ok"
 }
