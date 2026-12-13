@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T23:26:55Z",
+ "ts": "2026-12-13T23:46:43Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 37,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 32,
+   "events_returned": 31,
    "err": null
   },
   {
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 35,
+   "events_returned": 34,
    "err": null
   },
   {
@@ -426,7 +426,7 @@
    },
    {
     "t": "Dota 2: Kalmychata vs V (BO3) - EPL Masters Play-In Group B",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Level UP vs 4Pirates (BO3) - CIS Battle Group Stage",
@@ -491,10 +491,6 @@
     "closed": false
    },
    {
-    "t": "Valorant: CGN Esports vs Gesichtenhausen (BO5) - Spike Series Converge",
-    "closed": false
-   },
-   {
     "t": "Will d4v41 retire from professional VALORANT in 2026?",
     "closed": false
    },
@@ -504,6 +500,10 @@
    },
    {
     "t": "Valorant: SEC vs Young Gaming (BO3) - China National Tournament Split ",
+    "closed": false
+   },
+   {
+    "t": "Will Boaster Retire from Professional VALORANT in 2026?",
     "closed": false
    }
   ],
@@ -601,11 +601,11 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Total HE Grenade Kills",
+    "t": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
+    "t": "PGL Major Singapore 2026: Total HE Grenade Kills",
     "closed": false
    },
    {
@@ -1550,9 +1550,9 @@
    ]
   }
  ],
- "events": 507,
- "markets": 1822,
- "markets_dropped_by_volume_floor": 3287,
+ "events": 505,
+ "markets": 1802,
+ "markets_dropped_by_volume_floor": 3305,
  "day_file": "data/2026/12/2026-12-13T23.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
