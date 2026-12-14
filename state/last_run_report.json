@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T20:52:11Z",
+ "ts": "2026-12-14T21:12:07Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -456,7 +456,7 @@
    },
    {
     "t": "Counter-Strike: Team Nemesis vs Sökerorg (BO3) - ESL Challenger League",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: fnatic vs WRAITH PCIFIC (BO3) - ESL Challenger League ",
@@ -495,11 +495,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: Team International vs Glacial Guardians (BO3) - Spike Series",
+    "t": "Valorant: SEC vs Young Gaming (BO3) - China National Tournament Split ",
     "closed": false
    },
    {
-    "t": "Valorant: SEC vs Young Gaming (BO3) - China National Tournament Split ",
+    "t": "Valorant: Team International vs Glacial Guardians (BO3) - Spike Series",
     "closed": false
    },
    {
@@ -567,15 +567,7 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: Team Nemesis vs Sökerorg (BO3) - ESL Challenger League",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: fnatic vs WRAITH PCIFIC (BO3) - ESL Challenger League ",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: BASEMENT BOYS vs Metizport (BO3) - ESL Challenger Leag",
     "closed": false
    },
    {
@@ -583,17 +575,25 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: BASEMENT BOYS vs Metizport (BO3) - ESL Challenger Leag",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: Inner Circle Academy vs Team Nemesis (BO3) - ESL Chall",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Ground Zero vs ex-Alter Ego (BO3) - ESL Challenger Lea",
     "closed": false
    }
   ],
   "search:PGL": [
    {
-    "t": "PGL Major Singapore 2026: Most AWP Kills",
+    "t": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
+    "t": "PGL Major Singapore 2026: Most AWP Kills",
     "closed": false
    },
    {
@@ -969,15 +969,7 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: Team Nemesis vs Sökerorg (BO3) - ESL Challenger League",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: fnatic vs WRAITH PCIFIC (BO3) - ESL Challenger League ",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: BASEMENT BOYS vs Metizport (BO3) - ESL Challenger Leag",
     "closed": false
    },
    {
@@ -985,7 +977,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: BASEMENT BOYS vs Metizport (BO3) - ESL Challenger Leag",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: Inner Circle Academy vs Team Nemesis (BO3) - ESL Chall",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Ground Zero vs ex-Alter Ego (BO3) - ESL Challenger Lea",
     "closed": false
    }
   ],
@@ -1531,10 +1531,10 @@
    ]
   }
  ],
- "events": 490,
- "markets": 1670,
- "markets_dropped_by_volume_floor": 2933,
- "day_file": "data/2026/12/2026-12-14T20.jsonl",
+ "events": 489,
+ "markets": 1665,
+ "markets_dropped_by_volume_floor": 2935,
+ "day_file": "data/2026/12/2026-12-14T21.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
