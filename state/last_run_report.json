@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T14:21:51Z",
+ "ts": "2026-12-14T14:41:27Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -421,10 +421,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Synapse vs 4Pirates (BO3) - CIS Battle Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Level UP vs 4Pirates (BO3) - CIS Battle Group Stage",
     "closed": false
    },
@@ -438,6 +434,10 @@
    },
    {
     "t": "Dota 2: 4ikibamboni vs old blood (BO3) - Esports Pro Circuit  Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Spirit Academy vs MODUS (BO3) - CIS Battle Group Stage",
     "closed": false
    }
   ],
@@ -575,11 +575,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: fnatic vs VELQOR (BO3) - ESL Challenger League Europe ",
+    "t": "Counter-Strike: BASEMENT BOYS vs MOUZ NXT (BO3) - ESL Challenger Leagu",
     "closed": false
    },
    {
-    "t": "Counter-Strike: BASEMENT BOYS vs MOUZ NXT (BO3) - ESL Challenger Leagu",
+    "t": "Counter-Strike: fnatic vs VELQOR (BO3) - ESL Challenger League Europe ",
     "closed": false
    },
    {
@@ -601,11 +601,11 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
+    "t": "PGL Major Singapore 2026: Total Knife Kills",
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Total Knife Kills",
+    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
     "closed": false
    },
    {
@@ -803,13 +803,17 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: MASQ vs Oldboys (BO3) - United21 Group A",
-    "closed": true
+    "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
+    "closed": false
    }
   ],
   "search:CCT Europe": [
    {
     "t": "Counter-Strike: Rise Esports vs TravaMonaco (BO3) - CCT Europe Contend",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: yngods vs 1wing Lab (BO3) - CCT Europe Contenders #12 ",
     "closed": false
    },
    {
@@ -822,10 +826,6 @@
    },
    {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Favbet vs Oxuji Esports (BO3) - CCT Europe Series 1 Gr",
     "closed": false
    }
   ],
@@ -981,7 +981,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: fnatic vs VELQOR (BO3) - ESL Challenger League Europe ",
+    "t": "Counter-Strike: WRAITH PCIFIC vs XMETA (BO3) - ESL Challenger League E",
     "closed": false
    },
    {
@@ -989,7 +989,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: WRAITH PCIFIC vs XMETA (BO3) - ESL Challenger League E",
+    "t": "Counter-Strike: fnatic vs VELQOR (BO3) - ESL Challenger League Europe ",
     "closed": false
    },
    {
@@ -1015,7 +1015,7 @@
     "closed": false
    },
    {
-    "t": "LEC Winter 2027: Winner",
+    "t": "Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore",
     "closed": false
    }
   ],
@@ -1037,7 +1037,7 @@
     "closed": false
    },
    {
-    "t": "CS2 Offseason: m0NESY Next Team",
+    "t": "Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore",
     "closed": false
    }
   ],
@@ -1103,7 +1103,7 @@
     "closed": false
    },
    {
-    "t": "VALORANT Offseason: Demon1 Next Team",
+    "t": "Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore",
     "closed": false
    }
   ],
@@ -1121,11 +1121,11 @@
     "closed": false
    },
    {
-    "t": "LEC Winter 2027: Winner",
+    "t": "Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore",
     "closed": false
    },
    {
-    "t": "LoL Offseason: Diable Next Team",
+    "t": "LEC Winter 2027: Winner",
     "closed": false
    }
   ],
@@ -1183,11 +1183,11 @@
     "closed": false
    },
    {
-    "t": "LoL Offseason: Diable Next Team",
+    "t": "Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore",
     "closed": false
    },
    {
-    "t": "LCS 2027 Season Winner",
+    "t": "LoL Offseason: Diable Next Team",
     "closed": false
    }
   ]
@@ -1543,8 +1543,8 @@
    ]
   }
  ],
- "events": 493,
- "markets": 1721,
+ "events": 494,
+ "markets": 1730,
  "markets_dropped_by_volume_floor": 3211,
  "day_file": "data/2026/12/2026-12-14T14.jsonl",
  "retention_removed_files": 122,
