@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T01:21:28Z",
+ "ts": "2026-12-14T01:36:23Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 37,
+   "events_returned": 36,
    "err": null
   },
   {
@@ -171,7 +171,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 3,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -421,10 +421,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Level UP vs 4Pirates (BO3) - CIS Battle Group Stage",
     "closed": false
    },
@@ -439,6 +435,10 @@
    {
     "t": "Dota 2: Team Synapse vs 4Pirates (BO3) - CIS Battle Group Stage",
     "closed": false
+   },
+   {
+    "t": "Dota 2: PuckChamp vs Legends Gaming (BO3) - EPL Masters Play-In Group ",
+    "closed": false
    }
   ],
   "search:Counter-Strike": [
@@ -451,15 +451,15 @@
     "closed": true
    },
    {
+    "t": "Counter-Strike: regain vs Marsborne (BO5) - CROSSFIRE Playoffs",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: ZOTIX vs OLDBOYS- (BO3) - ESEA Advanced Europe Playoff",
     "closed": false
    },
    {
     "t": "Counter-Strike: BoysBand vs Young27 (BO3) - CCT Europe Contenders #12 ",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: regain vs Marsborne (BO5) - CROSSFIRE Playoffs",
     "closed": false
    }
   ],
@@ -579,15 +579,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: WRAITH PCIFIC vs XMETA (BO3) - ESL Challenger League E",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: fnatic vs VELQOR (BO3) - ESL Challenger League Europe ",
     "closed": false
    },
    {
     "t": "Counter-Strike: WBT Academy vs Spectre Esports (BO3) - ESL Challenger ",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: WRAITH PCIFIC vs XMETA (BO3) - ESL Challenger League E",
     "closed": false
    }
   ],
@@ -646,10 +646,6 @@
    }
   ],
   "search:DreamLeague": [
-   {
-    "t": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
-    "closed": false
-   },
    {
     "t": "DreamLeague Season 30: Winner",
     "closed": false
@@ -993,15 +989,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: WRAITH PCIFIC vs XMETA (BO3) - ESL Challenger League E",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: fnatic vs VELQOR (BO3) - ESL Challenger League Europe ",
     "closed": false
    },
    {
     "t": "Counter-Strike: WBT Academy vs Spectre Esports (BO3) - ESL Challenger ",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: WRAITH PCIFIC vs XMETA (BO3) - ESL Challenger League E",
     "closed": false
    }
   ],
@@ -1179,10 +1175,6 @@
   ],
   "search:Liquid": [
    {
-    "t": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Liquid vs. Team Tidebound",
     "closed": true
    },
@@ -1196,6 +1188,10 @@
    },
    {
     "t": "LoL Offseason: Diable Next Team",
+    "closed": false
+   },
+   {
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ]
@@ -1551,9 +1547,9 @@
    ]
   }
  ],
- "events": 506,
- "markets": 1777,
- "markets_dropped_by_volume_floor": 3307,
+ "events": 505,
+ "markets": 1781,
+ "markets_dropped_by_volume_floor": 3284,
  "day_file": "data/2026/12/2026-12-14T01.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
