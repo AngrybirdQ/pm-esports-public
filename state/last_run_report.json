@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T15:01:24Z",
+ "ts": "2026-12-14T15:16:59Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 38,
+   "events_returned": 37,
    "err": null
   },
   {
@@ -421,15 +421,11 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Level UP vs 4Pirates (BO3) - CIS Battle Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: PuckChamp vs Legends Gaming (BO3) - EPL Masters Play-In Group ",
     "closed": false
    },
    {
-    "t": "Dota 2: InterActive Philippines vs Red John (BO3) - EPL Masters Play-I",
+    "t": "Dota 2: Level UP vs 4Pirates (BO3) - CIS Battle Group Stage",
     "closed": false
    },
    {
@@ -438,6 +434,10 @@
    },
    {
     "t": "Dota 2: 4ikibamboni vs old blood (BO3) - Esports Pro Circuit  Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Spirit Academy vs MODUS (BO3) - EPL Masters Play-In Group A",
     "closed": false
    }
   ],
@@ -521,11 +521,11 @@
     "closed": false
    },
    {
-    "t": "NBA: 2027 Eastern Conference Champion",
+    "t": "NBA: Team to Make Playoffs",
     "closed": false
    },
    {
-    "t": "NBA: Team to Make Playoffs",
+    "t": "NBA: 2026-27 Most Improved Player",
     "closed": false
    }
   ],
@@ -593,11 +593,11 @@
   ],
   "search:PGL": [
    {
-    "t": "PGL Major Singapore 2026: Most AWP Kills",
+    "t": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
+    "t": "PGL Major Singapore 2026: Most AWP Kills",
     "closed": false
    },
    {
@@ -615,15 +615,15 @@
   ],
   "search:Worlds 2026": [
    {
+    "t": "Bin Worlds 2026 Skin Champion",
+    "closed": false
+   },
+   {
     "t": "Xun Worlds 2026 Skin Champion",
     "closed": false
    },
    {
     "t": "Viper Worlds 2026 Skin Champion",
-    "closed": false
-   },
-   {
-    "t": "Bin Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -661,15 +661,15 @@
     "closed": false
    },
    {
+    "t": "Worlds 2027: Winning Region",
+    "closed": false
+   },
+   {
     "t": "MSI 2027: Winning Region",
     "closed": false
    },
    {
     "t": "First Stand 2027: Winning Region",
-    "closed": false
-   },
-   {
-    "t": "Worlds 2027: Winning Region",
     "closed": false
    }
   ],
@@ -687,11 +687,11 @@
     "closed": false
    },
    {
-    "t": "MSI 2027: Winning Region",
+    "t": "Worlds 2027: Winning Region",
     "closed": false
    },
    {
-    "t": "First Stand 2027: Winning Region",
+    "t": "MSI 2027: Winning Region",
     "closed": false
    }
   ],
@@ -787,10 +787,6 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: The Chosen Few vs THE GRIT (BO3) - United21 Group D",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Esport Academy Copenhagen vs NEXT (BO3) - United21 Gro",
     "closed": false
    },
@@ -804,6 +800,10 @@
    },
    {
     "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Young Ninjas vs Fire Flux Esports (BO3) - United21 Pla",
     "closed": false
    }
   ],
@@ -1543,8 +1543,8 @@
    ]
   }
  ],
- "events": 494,
- "markets": 1732,
+ "events": 492,
+ "markets": 1724,
  "markets_dropped_by_volume_floor": 3213,
  "day_file": "data/2026/12/2026-12-14T15.jsonl",
  "retention_removed_files": 122,
