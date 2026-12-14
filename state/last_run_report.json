@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T18:12:38Z",
+ "ts": "2026-12-14T18:31:32Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 18,
    "err": null
   },
   {
@@ -279,7 +279,7 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 18,
    "err": null
   },
   {
@@ -525,7 +525,7 @@
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 Rookie of the Year",
+    "t": "NBA: 2026-27 Most Improved Player",
     "closed": false
    }
   ],
@@ -597,11 +597,11 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Total Knife Kills",
+    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Team to record 3+ aces?",
+    "t": "PGL Major Singapore 2026: Total Knife Kills",
     "closed": false
    },
    {
@@ -671,11 +671,11 @@
   ],
   "search:LPL": [
    {
-    "t": "LPL 2027 Season Winner",
+    "t": "LPL 2027 Split 1: Winner",
     "closed": false
    },
    {
-    "t": "LPL 2027 Split 1: Winner",
+    "t": "LPL 2027 Season Winner",
     "closed": false
    },
    {
@@ -932,6 +932,10 @@
   "search:VCT Americas": [
    {
     "t": "Valorant: 9z Team vs Leones (BO5) - VCT Americas Kickoff - LATAM Final",
+    "closed": false
+   },
+   {
+    "t": "Valorant: YFP Gaming vs Elevate (BO3) - VCT Americas Kickoff: Last Cha",
     "closed": false
    }
   ],
@@ -1531,8 +1535,8 @@
    ]
   }
  ],
- "events": 492,
- "markets": 1694,
+ "events": 493,
+ "markets": 1700,
  "markets_dropped_by_volume_floor": 2938,
  "day_file": "data/2026/12/2026-12-14T18.jsonl",
  "retention_removed_files": 122,
