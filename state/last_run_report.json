@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T21:31:45Z",
+ "ts": "2026-12-14T21:52:11Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 35,
+   "events_returned": 34,
    "err": null
   },
   {
@@ -421,10 +421,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Red John vs Team Synapse (BO3) - Esports Pro Circuit  Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: 7Hope eSports vs Level UP (BO3) - CIS Battle Group Stage",
     "closed": false
    },
@@ -438,6 +434,10 @@
    },
    {
     "t": "Dota 2: V vs Inner Circle (BO3) - EPL Masters Play-In Group B",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: MODUS vs Level UP (BO3) - CIS Battle Group Stage",
     "closed": false
    }
   ],
@@ -517,15 +517,15 @@
     "closed": false
    },
    {
-    "t": "NBA: Team to Make Playoffs",
-    "closed": false
-   },
-   {
     "t": "NBA: 2027 Western Conference Champion",
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 Most Improved Player",
+    "t": "NBA: Team to Make Playoffs",
+    "closed": false
+   },
+   {
+    "t": "NBA: 2026-27 Rookie of the Year",
     "closed": false
    }
   ],
@@ -611,15 +611,15 @@
   ],
   "search:Worlds 2026": [
    {
+    "t": "Viper Worlds 2026 Skin Champion",
+    "closed": false
+   },
+   {
     "t": "Xun Worlds 2026 Skin Champion",
     "closed": false
    },
    {
     "t": "Bin Worlds 2026 Skin Champion",
-    "closed": false
-   },
-   {
-    "t": "Viper Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -1531,9 +1531,9 @@
    ]
   }
  ],
- "events": 490,
- "markets": 1668,
- "markets_dropped_by_volume_floor": 2933,
+ "events": 488,
+ "markets": 1664,
+ "markets_dropped_by_volume_floor": 2932,
  "day_file": "data/2026/12/2026-12-14T21.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
