@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-15T19:46:34Z",
+ "ts": "2026-12-15T20:07:25Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 40,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -421,10 +421,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Synapse vs Legends Gaming (BO3) - Esports Pro Circuit  Pl",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Spirit Academy vs Level UP (BO3) - CIS Battle Group Stage",
     "closed": false
    },
@@ -434,6 +430,10 @@
    },
    {
     "t": "Dota 2: V vs Inner Circle (BO3) - EPL Masters Play-In Group B",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - Esports Pro Circuit  Pla",
     "closed": false
    },
    {
@@ -455,11 +455,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Spectre Esports vs Young TigeRES (BO3) - ESL Challenge",
+    "t": "Counter-Strike: BBL vs WBT (BO1) - DraculaN Group D",
     "closed": false
    },
    {
-    "t": "Counter-Strike: BBL vs WBT (BO1) - DraculaN Group D",
+    "t": "Counter-Strike: Inner Circle Academy vs Fire Flux Esports (BO3) - ESL ",
     "closed": false
    }
   ],
@@ -579,7 +579,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Spectre Esports vs Young TigeRES (BO3) - ESL Challenge",
+    "t": "Counter-Strike: Inner Circle Academy vs Fire Flux Esports (BO3) - ESL ",
     "closed": false
    },
    {
@@ -587,11 +587,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Inner Circle Academy vs Fire Flux Esports (BO3) - ESL ",
+    "t": "Counter-Strike: BASEMENT BOYS vs Sökerorg (BO3) - ESL Challenger Leagu",
     "closed": false
    },
    {
-    "t": "Counter-Strike: BASEMENT BOYS vs Sökerorg (BO3) - ESL Challenger Leagu",
+    "t": "Counter-Strike: WBT Academy vs XMETA (BO3) - ESL Challenger League Eur",
     "closed": false
    }
   ],
@@ -755,11 +755,11 @@
   ],
   "search:ESEA": [
    {
-    "t": "Counter-Strike: Galaxy Gaming vs JOBMENS (BO3) - ESEA European Finals ",
+    "t": "Counter-Strike: SPARX vs USMA Esports (BO3) - ESEA European Finals Pla",
     "closed": false
    },
    {
-    "t": "Counter-Strike: SPARX vs USMA Esports (BO3) - ESEA European Finals Pla",
+    "t": "Counter-Strike: Galaxy Gaming vs JOBMENS (BO3) - ESEA European Finals ",
     "closed": false
    },
    {
@@ -997,7 +997,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Spectre Esports vs Young TigeRES (BO3) - ESL Challenge",
+    "t": "Counter-Strike: Inner Circle Academy vs Fire Flux Esports (BO3) - ESL ",
     "closed": false
    },
    {
@@ -1005,11 +1005,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Inner Circle Academy vs Fire Flux Esports (BO3) - ESL ",
+    "t": "Counter-Strike: BASEMENT BOYS vs Sökerorg (BO3) - ESL Challenger Leagu",
     "closed": false
    },
    {
-    "t": "Counter-Strike: BASEMENT BOYS vs Sökerorg (BO3) - ESL Challenger Leagu",
+    "t": "Counter-Strike: WBT Academy vs XMETA (BO3) - ESL Challenger League Eur",
     "closed": false
    }
   ],
@@ -1089,15 +1089,15 @@
     "closed": false
    },
    {
+    "t": "St. Thomas (MN) Tommies vs. Bowling Green Falcons (W)",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    },
    {
     "t": "Pro Football: Falcons 2026 Win Total",
-    "closed": false
-   },
-   {
-    "t": "Pro Football: Falcons vs. Buccaneers Season Series Winner",
     "closed": false
    }
   ],
@@ -1556,9 +1556,9 @@
   }
  ],
  "events": 508,
- "markets": 1749,
- "markets_dropped_by_volume_floor": 3207,
- "day_file": "data/2026/12/2026-12-15T19.jsonl",
+ "markets": 1752,
+ "markets_dropped_by_volume_floor": 3206,
+ "day_file": "data/2026/12/2026-12-15T20.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
