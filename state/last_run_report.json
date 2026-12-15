@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-15T13:46:27Z",
+ "ts": "2026-12-15T14:06:25Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 32,
+   "events_returned": 31,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 37,
+   "events_returned": 36,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -339,7 +339,7 @@
   {
    "url": "search:G2",
    "ok": true,
-   "events_returned": 27,
+   "events_returned": 26,
    "err": null
   },
   {
@@ -433,11 +433,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Spirit Academy vs Level UP (BO3) - CIS Battle Group Stage",
+    "t": "Dota 2: casinOK vs Zero Tenacity (BO3) - Esports Pro Circuit  Playoffs",
     "closed": false
    },
    {
-    "t": "Dota 2: casinOK vs Zero Tenacity (BO3) - Esports Pro Circuit  Playoffs",
+    "t": "Dota 2: Spirit Academy vs Level UP (BO3) - CIS Battle Group Stage",
     "closed": false
    }
   ],
@@ -451,15 +451,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: GenOne vs G2 Ares (BO3) - European Pro League Playoffs",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Luminosity vs Monte (BO1) - DraculaN Group H",
     "closed": false
    },
    {
     "t": "Counter-Strike: Ground Zero vs ex-Alter Ego (BO3) - ESL Challenger Lea",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: NEXVOID vs Avengers (BO3) - ESL Challenger League Asia",
     "closed": false
    }
   ],
@@ -733,10 +733,6 @@
   ],
   "search:European Pro League": [
    {
-    "t": "Counter-Strike: GenOne vs G2 Ares (BO3) - European Pro League Playoffs",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Nice Try vs Drama eSports (BO3) - European Pro League ",
     "closed": false
    },
@@ -750,6 +746,10 @@
    },
    {
     "t": "Counter-Strike: Phantom vs Donstu Esports (BO3) - European Pro League ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: XI Esport vs Sangal ALTERS (BO3) - European Pro League",
     "closed": false
    }
   ],
@@ -783,10 +783,6 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: Esport Academy Copenhagen vs Bad Beavers (BO3) - Unite",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: NEXT vs TheChampionGG (BO3) - United21 Group A",
     "closed": false
    },
@@ -800,6 +796,10 @@
    },
    {
     "t": "Counter-Strike: Young Ninjas vs Fire Flux Esports (BO3) - United21 Pla",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Passion Academy vs LPH Gaming (BO3) - United21 Group A",
     "closed": false
    }
   ],
@@ -1139,10 +1139,6 @@
   ],
   "search:G2": [
    {
-    "t": "Counter-Strike: GenOne vs G2 Ares (BO3) - European Pro League Playoffs",
-    "closed": true
-   },
-   {
     "t": "Will G2 Esports Make a Roster Change by December 31?",
     "closed": false
    },
@@ -1156,6 +1152,10 @@
    },
    {
     "t": "Will G2 Caps Get a Hair Transplant in 2026?",
+    "closed": false
+   },
+   {
+    "t": "VALORANT Offseason: Skuba Next Team",
     "closed": false
    }
   ],
@@ -1547,10 +1547,10 @@
    ]
   }
  ],
- "events": 500,
- "markets": 1702,
+ "events": 502,
+ "markets": 1705,
  "markets_dropped_by_volume_floor": 2874,
- "day_file": "data/2026/12/2026-12-15T13.jsonl",
+ "day_file": "data/2026/12/2026-12-15T14.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
