@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-15T00:11:07Z",
+ "ts": "2026-12-15T00:41:10Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -425,11 +425,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Spirit Academy vs MODUS (BO3) - EPL Masters Play-In Group A",
+    "t": "Dota 2: V vs Inner Circle (BO3) - EPL Masters Play-In Group B",
     "closed": false
    },
    {
-    "t": "Dota 2: V vs Inner Circle (BO3) - EPL Masters Play-In Group B",
+    "t": "Dota 2: MODUS vs 4Pirates (BO3) - CIS Battle Group Stage",
     "closed": false
    },
    {
@@ -437,7 +437,7 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Zero Tenacity vs InterActive Philippines (BO3) - EPL Masters P",
+    "t": "Dota 2: Team Synapse vs Legends Gaming (BO3) - Esports Pro Circuit  Pl",
     "closed": false
    }
   ],
@@ -455,11 +455,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: fnatic vs WRAITH PCIFIC (BO3) - ESL Challenger League ",
+    "t": "Counter-Strike: WBT Academy vs magic (BO3) - ESL Challenger League Eur",
     "closed": false
    },
    {
-    "t": "Counter-Strike: WBT Academy vs magic (BO3) - ESL Challenger League Eur",
+    "t": "Counter-Strike: ENCELADE vs jouluposti2005 (BO3) - CCT Europe Contende",
     "closed": false
    }
   ],
@@ -487,11 +487,11 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: 9z Team vs Leones (BO5) - VCT Americas Kickoff - LATAM Final",
+    "t": "Valorant: Eternal Fire vs Boston Nine (BO3) - TESFED Turkish Cup Group",
     "closed": false
    },
    {
-    "t": "Valorant: Eternal Fire vs Boston Nine (BO3) - TESFED Turkish Cup Group",
+    "t": "Valorant: 9z Team vs Leones (BO5) - VCT Americas Kickoff - LATAM Final",
     "closed": false
    },
    {
@@ -567,10 +567,6 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: fnatic vs WRAITH PCIFIC (BO3) - ESL Challenger League ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: WBT Academy vs magic (BO3) - ESL Challenger League Eur",
     "closed": false
    },
@@ -580,6 +576,10 @@
    },
    {
     "t": "Counter-Strike: MARKandLARRY vs TYLOO (BO3) - ESL Challenger League As",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: VELQOR vs XMETA (BO3) - ESL Challenger League Europe F",
     "closed": false
    },
    {
@@ -593,11 +593,11 @@
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
+    "t": "PGL Major Singapore 2026: Total HE Grenade Kills",
     "closed": false
    },
    {
-    "t": "PGL Major Singapore 2026: Total HE Grenade Kills",
+    "t": "PGL Major Singapore 2026: Player to record a 1v5 clutch?",
     "closed": false
    },
    {
@@ -797,16 +797,16 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: yngods vs 1wing Lab (BO3) - CCT Europe Contenders #12 ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: ENCELADE vs jouluposti2005 (BO3) - CCT Europe Contende",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Fortress vs Borealis (BO3) - CCT Europe Contenders #12",
+    "t": "Counter-Strike: yngods vs 1wing Lab (BO3) - CCT Europe Contenders #12 ",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: Fortress vs Borealis (BO3) - CCT Europe Contenders #12",
+    "closed": true
    },
    {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
@@ -969,10 +969,6 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: fnatic vs WRAITH PCIFIC (BO3) - ESL Challenger League ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: WBT Academy vs magic (BO3) - ESL Challenger League Eur",
     "closed": false
    },
@@ -982,6 +978,10 @@
    },
    {
     "t": "Counter-Strike: MARKandLARRY vs TYLOO (BO3) - ESL Challenger League As",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: VELQOR vs XMETA (BO3) - ESL Challenger League Europe F",
     "closed": false
    },
    {
@@ -1531,9 +1531,9 @@
    ]
   }
  ],
- "events": 491,
- "markets": 1694,
- "markets_dropped_by_volume_floor": 2927,
+ "events": 490,
+ "markets": 1685,
+ "markets_dropped_by_volume_floor": 2928,
  "day_file": "data/2026/12/2026-12-15T00.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
