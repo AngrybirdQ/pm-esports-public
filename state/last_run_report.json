@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-15T19:07:09Z",
+ "ts": "2026-12-15T19:26:53Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 42,
+   "events_returned": 41,
    "err": null
   },
   {
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 41,
    "err": null
   },
   {
@@ -429,15 +429,15 @@
     "closed": false
    },
    {
-    "t": "Dota 2: casinOK vs Zero Tenacity (BO3) - Esports Pro Circuit  Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: V vs Inner Circle (BO3) - EPL Masters Play-In Group B",
     "closed": false
    },
    {
     "t": "Dota 2: Red John vs casinOK (BO3) - EPL Masters Play-In Group B",
+    "closed": false
+   },
+   {
+    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
     "closed": false
    }
   ],
@@ -456,11 +456,11 @@
    },
    {
     "t": "Counter-Strike: MOUZ NXT vs Fire Flux Esports (BO3) - ESL Challenger L",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Monte vs Infinite (BO1) - DraculaN Group H",
-    "closed": false
+    "closed": true
    }
   ],
   "search:League of Legends": [
@@ -580,7 +580,7 @@
    },
    {
     "t": "Counter-Strike: MOUZ NXT vs Fire Flux Esports (BO3) - ESL Challenger L",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Spectre Esports vs Young TigeRES (BO3) - ESL Challenge",
@@ -821,7 +821,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Borealis vs BoysBand (BO3) - CCT Europe Contenders #12",
+    "t": "Counter-Strike: ENCELADE vs Y23 (BO3) - CCT Europe Contenders #12 Play",
     "closed": false
    }
   ],
@@ -998,7 +998,7 @@
    },
    {
     "t": "Counter-Strike: MOUZ NXT vs Fire Flux Esports (BO3) - ESL Challenger L",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Spectre Esports vs Young TigeRES (BO3) - ESL Challenge",
@@ -1038,7 +1038,7 @@
   "search:MOUZ": [
    {
     "t": "Counter-Strike: MOUZ NXT vs Fire Flux Esports (BO3) - ESL Challenger L",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Will MOUZ Make a Roster Change by December 31?",
@@ -1555,9 +1555,9 @@
    ]
   }
  ],
- "events": 510,
- "markets": 1766,
- "markets_dropped_by_volume_floor": 3148,
+ "events": 508,
+ "markets": 1762,
+ "markets_dropped_by_volume_floor": 3208,
  "day_file": "data/2026/12/2026-12-15T19.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
