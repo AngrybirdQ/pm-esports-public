@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-15T19:26:53Z",
+ "ts": "2026-12-15T19:46:34Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -309,7 +309,7 @@
   {
    "url": "search:MOUZ",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -422,14 +422,10 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: Team Synapse vs Legends Gaming (BO3) - Esports Pro Circuit  Pl",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Spirit Academy vs Level UP (BO3) - CIS Battle Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: V vs Inner Circle (BO3) - EPL Masters Play-In Group B",
     "closed": false
    },
    {
@@ -437,7 +433,11 @@
     "closed": false
    },
    {
-    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
+    "t": "Dota 2: V vs Inner Circle (BO3) - EPL Masters Play-In Group B",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Belarus vs Argentina (BO1) - IESF World Championship Group B",
     "closed": false
    }
   ],
@@ -455,12 +455,12 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: MOUZ NXT vs Fire Flux Esports (BO3) - ESL Challenger L",
-    "closed": true
+    "t": "Counter-Strike: Spectre Esports vs Young TigeRES (BO3) - ESL Challenge",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: Monte vs Infinite (BO1) - DraculaN Group H",
-    "closed": true
+    "t": "Counter-Strike: BBL vs WBT (BO1) - DraculaN Group D",
+    "closed": false
    }
   ],
   "search:League of Legends": [
@@ -525,7 +525,7 @@
     "closed": false
    },
    {
-    "t": "NBA: Team to Make Playoffs",
+    "t": "NBA: 2027 Eastern Conference Champion",
     "closed": false
    }
   ],
@@ -579,10 +579,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: MOUZ NXT vs Fire Flux Esports (BO3) - ESL Challenger L",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Spectre Esports vs Young TigeRES (BO3) - ESL Challenge",
     "closed": false
    },
@@ -592,6 +588,10 @@
    },
    {
     "t": "Counter-Strike: Inner Circle Academy vs Fire Flux Esports (BO3) - ESL ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: BASEMENT BOYS vs Sökerorg (BO3) - ESL Challenger Leagu",
     "closed": false
    }
   ],
@@ -997,10 +997,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: MOUZ NXT vs Fire Flux Esports (BO3) - ESL Challenger L",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Spectre Esports vs Young TigeRES (BO3) - ESL Challenge",
     "closed": false
    },
@@ -1010,6 +1006,10 @@
    },
    {
     "t": "Counter-Strike: Inner Circle Academy vs Fire Flux Esports (BO3) - ESL ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: BASEMENT BOYS vs Sökerorg (BO3) - ESL Challenger Leagu",
     "closed": false
    }
   ],
@@ -1037,10 +1037,6 @@
   ],
   "search:MOUZ": [
    {
-    "t": "Counter-Strike: MOUZ NXT vs Fire Flux Esports (BO3) - ESL Challenger L",
-    "closed": true
-   },
-   {
     "t": "Will MOUZ Make a Roster Change by December 31?",
     "closed": false
    },
@@ -1054,6 +1050,10 @@
    },
    {
     "t": "HLTV Awards 2026: Team of the Year",
+    "closed": false
+   },
+   {
+    "t": "PGL Bucharest 2027 Winner",
     "closed": false
    }
   ],
@@ -1556,8 +1556,8 @@
   }
  ],
  "events": 508,
- "markets": 1762,
- "markets_dropped_by_volume_floor": 3208,
+ "markets": 1749,
+ "markets_dropped_by_volume_floor": 3207,
  "day_file": "data/2026/12/2026-12-15T19.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
