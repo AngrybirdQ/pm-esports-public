@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T06:56:07Z",
+ "ts": "2026-12-16T07:16:04Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 42,
+   "events_returned": 45,
    "err": null
   },
   {
@@ -469,10 +469,6 @@
     "closed": false
    },
    {
-    "t": "Hall of Legends 2027 Inductee",
-    "closed": false
-   },
-   {
     "t": "LoL: Project Conquerors vs Galions Sharks (BO5) - Nexus League Playoff",
     "closed": false
    },
@@ -483,19 +479,23 @@
    {
     "t": "Will Caedrel Reach Challenger Before the End of the Year?",
     "closed": false
+   },
+   {
+    "t": "LoL: Karmine Corp Blue Stars vs Project Conquerors (BO5) - Nexus Leagu",
+    "closed": false
    }
   ],
   "search:Valorant": [
+   {
+    "t": "Valorant: Eternal Fire vs Boston Nine (BO5) - TESFED Turkish Cup Group",
+    "closed": false
+   },
    {
     "t": "Valorant: Pcific Esports vs Fire Flux Esports (BO5) - TESFED Turkish C",
     "closed": false
    },
    {
     "t": "Valorant: 9z Team vs Leones (BO5) - VCT Americas Kickoff - LATAM Final",
-    "closed": false
-   },
-   {
-    "t": "Valorant: Eternal Fire vs Boston Nine (BO5) - TESFED Turkish Cup Group",
     "closed": false
    },
    {
@@ -763,15 +763,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: Bad Beavers vs Galaxy Gaming (BO3) - ESEA European Fin",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: BOJONG vs OldBoys (BO1) - ESEA Advanced Europe Regular",
     "closed": false
    },
    {
     "t": "Counter-Strike: MTX vs The Chosen Few (BO1) - ESEA Advanced Europe Reg",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: maybe vs LPH Gaming (BO1) - ESEA Advanced Europe Regul",
     "closed": false
    }
   ],
@@ -782,6 +782,10 @@
    }
   ],
   "search:United21": [
+   {
+    "t": "Counter-Strike: XPANDA vs Passion Academy (BO3) - United21 Group B",
+    "closed": false
+   },
    {
     "t": "Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group B",
     "closed": false
@@ -796,10 +800,6 @@
    },
    {
     "t": "Counter-Strike: Passion Academy vs LPH Gaming (BO3) - United21 Group A",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Passion Academy vs Sangal ALTERS (BO3) - United21 Grou",
     "closed": false
    }
   ],
@@ -838,7 +838,7 @@
   "search:Exort Fiesta": [
    {
     "t": "Counter-Strike: MAJIX ESPORTS vs Younglings (BO3) - Exort Series Conte",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: 3DMAX Academy vs NeverPlay (BO3) - Exort Series Conten",
@@ -1011,15 +1011,15 @@
     "closed": false
    },
    {
+    "t": "LEC 2027 Season Winner",
+    "closed": false
+   },
+   {
     "t": "VALORANT Offseason: Chronicle Next Team",
     "closed": false
    },
    {
     "t": "CS2 Offseason: m0NESY Next Team",
-    "closed": false
-   },
-   {
-    "t": "LoL Offseason: Diable Next Team",
     "closed": false
    }
   ],
@@ -1033,11 +1033,11 @@
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    },
    {
-    "t": "HLTV Awards 2026: Team of the Year",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
    {
@@ -1103,11 +1103,11 @@
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    },
    {
-    "t": "VALORANT Offseason: Skuba Next Team",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ],
@@ -1121,15 +1121,15 @@
     "closed": false
    },
    {
+    "t": "LEC 2027 Season Winner",
+    "closed": false
+   },
+   {
     "t": "VALORANT Offseason: Chronicle Next Team",
     "closed": false
    },
    {
     "t": "CS2 Offseason: m0NESY Next Team",
-    "closed": false
-   },
-   {
-    "t": "LoL Offseason: Diable Next Team",
     "closed": false
    }
   ],
@@ -1151,7 +1151,7 @@
     "closed": false
    },
    {
-    "t": "CS2 Offseason: m0NESY Next Team",
+    "t": "LEC 2027 Season Winner",
     "closed": false
    }
   ],
@@ -1183,11 +1183,11 @@
     "closed": false
    },
    {
-    "t": "LCS 2027 Split 1: Winner",
+    "t": "LoL Offseason: Diable Next Team",
     "closed": false
    },
    {
-    "t": "LoL Offseason: Diable Next Team",
+    "t": "BLAST Bounty 2027 Season 1: Winner",
     "closed": false
    }
   ]
@@ -1543,10 +1543,10 @@
    ]
   }
  ],
- "events": 512,
+ "events": 514,
  "markets": 1754,
- "markets_dropped_by_volume_floor": 3201,
- "day_file": "data/2026/12/2026-12-16T06.jsonl",
+ "markets_dropped_by_volume_floor": 3198,
+ "day_file": "data/2026/12/2026-12-16T07.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
