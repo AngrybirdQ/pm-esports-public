@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T11:46:12Z",
+ "ts": "2026-12-16T12:07:07Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 45,
+   "events_returned": 42,
    "err": null
   },
   {
@@ -421,14 +421,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Spirit Academy vs Monaspa (BO3) - CIS Battle Group Stage",
-    "closed": true
-   },
-   {
-    "t": "Dota 2: Argentina vs South Africa (BO1) - IESF World Championship Grou",
-    "closed": false
-   },
-   {
     "t": "Dota 2: 7Hope eSports vs MODUS (BO3) - CIS Battle Group Stage",
     "closed": false
    },
@@ -438,6 +430,14 @@
    },
    {
     "t": "Dota 2: HULIGANI vs Team Synapse (BO3) - EPL Masters Group A",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Mongolia vs Egypt (BO1) - IESF World Championship Group A",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - Esports Pro Circuit  Pla",
     "closed": false
    }
   ],
@@ -749,7 +749,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Acend vs NAVI Junior (BO3) - European Pro League Playo",
+    "t": "Counter-Strike: Butterfly vs GLITCH (BO3) - European Pro League Playof",
     "closed": false
    }
   ],
@@ -1543,10 +1543,10 @@
    ]
   }
  ],
- "events": 513,
- "markets": 1815,
+ "events": 510,
+ "markets": 1810,
  "markets_dropped_by_volume_floor": 3164,
- "day_file": "data/2026/12/2026-12-16T11.jsonl",
+ "day_file": "data/2026/12/2026-12-16T12.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
