@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T16:16:21Z",
+ "ts": "2026-12-16T16:36:21Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -425,6 +425,10 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Team Synapse vs CyberHero (BO3) - EPL Masters Group A",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Indonesia vs North Macedonia (BO1) - IESF World Championship G",
     "closed": false
    },
@@ -434,10 +438,6 @@
    },
    {
     "t": "Dota 2: casinOK vs Team Lynx (BO3) - EPL Masters Group A",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Team Synapse vs CyberHero (BO3) - EPL Masters Group A",
     "closed": false
    }
   ],
@@ -460,7 +460,7 @@
    },
    {
     "t": "Counter-Strike: Heroic vs PURE (BO3) - DraculaN Group B",
-    "closed": false
+    "closed": true
    }
   ],
   "search:League of Legends": [
@@ -763,11 +763,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Bad Beavers vs Galaxy Gaming (BO3) - ESEA European Fin",
+    "t": "Counter-Strike: DEFEATERS vs Fever Squad (BO3) - ESEA European Finals ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: DEFEATERS vs Fever Squad (BO3) - ESEA European Finals ",
+    "t": "Counter-Strike: Bad Beavers vs Galaxy Gaming (BO3) - ESEA European Fin",
     "closed": false
    },
    {
@@ -813,11 +813,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: jouluposti2005 vs Haze (BO3) - CCT Europe Contenders #",
+    "t": "Counter-Strike: Borealis vs BoysBand (BO3) - CCT Europe Contenders #12",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Borealis vs BoysBand (BO3) - CCT Europe Contenders #12",
+    "t": "Counter-Strike: jouluposti2005 vs Haze (BO3) - CCT Europe Contenders #",
     "closed": false
    },
    {
@@ -885,11 +885,11 @@
     "closed": false
    },
    {
-    "t": "US takes a stake in NVIDIA by...?",
+    "t": "Which companies will the US take a stake in by December 31, 2027?",
     "closed": false
    },
    {
-    "t": "Which companies will the US take a stake in by December 31, 2027?",
+    "t": "US takes a stake in NVIDIA by...?",
     "closed": false
    },
    {
@@ -1183,11 +1183,11 @@
     "closed": false
    },
    {
-    "t": "LoL Offseason: Diable Next Team",
+    "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    },
    {
-    "t": "HLTV Awards 2026: Team of the Year",
+    "t": "BLAST Bounty 2027 Season 1: Winner",
     "closed": false
    }
   ]
@@ -1199,6 +1199,7 @@
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
+  "search:ESL Challenger",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1543,7 +1544,7 @@
   }
  ],
  "events": 504,
- "markets": 1781,
+ "markets": 1782,
  "markets_dropped_by_volume_floor": 3182,
  "day_file": "data/2026/12/2026-12-16T16.jsonl",
  "retention_removed_files": 122,
