@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T19:36:33Z",
+ "ts": "2026-12-16T19:56:26Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 42,
+   "events_returned": 44,
    "err": null
   },
   {
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 43,
    "err": null
   },
   {
@@ -421,15 +421,15 @@
  "search_samples": {
   "search:Dota 2": [
    {
+    "t": "Dota 2: Team Synapse vs Team Lynx (BO3) - EPL Masters Group A",
+    "closed": false
+   },
+   {
     "t": "Dota 2: 7Hope eSports vs 4Pirates (BO3) - CIS Battle Group Stage",
     "closed": false
    },
    {
     "t": "Dota 2: casinOK vs Zero Tenacity (BO5) - Esports Pro Circuit  Playoffs",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Team Synapse vs Team Lynx (BO3) - EPL Masters Group A",
     "closed": false
    },
    {
@@ -451,15 +451,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Monte vs Infinite (BO3) - DraculaN Group H",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Eternal Fire vs STATE (BO3) - DraculaN Group F",
     "closed": false
    },
    {
     "t": "Counter-Strike: B8 vs Hype Tech (BO3) - DraculaN Group G",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Metizport vs Inner Circle Academy (BO3) - ESL Challeng",
     "closed": false
    }
   ],
@@ -745,11 +745,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: GenOne vs Nice Try (BO3) - European Pro League Playoff",
+    "t": "Counter-Strike: Acend vs NAVI Junior (BO3) - European Pro League Playo",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Acend vs NAVI Junior (BO3) - European Pro League Playo",
+    "t": "Counter-Strike: GenOne vs Nice Try (BO3) - European Pro League Playoff",
     "closed": false
    }
   ],
@@ -771,7 +771,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: FarmVille vs Orbit Esports (BO3) - ESEA North American",
+    "t": "Counter-Strike: minecraft hangover vs Milk (BO3) - ESEA North American",
     "closed": false
    }
   ],
@@ -1103,11 +1103,11 @@
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "VALORANT Offseason: Skuba Next Team",
     "closed": false
    },
    {
-    "t": "VALORANT Offseason: Skuba Next Team",
+    "t": "VALORANT Offseason: Marved Next Team",
     "closed": false
    }
   ],
@@ -1542,9 +1542,9 @@
    ]
   }
  ],
- "events": 505,
- "markets": 1748,
- "markets_dropped_by_volume_floor": 3178,
+ "events": 508,
+ "markets": 1767,
+ "markets_dropped_by_volume_floor": 3166,
  "day_file": "data/2026/12/2026-12-16T19.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
