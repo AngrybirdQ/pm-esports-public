@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T20:31:50Z",
+ "ts": "2026-12-16T20:51:27Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 42,
+   "events_returned": 41,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 3,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -426,7 +426,7 @@
    },
    {
     "t": "Dota 2: 7Hope eSports vs 4Pirates (BO3) - CIS Battle Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: casinOK vs Zero Tenacity (BO5) - Esports Pro Circuit  Playoffs",
@@ -451,15 +451,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Eternal Fire vs STATE (BO3) - DraculaN Group F",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: B8 vs Hype Tech (BO3) - DraculaN Group G",
     "closed": false
    },
    {
     "t": "Counter-Strike: Metizport vs Inner Circle Academy (BO3) - ESL Challeng",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: HOTU vs WBT (BO3) - DraculaN Playoffs",
     "closed": false
    }
   ],
@@ -813,11 +813,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: jouluposti2005 vs Haze (BO3) - CCT Europe Contenders #",
+    "t": "Counter-Strike: DNK vs yngods (BO3) - CCT Europe Contenders #12 Playof",
     "closed": false
    },
    {
-    "t": "Counter-Strike: DNK vs yngods (BO3) - CCT Europe Contenders #12 Playof",
+    "t": "Counter-Strike: jouluposti2005 vs Haze (BO3) - CCT Europe Contenders #",
     "closed": false
    },
    {
@@ -944,10 +944,6 @@
    }
   ],
   "search:VCT Pacific": [
-   {
-    "t": "Valorant: FREE RR vs Salamander (BO3) - VCT Pacific Kickoff: Thailand ",
-    "closed": false
-   },
    {
     "t": "Valorant: Kryon Esports vs MeatZn (BO3) - VCT Pacific Kickoff - Last C",
     "closed": false
@@ -1542,9 +1538,9 @@
    ]
   }
  ],
- "events": 508,
- "markets": 1768,
- "markets_dropped_by_volume_floor": 3166,
+ "events": 506,
+ "markets": 1765,
+ "markets_dropped_by_volume_floor": 3165,
  "day_file": "data/2026/12/2026-12-16T20.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
