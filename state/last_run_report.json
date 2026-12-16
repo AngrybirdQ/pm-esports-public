@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T23:01:42Z",
+ "ts": "2026-12-16T23:21:55Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 47,
+   "events_returned": 46,
    "err": null
   },
   {
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 21,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -421,10 +421,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Synapse vs Team Lynx (BO3) - EPL Masters Group A",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Team Synapse vs CyberHero (BO3) - EPL Masters Group A",
     "closed": false
    },
@@ -439,6 +435,10 @@
    {
     "t": "Dota 2: casinOK vs Team Lynx (BO3) - EPL Masters Group A",
     "closed": false
+   },
+   {
+    "t": "Dota 2: Indonesia vs Venezuela (BO1) - IESF World Championship Group A",
+    "closed": false
    }
   ],
   "search:Counter-Strike": [
@@ -451,15 +451,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Inner Circle Esports vs PURE (BO3) - DraculaN Playoffs",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Team Nemesis vs Sökerorg (BO3) - ESL Challenger League",
     "closed": false
    },
    {
     "t": "Counter-Strike: DENDELE CS vs Turma do Pagode (BO3) - ESL Challenger L",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: WBT Academy vs Inner Circle Academy (BO3) - ESL Challe",
     "closed": false
    }
   ],
@@ -495,15 +495,15 @@
     "closed": false
    },
    {
-    "t": "Valorant: CGN Esports vs Team Liquid (BO3) - Project Blender Phase 3 P",
-    "closed": false
-   },
-   {
     "t": "Valorant: Revenant XSpark vs Sharper Esport (BO3) - VCT Pacific Kickof",
     "closed": false
    },
    {
-    "t": "Valorant: Nongshim RedForce vs Rex Regum Qeon (BO3) - Gwangju Esports ",
+    "t": "Valorant: FUT Esports vs Eternal Fire (BO3) - TESFED Turkish Cup Playo",
+    "closed": false
+   },
+   {
+    "t": "Valorant: CGN Esports vs Team Liquid (BO3) - Project Blender Phase 3 P",
     "closed": false
    }
   ],
@@ -587,11 +587,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: NEXVOID vs TYLOO (BO3) - ESL Challenger League Asia-Pa",
+    "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: fnatic vs magic (BO3) - ESL Challenger League Europe F",
+    "t": "Counter-Strike: NEXVOID vs TYLOO (BO3) - ESL Challenger League Asia-Pa",
     "closed": false
    }
   ],
@@ -627,15 +627,15 @@
     "closed": false
    },
    {
+    "t": "Knight Worlds 2026 Skin Champion",
+    "closed": false
+   },
+   {
     "t": "Xun Worlds 2026 Skin Champion",
     "closed": false
    },
    {
     "t": "ON Worlds 2026 Skin Champion",
-    "closed": false
-   },
-   {
-    "t": "Knight Worlds 2026 Skin Champion",
     "closed": false
    }
   ],
@@ -755,10 +755,6 @@
   ],
   "search:ESEA": [
    {
-    "t": "Counter-Strike: ryba67 vs SPARX (BO3) - ESEA European Finals Playoffs",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: fish123 vs Fever Squad (BO3) - ESEA European Finals Pl",
     "closed": false
    },
@@ -772,6 +768,10 @@
    },
    {
     "t": "Counter-Strike: The ESEA Clout Tokens vs The Milkmen (BO3) - ESEA Nort",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: FarmVille vs Orbit Esports (BO3) - ESEA North American",
     "closed": false
    }
   ],
@@ -989,11 +989,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: NEXVOID vs TYLOO (BO3) - ESL Challenger League Asia-Pa",
+    "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: fnatic vs magic (BO3) - ESL Challenger League Europe F",
+    "t": "Counter-Strike: NEXVOID vs TYLOO (BO3) - ESL Challenger League Asia-Pa",
     "closed": false
    }
   ],
@@ -1183,7 +1183,7 @@
     "closed": false
    },
    {
-    "t": "BLAST Bounty 2027 Season 1: Winner",
+    "t": "LoL Offseason: Diable Next Team",
     "closed": false
    }
   ]
@@ -1538,9 +1538,9 @@
    ]
   }
  ],
- "events": 502,
- "markets": 1762,
- "markets_dropped_by_volume_floor": 3166,
+ "events": 495,
+ "markets": 1755,
+ "markets_dropped_by_volume_floor": 3165,
  "day_file": "data/2026/12/2026-12-16T23.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
