@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T23:01:48Z",
+ "ts": "2026-12-17T23:21:51Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -451,15 +451,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Heroic vs BBL (BO3) - DraculaN Playoffs",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Envy vs B8 (BO3) - DraculaN Playoffs",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: M80 vs ZOTIX (BO3) - Roman Imperium Cup Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: BARCA vs Imperial (BO3) - ESL Challenger League South ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
     "closed": false
    }
   ],
@@ -575,11 +575,11 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
+    "t": "Counter-Strike: BARCA vs Imperial (BO3) - ESL Challenger League South ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: BARCA vs Imperial (BO3) - ESL Challenger League South ",
+    "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
     "closed": false
    },
    {
@@ -619,10 +619,6 @@
   ],
   "search:Worlds 2026": [
    {
-    "t": "Knight Worlds 2026 Skin Champion",
-    "closed": false
-   },
-   {
     "t": "Viper Worlds 2026 Skin Champion",
     "closed": false
    },
@@ -636,6 +632,10 @@
    },
    {
     "t": "ON Worlds 2026 Skin Champion",
+    "closed": false
+   },
+   {
+    "t": "Knight Worlds 2026 Skin Champion",
     "closed": false
    }
   ],
@@ -805,14 +805,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: TravaMonaco vs BoysBand (BO3) - CCT Europe Contenders ",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: jouluposti2005 vs 1wing Lab (BO3) - CCT Europe Contend",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: yngods vs ENCELADE (BO3) - CCT Europe Contenders #12 P",
     "closed": false
    },
@@ -822,6 +814,14 @@
    },
    {
     "t": "Counter-Strike: DNK vs Fortress (BO3) - CCT Europe Contenders #12 Play",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Favbet vs Oxuji Esports (BO3) - CCT Europe Series 1 Gr",
     "closed": false
    }
   ],
@@ -981,11 +981,11 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
+    "t": "Counter-Strike: BARCA vs Imperial (BO3) - ESL Challenger League South ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: BARCA vs Imperial (BO3) - ESL Challenger League South ",
+    "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
     "closed": false
    },
    {
@@ -1542,8 +1542,8 @@
    ]
   }
  ],
- "events": 486,
- "markets": 1867,
+ "events": 484,
+ "markets": 1850,
  "markets_dropped_by_volume_floor": 3164,
  "day_file": "data/2026/12/2026-12-17T23.jsonl",
  "retention_removed_files": 122,
