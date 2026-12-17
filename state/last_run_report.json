@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T13:41:23Z",
+ "ts": "2026-12-17T14:02:22Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 34,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 45,
+   "events_returned": 44,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 37,
+   "events_returned": 36,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 3,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -451,11 +451,11 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Envy vs Eternal Fire (BO3) - DraculaN Playoffs",
+    "t": "Counter-Strike: fnatic vs magic (BO3) - ESL Challenger League Europe F",
     "closed": false
    },
    {
-    "t": "Counter-Strike: fnatic vs magic (BO3) - ESL Challenger League Europe F",
+    "t": "Counter-Strike: Envy vs Eternal Fire (BO3) - DraculaN Playoffs",
     "closed": false
    },
    {
@@ -487,10 +487,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Kryon Esports vs MeatZn (BO3) - VCT Pacific Kickoff - Last C",
-    "closed": false
-   },
-   {
     "t": "Valorant: Revenant XSpark vs Sharper Esport (BO3) - VCT Pacific Kickof",
     "closed": false
    },
@@ -504,6 +500,10 @@
    },
    {
     "t": "Valorant: BBL Esports vs Pcific Esports (BO3) - TESFED Turkish Cup Pla",
+    "closed": false
+   },
+   {
+    "t": "Valorant: FUT Esports vs Aurora Gaming (BO3) - Project Blender Phase 3",
     "closed": false
    }
   ],
@@ -588,6 +588,10 @@
    },
    {
     "t": "Counter-Strike: BARCA vs Imperial (BO3) - ESL Challenger League South ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League As",
     "closed": false
    }
   ],
@@ -707,11 +711,11 @@
   ],
   "search:Esports World Cup": [
    {
-    "t": "Will FIFA Sell Equity in the World Cup in 2026?",
+    "t": "World Cup 2030: Location of Final",
     "closed": false
    },
    {
-    "t": "World Cup 2030: Location of Final",
+    "t": "Will FIFA Sell Equity in the World Cup in 2026?",
     "closed": false
    },
    {
@@ -779,10 +783,6 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: VOIT vs KOMANDA (BO3) - United21 Group C",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: WIMOK vs BALU TEAM (BO3) - United21 Group C",
     "closed": false
    },
@@ -797,11 +797,19 @@
    {
     "t": "Counter-Strike: Young Ninjas vs Fire Flux Esports (BO3) - United21 Pla",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: Passion Academy vs LPH Gaming (BO3) - United21 Group A",
+    "closed": false
    }
   ],
   "search:CCT Europe": [
    {
     "t": "Counter-Strike: yngods vs 1wing Lab (BO3) - CCT Europe Contenders #12 ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: TravaMonaco vs BoysBand (BO3) - CCT Europe Contenders ",
     "closed": false
    },
    {
@@ -814,10 +822,6 @@
    },
    {
     "t": "Counter-Strike: HyperSpirit vs Atreides (BO3) - CCT Europe Closed Qual",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Clair Obscur vs Aurora Young Blood (BO3) - CCT Europe ",
     "closed": false
    }
   ],
@@ -945,10 +949,6 @@
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: Kryon Esports vs MeatZn (BO3) - VCT Pacific Kickoff - Last C",
-    "closed": false
-   },
-   {
     "t": "Valorant: Revenant XSpark vs Sharper Esport (BO3) - VCT Pacific Kickof",
     "closed": false
    },
@@ -998,6 +998,10 @@
    },
    {
     "t": "Counter-Strike: BARCA vs Imperial (BO3) - ESL Challenger League South ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League As",
     "closed": false
    }
   ],
@@ -1199,6 +1203,7 @@
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
+  "search:ESL Challenger",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1542,10 +1547,10 @@
    ]
   }
  ],
- "events": 473,
- "markets": 1803,
- "markets_dropped_by_volume_floor": 3175,
- "day_file": "data/2026/12/2026-12-17T13.jsonl",
+ "events": 477,
+ "markets": 1801,
+ "markets_dropped_by_volume_floor": 3174,
+ "day_file": "data/2026/12/2026-12-17T14.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
