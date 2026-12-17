@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T03:37:10Z",
+ "ts": "2026-12-17T03:56:45Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -421,15 +421,15 @@
  "search_samples": {
   "search:Dota 2": [
    {
+    "t": "Dota 2: Indonesia vs North Macedonia (BO1) - IESF World Championship G",
+    "closed": false
+   },
+   {
     "t": "Dota 2: HULIGANI vs Team Synapse (BO3) - EPL Masters Group A",
     "closed": false
    },
    {
     "t": "Dota 2: casinOK vs Team Lynx (BO3) - EPL Masters Group A",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Indonesia vs North Macedonia (BO1) - IESF World Championship G",
     "closed": false
    },
    {
@@ -451,15 +451,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: DNK vs yngods (BO3) - CCT Europe Contenders #12 Playof",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Voca vs Chicken Coop Esports (BO3) - ESL Challenger Le",
     "closed": false
    },
    {
     "t": "Counter-Strike: fnatic vs magic (BO3) - ESL Challenger League Europe F",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Marsborne vs Iowa Stormboar (BO3) - NSTLGA League Blac",
     "closed": false
    }
   ],
@@ -805,10 +805,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: DNK vs yngods (BO3) - CCT Europe Contenders #12 Playof",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: yngods vs 1wing Lab (BO3) - CCT Europe Contenders #12 ",
     "closed": false
    },
@@ -822,6 +818,10 @@
    },
    {
     "t": "Counter-Strike: HyperSpirit vs Atreides (BO3) - CCT Europe Closed Qual",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Clair Obscur vs Aurora Young Blood (BO3) - CCT Europe ",
     "closed": false
    }
   ],
@@ -1542,9 +1542,9 @@
    ]
   }
  ],
- "events": 488,
- "markets": 1746,
- "markets_dropped_by_volume_floor": 3174,
+ "events": 487,
+ "markets": 1744,
+ "markets_dropped_by_volume_floor": 3163,
  "day_file": "data/2026/12/2026-12-17T03.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
