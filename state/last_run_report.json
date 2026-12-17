@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T05:41:12Z",
+ "ts": "2026-12-17T05:56:15Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 45,
+   "events_returned": 43,
    "err": null
   },
   {
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -421,11 +421,7 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Indonesia vs North Macedonia (BO1) - IESF World Championship G",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: HULIGANI vs Team Synapse (BO3) - EPL Masters Group A",
+    "t": "Dota 2: Dawn Bulls vs Yellow Submarine (BO3) - EPL Masters Group B",
     "closed": false
    },
    {
@@ -433,11 +429,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: HULIGANI vs Team Synapse (BO3) - EPL Masters Group A",
+    "closed": false
+   },
+   {
     "t": "Dota 2: casinOK vs Team Lynx (BO3) - EPL Masters Group A",
     "closed": false
    },
    {
-    "t": "Dota 2: Dawn Bulls vs Yellow Submarine (BO3) - EPL Masters Group B",
+    "t": "Dota 2: Kalmychata vs Inner Circle (BO3) - EPL Masters Group B",
     "closed": false
    }
   ],
@@ -623,15 +623,15 @@
     "closed": false
    },
    {
-    "t": "Bin Worlds 2026 Skin Champion",
-    "closed": false
-   },
-   {
     "t": "Knight Worlds 2026 Skin Champion",
     "closed": false
    },
    {
     "t": "Xun Worlds 2026 Skin Champion",
+    "closed": false
+   },
+   {
+    "t": "Bin Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -755,10 +755,6 @@
   ],
   "search:ESEA": [
    {
-    "t": "Counter-Strike: The ESEA Clout Tokens vs The Milkmen (BO3) - ESEA Nort",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: fish123 vs Fever Squad (BO3) - ESEA European Finals Pl",
     "closed": false
    },
@@ -772,6 +768,10 @@
    },
    {
     "t": "Counter-Strike: BOJONG vs Fraternity (BO1) - ESEA Advanced Europe Regu",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: TTG Esports vs DINERO (BO1) - ESEA Advanced Europe Reg",
     "closed": false
    }
   ],
@@ -1542,8 +1542,8 @@
    ]
   }
  ],
- "events": 490,
- "markets": 1764,
+ "events": 487,
+ "markets": 1759,
  "markets_dropped_by_volume_floor": 3171,
  "day_file": "data/2026/12/2026-12-17T05.jsonl",
  "retention_removed_files": 122,
