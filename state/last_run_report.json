@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T21:42:09Z",
+ "ts": "2026-12-17T22:01:41Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -421,10 +421,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: MODUS vs Monaspa (BO3) - CIS Battle Group Stage",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Dawn Bulls vs Yellow Submarine (BO3) - EPL Masters Group B",
     "closed": false
    },
@@ -434,6 +430,10 @@
    },
    {
     "t": "Dota 2: 7Hope eSports vs Spirit Academy (BO3) - CIS Battle Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Iran vs Argentina (BO1) - IESF World Championship Group B",
     "closed": false
    },
    {
@@ -733,11 +733,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: GenOne vs Nice Try (BO3) - European Pro League Playoff",
+    "t": "Counter-Strike: Acend vs NAVI Junior (BO3) - European Pro League Playo",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Acend vs NAVI Junior (BO3) - European Pro League Playo",
+    "t": "Counter-Strike: GenOne vs Nice Try (BO3) - European Pro League Playoff",
     "closed": false
    },
    {
@@ -750,10 +750,6 @@
    }
   ],
   "search:ESEA": [
-   {
-    "t": "Counter-Strike: Borealis vs Galaxy Gaming (BO3) - ESEA European Finals",
-    "closed": false
-   },
    {
     "t": "Counter-Strike: Sedated vs FarmVille (BO3) - ESEA North American Final",
     "closed": false
@@ -768,6 +764,10 @@
    },
    {
     "t": "Counter-Strike: kairo vs Milk (BO3) - ESEA North American Finals Playo",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Nerve of Cow vs Imperial Academy (BO1) - ESEA Advanced",
     "closed": false
    }
   ],
@@ -885,11 +885,11 @@
     "closed": false
    },
    {
-    "t": "Which companies will the US take a stake in by December 31, 2027?",
+    "t": "Dem sweep & US stake in OpenAI or Anthropic by end of 2027?",
     "closed": false
    },
    {
-    "t": "Dem sweep & US stake in OpenAI or Anthropic by end of 2027?",
+    "t": "Which companies will the US take a stake in by December 31, 2027?",
     "closed": false
    }
   ],
@@ -1534,10 +1534,10 @@
    ]
   }
  ],
- "events": 478,
- "markets": 1805,
+ "events": 475,
+ "markets": 1807,
  "markets_dropped_by_volume_floor": 3166,
- "day_file": "data/2026/12/2026-12-17T21.jsonl",
+ "day_file": "data/2026/12/2026-12-17T22.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
