@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T02:49:17Z",
+ "ts": "2026-12-17T03:06:11Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -451,15 +451,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: DENDELE CS vs Turma do Pagode (BO3) - ESL Challenger L",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: DNK vs yngods (BO3) - CCT Europe Contenders #12 Playof",
     "closed": false
    },
    {
     "t": "Counter-Strike: Without a Roof vs Detonate (BO3) - NSTLGA League Black",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: ABT Esports vs SemperFi Esports (BO1) - Roman Imperium",
     "closed": false
    }
   ],
@@ -521,11 +521,11 @@
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 Most Improved Player",
+    "t": "NBA: Team to Make Playoffs",
     "closed": false
    },
    {
-    "t": "NBA: Team to Make Playoffs",
+    "t": "NBA: 2026-27 Most Improved Player",
     "closed": false
    }
   ],
@@ -575,15 +575,7 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: DENDELE CS vs Turma do Pagode (BO3) - ESL Challenger L",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Voca vs Chicken Coop Esports (BO3) - ESL Challenger Le",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: NEXVOID vs TYLOO (BO3) - ESL Challenger League Asia-Pa",
     "closed": false
    },
    {
@@ -591,7 +583,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: NEXVOID vs TYLOO (BO3) - ESL Challenger League Asia-Pa",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Inner Circle Academy vs Sökerorg (BO3) - ESL Challenge",
     "closed": false
    }
   ],
@@ -711,11 +711,11 @@
   ],
   "search:Esports World Cup": [
    {
-    "t": "World Cup 2030: Location of Final",
+    "t": "Will FIFA Sell Equity in the World Cup in 2026?",
     "closed": false
    },
    {
-    "t": "Will FIFA Sell Equity in the World Cup in 2026?",
+    "t": "World Cup 2030: Location of Final",
     "closed": false
    },
    {
@@ -981,15 +981,7 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: DENDELE CS vs Turma do Pagode (BO3) - ESL Challenger L",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Voca vs Chicken Coop Esports (BO3) - ESL Challenger Le",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: NEXVOID vs TYLOO (BO3) - ESL Challenger League Asia-Pa",
     "closed": false
    },
    {
@@ -997,7 +989,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: NEXVOID vs TYLOO (BO3) - ESL Challenger League Asia-Pa",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Inner Circle Academy vs Sökerorg (BO3) - ESL Challenge",
     "closed": false
    }
   ],
@@ -1542,10 +1542,10 @@
    ]
   }
  ],
- "events": 492,
- "markets": 1747,
+ "events": 490,
+ "markets": 1755,
  "markets_dropped_by_volume_floor": 3172,
- "day_file": "data/2026/12/2026-12-17T02.jsonl",
+ "day_file": "data/2026/12/2026-12-17T03.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
