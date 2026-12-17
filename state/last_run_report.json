@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T08:32:13Z",
+ "ts": "2026-12-17T08:51:18Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 35,
+   "events_returned": 37,
    "err": null
   },
   {
@@ -421,7 +421,7 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Greece vs Belarus (BO1) - IESF World Championship Group B",
+    "t": "Dota 2: Team Synapse vs Legends Gaming (BO3) - CIS Battle Group Stage",
     "closed": false
    },
    {
@@ -437,7 +437,7 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Team Synapse vs Legends Gaming (BO3) - CIS Battle Group Stage",
+    "t": "Dota 2: Kalmychata vs Inner Circle (BO3) - EPL Masters Group B",
     "closed": false
    }
   ],
@@ -783,6 +783,10 @@
   ],
   "search:United21": [
    {
+    "t": "Counter-Strike: VOIT vs KOMANDA (BO3) - United21 Group C",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group B",
     "closed": false
    },
@@ -796,10 +800,6 @@
    },
    {
     "t": "Counter-Strike: Passion Academy vs LPH Gaming (BO3) - United21 Group A",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Passion Academy vs Sangal ALTERS (BO3) - United21 Grou",
     "closed": false
    }
   ],
@@ -1542,9 +1542,9 @@
    ]
   }
  ],
- "events": 474,
- "markets": 1767,
- "markets_dropped_by_volume_floor": 3176,
+ "events": 475,
+ "markets": 1774,
+ "markets_dropped_by_volume_floor": 3178,
  "day_file": "data/2026/12/2026-12-17T08.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
