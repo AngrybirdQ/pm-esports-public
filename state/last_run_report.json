@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T14:02:22Z",
+ "ts": "2026-12-17T14:21:36Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 44,
+   "events_returned": 43,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 3,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -487,10 +487,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Revenant XSpark vs Sharper Esport (BO3) - VCT Pacific Kickof",
-    "closed": false
-   },
-   {
     "t": "Valorant: FUT Esports vs Eternal Fire (BO3) - TESFED Turkish Cup Playo",
     "closed": false
    },
@@ -504,6 +500,10 @@
    },
    {
     "t": "Valorant: FUT Esports vs Aurora Gaming (BO3) - Project Blender Phase 3",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Leones vs Elevate (BO3) - VCT Americas Kickoff: Last Chance ",
     "closed": false
    }
   ],
@@ -949,10 +949,6 @@
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: Revenant XSpark vs Sharper Esport (BO3) - VCT Pacific Kickof",
-    "closed": false
-   },
-   {
     "t": "Valorant: Revenant XSpark vs Kryon Esports (BO3) - VCT Pacific Kickoff",
     "closed": false
    },
@@ -1099,6 +1095,10 @@
     "closed": false
    },
    {
+    "t": "VALORANT Offseason: Skuba Next Team",
+    "closed": false
+   },
+   {
     "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    },
@@ -1108,10 +1108,6 @@
    },
    {
     "t": "CS2 Offseason: m0NESY Next Team",
-    "closed": false
-   },
-   {
-    "t": "VALORANT Offseason: Skuba Next Team",
     "closed": false
    }
   ],
@@ -1203,7 +1199,6 @@
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
-  "search:ESL Challenger",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1547,9 +1542,9 @@
    ]
   }
  ],
- "events": 477,
- "markets": 1801,
- "markets_dropped_by_volume_floor": 3174,
+ "events": 476,
+ "markets": 1802,
+ "markets_dropped_by_volume_floor": 3173,
  "day_file": "data/2026/12/2026-12-17T14.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
