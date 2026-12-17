@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T20:12:26Z",
+ "ts": "2026-12-17T20:31:48Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 37,
+   "events_returned": 36,
    "err": null
   },
   {
@@ -421,10 +421,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: HULIGANI vs Zero Tenacity (BO3) - EPL Masters Group A",
-    "closed": false
-   },
-   {
     "t": "Dota 2: MODUS vs Monaspa (BO3) - CIS Battle Group Stage",
     "closed": false
    },
@@ -438,6 +434,10 @@
    },
    {
     "t": "Dota 2: 7Hope eSports vs Spirit Academy (BO3) - CIS Battle Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: HULIGANI vs Team Synapse (BO3) - EPL Masters Group A",
     "closed": false
    }
   ],
@@ -763,11 +763,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Sedated vs FarmVille (BO3) - ESEA North American Final",
+    "t": "Counter-Strike: FLOW STATE vs Swole Patrol (BO3) - ESEA North American",
     "closed": false
    },
    {
-    "t": "Counter-Strike: FLOW STATE vs Swole Patrol (BO3) - ESEA North American",
+    "t": "Counter-Strike: Sedated vs FarmVille (BO3) - ESEA North American Final",
     "closed": false
    }
   ],
@@ -779,11 +779,11 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: The Chosen Few vs Prestige Academy (BO3) - United21 Gr",
+    "t": "Counter-Strike: WIMOK vs BALU TEAM (BO3) - United21 Group C",
     "closed": false
    },
    {
-    "t": "Counter-Strike: WIMOK vs BALU TEAM (BO3) - United21 Group C",
+    "t": "Counter-Strike: The Chosen Few vs Prestige Academy (BO3) - United21 Gr",
     "closed": false
    },
    {
@@ -801,11 +801,11 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: jouluposti2005 vs 1wing Lab (BO3) - CCT Europe Contend",
+    "t": "Counter-Strike: TravaMonaco vs BoysBand (BO3) - CCT Europe Contenders ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: TravaMonaco vs BoysBand (BO3) - CCT Europe Contenders ",
+    "t": "Counter-Strike: jouluposti2005 vs 1wing Lab (BO3) - CCT Europe Contend",
     "closed": false
    },
    {
@@ -1534,9 +1534,9 @@
    ]
   }
  ],
- "events": 474,
- "markets": 1800,
- "markets_dropped_by_volume_floor": 3161,
+ "events": 473,
+ "markets": 1791,
+ "markets_dropped_by_volume_floor": 3164,
  "day_file": "data/2026/12/2026-12-17T20.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
