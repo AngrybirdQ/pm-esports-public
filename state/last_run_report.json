@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T21:21:54Z",
+ "ts": "2026-12-17T21:42:09Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -422,7 +422,7 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: MODUS vs Monaspa (BO3) - CIS Battle Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Dawn Bulls vs Yellow Submarine (BO3) - EPL Masters Group B",
@@ -583,11 +583,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League As",
+    "t": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe F",
     "closed": false
    },
    {
-    "t": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe F",
+    "t": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League As",
     "closed": false
    }
   ],
@@ -729,15 +729,15 @@
   ],
   "search:European Pro League": [
    {
+    "t": "Counter-Strike: QUAZAR vs Spectre Esports (BO3) - European Pro League ",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: GenOne vs Nice Try (BO3) - European Pro League Playoff",
     "closed": false
    },
    {
     "t": "Counter-Strike: Acend vs NAVI Junior (BO3) - European Pro League Playo",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: QUAZAR vs Spectre Esports (BO3) - European Pro League ",
     "closed": false
    },
    {
@@ -755,10 +755,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: fish123 vs Fever Squad (BO3) - ESEA European Finals Pl",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Sedated vs FarmVille (BO3) - ESEA North American Final",
     "closed": false
    },
@@ -768,6 +764,10 @@
    },
    {
     "t": "Counter-Strike: feet67 vs The Milkmen (BO3) - ESEA North American Fina",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: kairo vs Milk (BO3) - ESEA North American Finals Playo",
     "closed": false
    }
   ],
@@ -985,11 +985,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League As",
+    "t": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe F",
     "closed": false
    },
    {
-    "t": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe F",
+    "t": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League As",
     "closed": false
    }
   ],
@@ -1191,7 +1191,6 @@
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
-  "search:ESL Challenger",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1535,9 +1534,9 @@
    ]
   }
  ],
- "events": 479,
- "markets": 1811,
- "markets_dropped_by_volume_floor": 3164,
+ "events": 478,
+ "markets": 1805,
+ "markets_dropped_by_volume_floor": 3166,
  "day_file": "data/2026/12/2026-12-17T21.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
