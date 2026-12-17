@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T18:11:29Z",
+ "ts": "2026-12-17T18:32:25Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 4,
    "err": null
   },
   {
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 32,
+   "events_returned": 31,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 4,
    "err": null
   },
   {
@@ -421,11 +421,11 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Dawn Bulls vs Yellow Submarine (BO3) - EPL Masters Group B",
+    "t": "Dota 2: HULIGANI vs Zero Tenacity (BO3) - EPL Masters Group A",
     "closed": false
    },
    {
-    "t": "Dota 2: HULIGANI vs Zero Tenacity (BO3) - EPL Masters Group A",
+    "t": "Dota 2: Dawn Bulls vs Yellow Submarine (BO3) - EPL Masters Group B",
     "closed": false
    },
    {
@@ -451,15 +451,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: fnatic vs magic (BO3) - ESL Challenger League Europe F",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: M80 vs ZOTIX (BO3) - Roman Imperium Cup Playoffs",
     "closed": false
    },
    {
     "t": "Counter-Strike: Eternal Fire vs Monte (BO3) - DraculaN Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: PURE vs HOTU (BO3) - DraculaN Playoffs",
     "closed": false
    }
   ],
@@ -575,15 +575,11 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: fnatic vs magic (BO3) - ESL Challenger League Europe F",
-    "closed": true
-   },
-   {
-    "t": "Counter-Strike: Inner Circle Academy vs Sökerorg (BO3) - ESL Challenge",
+    "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
+    "t": "Counter-Strike: fnatic vs Sökerorg (BO3) - ESL Challenger League Europ",
     "closed": false
    },
    {
@@ -591,7 +587,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: fnatic vs Sökerorg (BO3) - ESL Challenger League Europ",
+    "t": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League As",
     "closed": false
    }
   ],
@@ -727,15 +723,11 @@
     "closed": false
    },
    {
-    "t": "Women's T20 World Cup Qualifier: Papua New Guinea Women vs Bangladesh ",
-    "closed": true
+    "t": "ICC Cricket World Cup Qualifiers Playoff: Nepal vs Namibia",
+    "closed": false
    }
   ],
   "search:European Pro League": [
-   {
-    "t": "Counter-Strike: Butterfly vs GLITCH (BO3) - European Pro League Playof",
-    "closed": false
-   },
    {
     "t": "Counter-Strike: Acend vs NAVI Junior (BO3) - European Pro League Playo",
     "closed": false
@@ -750,6 +742,10 @@
    },
    {
     "t": "Counter-Strike: FORZE Reload vs Fire Flux Esports (BO3) - European Pro",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Imperial Academy vs AaB Esport (BO3) - European Pro Le",
     "closed": false
    }
   ],
@@ -981,15 +977,11 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: fnatic vs magic (BO3) - ESL Challenger League Europe F",
-    "closed": true
-   },
-   {
-    "t": "Counter-Strike: Inner Circle Academy vs Sökerorg (BO3) - ESL Challenge",
+    "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
+    "t": "Counter-Strike: fnatic vs Sökerorg (BO3) - ESL Challenger League Europ",
     "closed": false
    },
    {
@@ -997,7 +989,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: fnatic vs Sökerorg (BO3) - ESL Challenger League Europ",
+    "t": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League As",
     "closed": false
    }
   ],
@@ -1073,10 +1065,6 @@
     "closed": false
    },
    {
-    "t": "Pro Football: Falcons vs. Saints Season Series Winner",
-    "closed": false
-   },
-   {
     "t": "Falcons lineup at PGL Bucharest 2027 includes...?",
     "closed": false
    },
@@ -1086,6 +1074,10 @@
    },
    {
     "t": "Pro Football: Falcons 2026 Win Total",
+    "closed": false
+   },
+   {
+    "t": "Pro Football: Falcons vs. Buccaneers Season Series Winner",
     "closed": false
    }
   ],
@@ -1542,8 +1534,8 @@
    ]
   }
  ],
- "events": 476,
- "markets": 1800,
+ "events": 478,
+ "markets": 1813,
  "markets_dropped_by_volume_floor": 3164,
  "day_file": "data/2026/12/2026-12-17T18.jsonl",
  "retention_removed_files": 122,
