@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T16:57:54Z",
+ "ts": "2026-12-18T17:15:38Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 47,
+   "events_returned": 45,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 2,
+   "events_returned": 1,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -433,11 +433,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: 7Hope eSports vs Spirit Academy (BO3) - CIS Battle Group Stage",
+    "t": "Dota 2: Team Synapse vs casinOK (BO3) - EPL Masters Group A",
     "closed": false
    },
    {
-    "t": "Dota 2: Team Synapse vs casinOK (BO3) - EPL Masters Group A",
+    "t": "Dota 2: Monaspa vs Team Synapse (BO3) - CIS Battle Group Stage",
     "closed": false
    }
   ],
@@ -452,7 +452,7 @@
    },
    {
     "t": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League As",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Lazer Cats vs BIG Academy (BO3) - Roman Imperium Cup P",
@@ -491,19 +491,19 @@
     "closed": false
    },
    {
-    "t": "Valorant: FUT Esports vs Aurora Gaming (BO3) - Project Blender Phase 3",
-    "closed": true
-   },
-   {
-    "t": "Valorant: Sharper Esport vs MeatZn (BO3) - VCT Pacific Kickoff - Last ",
-    "closed": true
-   },
-   {
     "t": "Valorant: BBL Esports vs Gentle Mates (BO3) - Project Blender Phase 3 ",
     "closed": false
    },
    {
     "t": "Valorant: Sentinels vs LOUD (BO3) - SEN City Classic Group  Stage",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Nongshim RedForce vs Rex Regum Qeon (BO3) - Gwangju Esports ",
+    "closed": false
+   },
+   {
+    "t": "Valorant: YFP Gaming vs Leones (BO5) - VCT Americas Kickoff: Last Chan",
     "closed": false
    }
   ],
@@ -575,10 +575,6 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League As",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe F",
     "closed": false
    },
@@ -592,6 +588,10 @@
    },
    {
     "t": "Counter-Strike: Voca vs LAG Gaming (BO5) - ESL Challenger League North",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Xtreme Gaming vs Yakult Brothers.QuestionMark (BO3) - ESL Chal",
     "closed": false
    }
   ],
@@ -941,10 +941,6 @@
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: Sharper Esport vs MeatZn (BO3) - VCT Pacific Kickoff - Last ",
-    "closed": true
-   },
-   {
     "t": "Valorant: Sharper Esport vs Kryon Esports (BO5) - VCT Pacific Kickoff ",
     "closed": false
    }
@@ -973,10 +969,6 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League As",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe F",
     "closed": false
    },
@@ -990,6 +982,10 @@
    },
    {
     "t": "Dota 2: Team Tidebound vs Resp Gaming (BO3) - ESL Challenger China Pla",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Xtreme Gaming vs Yakult Brothers.QuestionMark (BO3) - ESL Chal",
     "closed": false
    }
   ],
@@ -1534,10 +1530,10 @@
    ]
   }
  ],
- "events": 474,
- "markets": 1839,
- "markets_dropped_by_volume_floor": 3209,
- "day_file": "data/2026/12/2026-12-18T16.jsonl",
+ "events": 473,
+ "markets": 1821,
+ "markets_dropped_by_volume_floor": 3207,
+ "day_file": "data/2026/12/2026-12-18T17.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
