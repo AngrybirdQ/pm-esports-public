@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T14:56:21Z",
+ "ts": "2026-12-18T15:16:19Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 31,
+   "events_returned": 30,
    "err": null
   },
   {
@@ -456,7 +456,7 @@
    },
    {
     "t": "Counter-Strike: Luminosity vs HOTU (BO3) - DraculaN Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Lazer Cats vs BIG Academy (BO3) - Roman Imperium Cup P",
@@ -587,11 +587,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Team Tidebound vs Resp Gaming (BO3) - ESL Challenger China Pla",
+    "t": "Counter-Strike: Voca vs LAG Gaming (BO5) - ESL Challenger League North",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Voca vs LAG Gaming (BO5) - ESL Challenger League North",
+    "t": "Dota 2: Team Tidebound vs Resp Gaming (BO3) - ESL Challenger China Pla",
     "closed": false
    }
   ],
@@ -657,11 +657,11 @@
   ],
   "search:LCK": [
    {
-    "t": "LCK 2027 Season Winner",
+    "t": "LCK Cup 2027: Winner",
     "closed": false
    },
    {
-    "t": "LCK Cup 2027: Winner",
+    "t": "LCK 2027 Season Winner",
     "closed": false
    },
    {
@@ -733,10 +733,6 @@
   ],
   "search:European Pro League": [
    {
-    "t": "Counter-Strike: QUAZAR vs Spectre Esports (BO3) - European Pro League ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: GenOne vs Nice Try (BO3) - European Pro League Playoff",
     "closed": false
    },
@@ -750,6 +746,10 @@
    },
    {
     "t": "Counter-Strike: Imperial Academy vs AaB Esport (BO3) - European Pro Le",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: AaB Esport vs BIG Academy (BO3) - European Pro League ",
     "closed": false
    }
   ],
@@ -1065,11 +1065,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Falcons Force vs Borealis (BO3) - ESEA European Finals",
+    "t": "Alabama State Hornets vs. Air Force Falcons",
     "closed": false
    },
    {
-    "t": "Alabama State Hornets vs. Air Force Falcons",
+    "t": "Counter-Strike: Falcons Force vs Borealis (BO3) - ESEA European Finals",
     "closed": false
    },
    {
@@ -1534,10 +1534,10 @@
    ]
   }
  ],
- "events": 480,
- "markets": 1845,
+ "events": 478,
+ "markets": 1839,
  "markets_dropped_by_volume_floor": 3203,
- "day_file": "data/2026/12/2026-12-18T14.jsonl",
+ "day_file": "data/2026/12/2026-12-18T15.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
