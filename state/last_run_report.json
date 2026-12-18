@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T04:56:54Z",
+ "ts": "2026-12-18T05:16:44Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 45,
+   "events_returned": 44,
    "err": null
   },
   {
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 47,
    "err": null
   },
   {
@@ -429,15 +429,15 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Mongolia vs Venezuela (BO1) - IESF World Championship Group A",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Greece vs South Africa (BO1) - IESF World Championship Group B",
     "closed": false
    },
    {
     "t": "Dota 2: New Zealand vs Belarus (BO1) - IESF World Championship Group B",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Iran vs Argentina (BO1) - IESF World Championship Group B",
     "closed": false
    }
   ],
@@ -756,7 +756,7 @@
   "search:ESEA": [
    {
     "t": "Counter-Strike: FLOW STATE vs Swole Patrol (BO3) - ESEA North American",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: kairo vs Milk (BO3) - ESEA North American Finals Playo",
@@ -1538,10 +1538,10 @@
    ]
   }
  ],
- "events": 486,
- "markets": 1792,
+ "events": 490,
+ "markets": 1814,
  "markets_dropped_by_volume_floor": 3212,
- "day_file": "data/2026/12/2026-12-18T04.jsonl",
+ "day_file": "data/2026/12/2026-12-18T05.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
