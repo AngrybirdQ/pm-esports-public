@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T10:46:22Z",
+ "ts": "2026-12-18T11:06:23Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 42,
+   "events_returned": 41,
    "err": null
   },
   {
@@ -421,10 +421,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: 4Pirates vs Legends Gaming (BO3) - CIS Battle Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Dawn Bulls vs Yellow Submarine (BO3) - EPL Masters Group B",
     "closed": false
    },
@@ -438,6 +434,10 @@
    },
    {
     "t": "Dota 2: Team Synapse vs casinOK (BO3) - EPL Masters Group A",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: 7Hope eSports vs Zero Tenacity (BO3) - CIS Battle Group Stage",
     "closed": false
    }
   ],
@@ -487,11 +487,15 @@
   ],
   "search:Valorant": [
    {
+    "t": "Valorant: FUT Esports vs Aurora Gaming (BO3) - Project Blender Phase 3",
+    "closed": false
+   },
+   {
     "t": "Valorant: Sharper Esport vs MeatZn (BO3) - VCT Pacific Kickoff - Last ",
     "closed": false
    },
    {
-    "t": "Valorant: FUT Esports vs Aurora Gaming (BO3) - Project Blender Phase 3",
+    "t": "Valorant: CGN Esports vs Team Liquid (BO3) - Project Blender Phase 3 P",
     "closed": false
    },
    {
@@ -500,10 +504,6 @@
    },
    {
     "t": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - Project Blender Pha",
-    "closed": false
-   },
-   {
-    "t": "Valorant: YFP Gaming vs Leones (BO5) - VCT Americas Kickoff: Last Chan",
     "closed": false
    }
   ],
@@ -783,6 +783,10 @@
   ],
   "search:United21": [
    {
+    "t": "Counter-Strike: THE GRIT vs Invicta (BO3) - United21 Group D",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: The Chosen Few vs Prestige Academy (BO3) - United21 Gr",
     "closed": false
    },
@@ -792,10 +796,6 @@
    },
    {
     "t": "Counter-Strike: Passion Academy vs Fortress (BO3) - United21 Group B",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: THE GRIT vs Invicta (BO3) - United21 Group D",
     "closed": false
    },
    {
@@ -1534,10 +1534,10 @@
    ]
   }
  ],
- "events": 485,
- "markets": 1863,
- "markets_dropped_by_volume_floor": 3206,
- "day_file": "data/2026/12/2026-12-18T10.jsonl",
+ "events": 482,
+ "markets": 1854,
+ "markets_dropped_by_volume_floor": 3209,
+ "day_file": "data/2026/12/2026-12-18T11.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
