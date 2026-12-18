@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T14:36:31Z",
+ "ts": "2026-12-18T14:56:21Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 42,
+   "events_returned": 41,
    "err": null
   },
   {
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 46,
+   "events_returned": 48,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -429,15 +429,15 @@
     "closed": false
    },
    {
-    "t": "Dota 2: 7Hope eSports vs Zero Tenacity (BO3) - CIS Battle Group Stage",
-    "closed": true
+    "t": "Dota 2: Yellow Submarine vs Zero Tenacity (BO3) - CIS Battle Group Sta",
+    "closed": false
    },
    {
     "t": "Dota 2: 7Hope eSports vs Spirit Academy (BO3) - CIS Battle Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Yellow Submarine vs Zero Tenacity (BO3) - CIS Battle Group Sta",
+    "t": "Dota 2: Team Synapse vs casinOK (BO3) - EPL Masters Group A",
     "closed": false
    }
   ],
@@ -587,11 +587,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Voca vs LAG Gaming (BO5) - ESL Challenger League North",
+    "t": "Dota 2: Team Tidebound vs Resp Gaming (BO3) - ESL Challenger China Pla",
     "closed": false
    },
    {
-    "t": "Dota 2: Team Tidebound vs Resp Gaming (BO3) - ESL Challenger China Pla",
+    "t": "Counter-Strike: Voca vs LAG Gaming (BO5) - ESL Challenger League North",
     "closed": false
    }
   ],
@@ -783,10 +783,6 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: The Chosen Few vs Prestige Academy (BO3) - United21 Gr",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: THE GRIT vs Invicta (BO3) - United21 Group D",
     "closed": false
    },
@@ -801,11 +797,19 @@
    {
     "t": "Counter-Strike: Esport Academy Copenhagen vs TheChampionGG (BO3) - Uni",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group B",
+    "closed": false
    }
   ],
   "search:CCT Europe": [
    {
     "t": "Counter-Strike: yngods vs ENCELADE (BO3) - CCT Europe Contenders #12 P",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: 1wing Lab vs BoysBand (BO3) - CCT Europe Contenders #1",
     "closed": false
    },
    {
@@ -818,10 +822,6 @@
    },
    {
     "t": "Counter-Strike: DNK vs Fortress (BO3) - CCT Europe Contenders #12 Play",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: 1wing Lab vs BoysBand (BO3) - CCT Europe Contenders #1",
     "closed": false
    }
   ],
@@ -1535,7 +1535,7 @@
   }
  ],
  "events": 480,
- "markets": 1836,
+ "markets": 1845,
  "markets_dropped_by_volume_floor": 3203,
  "day_file": "data/2026/12/2026-12-18T14.jsonl",
  "retention_removed_files": 122,
