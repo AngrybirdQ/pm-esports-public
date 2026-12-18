@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T20:36:28Z",
+ "ts": "2026-12-18T20:57:42Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -141,7 +141,7 @@
   {
    "url": "search:BLAST",
    "ok": true,
-   "events_returned": 5,
+   "events_returned": 4,
    "err": null
   },
   {
@@ -261,7 +261,7 @@
   {
    "url": "search:BLAST Slam",
    "ok": true,
-   "events_returned": 3,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -425,19 +425,19 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Monaspa vs Team Synapse (BO3) - CIS Battle Group Stage",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Avice Team vs Lizok_ssk Team (BO3) - 1win Streamers League #4 ",
     "closed": false
    },
    {
-    "t": "Dota 2: Dawn Bulls vs Yellow Submarine (BO3) - EPL Masters Group B",
+    "t": "Dota 2: Monaspa vs Team Synapse (BO3) - CIS Battle Group Stage",
     "closed": false
    },
    {
     "t": "Dota 2: Team Synapse vs casinOK (BO3) - EPL Masters Group A",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Dawn Bulls vs Yellow Submarine (BO3) - EPL Masters Group B",
     "closed": false
    }
   ],
@@ -554,10 +554,6 @@
   "search:BLAST": [
    {
     "t": "BLAST Bounty 2027 Season 1: Winner",
-    "closed": false
-   },
-   {
-    "t": "Rainbow Six Siege: Cloud9 vs DarkZero Esports (BO1) - BLAST R6 Major O",
     "closed": false
    },
    {
@@ -733,11 +729,11 @@
   ],
   "search:European Pro League": [
    {
-    "t": "Counter-Strike: FORZE Reload vs Fire Flux Esports (BO3) - European Pro",
+    "t": "Counter-Strike: GenOne vs Nice Try (BO3) - European Pro League Playoff",
     "closed": false
    },
    {
-    "t": "Counter-Strike: GenOne vs Nice Try (BO3) - European Pro League Playoff",
+    "t": "Counter-Strike: FORZE Reload vs Fire Flux Esports (BO3) - European Pro",
     "closed": false
    },
    {
@@ -813,11 +809,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: yngods vs 1wing Lab (BO3) - CCT Europe Contenders #12 ",
+    "t": "Counter-Strike: POOHANK vs Haze (BO3) - CCT Europe Contenders #12 Play",
     "closed": false
    },
    {
-    "t": "Counter-Strike: POOHANK vs Haze (BO3) - CCT Europe Contenders #12 Play",
+    "t": "Counter-Strike: yngods vs 1wing Lab (BO3) - CCT Europe Contenders #12 ",
     "closed": false
    },
    {
@@ -906,10 +902,6 @@
   "search:BLAST Slam": [
    {
     "t": "BLAST Bounty 2027 Season 1: Winner",
-    "closed": false
-   },
-   {
-    "t": "Rainbow Six Siege: Cloud9 vs DarkZero Esports (BO1) - BLAST R6 Major O",
     "closed": false
    },
    {
@@ -1159,12 +1151,12 @@
   ],
   "search:Liquid": [
    {
-    "t": "Dota 2: Team Liquid vs. Team Tidebound",
-    "closed": true
-   },
-   {
     "t": "Valorant: Team Liquid vs Gentle Mates (BO3) - Project Blender Phase 3 ",
     "closed": false
+   },
+   {
+    "t": "Dota 2: Team Liquid vs. Team Tidebound",
+    "closed": true
    },
    {
     "t": "LCS 2027 Split 1: Winner",
@@ -1530,8 +1522,8 @@
    ]
   }
  ],
- "events": 473,
- "markets": 1812,
+ "events": 472,
+ "markets": 1810,
  "markets_dropped_by_volume_floor": 3202,
  "day_file": "data/2026/12/2026-12-18T20.jsonl",
  "retention_removed_files": 122,
