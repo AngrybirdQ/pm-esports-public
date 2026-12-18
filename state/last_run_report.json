@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T05:32:59Z",
+ "ts": "2026-12-18T05:46:25Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 8,
    "err": null
   },
   {
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 8,
    "err": null
   },
   {
@@ -429,15 +429,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Iran vs Argentina (BO1) - IESF World Championship Group B",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Greece vs South Africa (BO1) - IESF World Championship Group B",
     "closed": false
    },
    {
     "t": "Dota 2: New Zealand vs Belarus (BO1) - IESF World Championship Group B",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: 4Pirates vs Legends Gaming (BO3) - CIS Battle Group Stage",
     "closed": false
    }
   ],
@@ -451,15 +451,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Chinggis Warriors vs TYLOO (BO1) - eXTREMESLAND Stage ",
     "closed": false
    },
    {
     "t": "Counter-Strike: yngods vs ENCELADE (BO3) - CCT Europe Contenders #12 P",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe F",
     "closed": false
    }
   ],
@@ -495,11 +495,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: BBL Esports vs Gentle Mates (BO3) - Project Blender Phase 3 ",
+    "t": "Valorant: Sharper Esport vs MeatZn (BO3) - VCT Pacific Kickoff - Last ",
     "closed": false
    },
    {
-    "t": "Valorant: Sharper Esport vs MeatZn (BO3) - VCT Pacific Kickoff - Last ",
+    "t": "Valorant: BBL Esports vs Gentle Mates (BO3) - Project Blender Phase 3 ",
     "closed": false
    },
    {
@@ -575,10 +575,6 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe F",
     "closed": false
    },
@@ -592,6 +588,10 @@
    },
    {
     "t": "Dota 2: Xtreme Gaming vs Yakult Brothers.QuestionMark (BO3) - ESL Chal",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Team Tidebound vs Resp Gaming (BO3) - ESL Challenger China Pla",
     "closed": false
    }
   ],
@@ -755,10 +755,6 @@
   ],
   "search:ESEA": [
    {
-    "t": "Counter-Strike: kairo vs Milk (BO3) - ESEA North American Finals Playo",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Falcons Force vs Borealis (BO3) - ESEA European Finals",
     "closed": false
    },
@@ -772,6 +768,10 @@
    },
    {
     "t": "Counter-Strike: G2 Ares vs ENRAGE (BO3) - ESEA Advanced Europe Playoff",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: EXODIA vs FarmVille (BO3) - ESEA North American Finals",
     "closed": false
    }
   ],
@@ -977,10 +977,6 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe F",
     "closed": false
    },
@@ -994,6 +990,10 @@
    },
    {
     "t": "Counter-Strike: Voca vs LAG Gaming (BO5) - ESL Challenger League North",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Xtreme Gaming vs Yakult Brothers.QuestionMark (BO3) - ESL Chal",
     "closed": false
    }
   ],
@@ -1539,8 +1539,8 @@
    ]
   }
  ],
- "events": 491,
- "markets": 1831,
+ "events": 488,
+ "markets": 1821,
  "markets_dropped_by_volume_floor": 3212,
  "day_file": "data/2026/12/2026-12-18T05.jsonl",
  "retention_removed_files": 122,
