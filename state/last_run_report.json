@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T21:51:49Z",
+ "ts": "2026-12-18T22:11:58Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 46,
+   "events_returned": 45,
    "err": null
   },
   {
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 7,
    "err": null
   },
   {
@@ -273,7 +273,7 @@
   {
    "url": "search:China National Tournament",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 50,
    "err": null
   },
   {
@@ -499,11 +499,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: Team Liquid vs Gentle Mates (BO3) - Project Blender Phase 3 ",
+    "t": "Valorant: Fnatic vs 100 Thieves (BO3) - SEN City Classic Group  Stage",
     "closed": false
    },
    {
-    "t": "Valorant: Fnatic vs 100 Thieves (BO3) - SEN City Classic Group  Stage",
+    "t": "Valorant: Team Liquid vs Gentle Mates (BO3) - Project Blender Phase 3 ",
     "closed": false
    }
   ],
@@ -755,10 +755,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: OLDBOYS- vs VP.Prodigy (BO3) - ESEA European Finals Pl",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Marsborne vs Swole Patrol (BO3) - ESEA North American ",
     "closed": false
    },
@@ -768,6 +764,10 @@
    },
    {
     "t": "Counter-Strike: ex-Overtake vs feet67 (BO3) - ESEA North American Fina",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Nerve of Cow vs Imperial Academy (BO1) - ESEA Advanced",
     "closed": false
    }
   ],
@@ -805,11 +805,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: 1wing Lab vs BoysBand (BO3) - CCT Europe Contenders #1",
+    "t": "Counter-Strike: POOHANK vs Haze (BO3) - CCT Europe Contenders #12 Play",
     "closed": false
    },
    {
-    "t": "Counter-Strike: POOHANK vs Haze (BO3) - CCT Europe Contenders #12 Play",
+    "t": "Counter-Strike: 1wing Lab vs BoysBand (BO3) - CCT Europe Contenders #1",
     "closed": false
    },
    {
@@ -921,7 +921,23 @@
   ],
   "search:China National Tournament": [
    {
-    "t": "Valorant: SEC vs Young Gaming (BO3) - China National Tournament Split ",
+    "t": "Will China invade Taiwan by end of 2026?",
+    "closed": false
+   },
+   {
+    "t": "Will China invade Taiwan by December 31, 2027?",
+    "closed": false
+   },
+   {
+    "t": "China blockades Taiwan by...?",
+    "closed": false
+   },
+   {
+    "t": "NVIDIA resumes China AI chip shipments by...?",
+    "closed": false
+   },
+   {
+    "t": "Kim Jong Un visits China by...?",
     "closed": false
    }
   ],
@@ -1176,6 +1192,7 @@
   "search:BLAST",
   "search:CCT Europe",
   "search:CCT South America",
+  "search:China National Tournament",
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
@@ -1522,10 +1539,10 @@
    ]
   }
  ],
- "events": 469,
- "markets": 1804,
- "markets_dropped_by_volume_floor": 3230,
- "day_file": "data/2026/12/2026-12-18T21.jsonl",
+ "events": 515,
+ "markets": 2002,
+ "markets_dropped_by_volume_floor": 3266,
+ "day_file": "data/2026/12/2026-12-18T22.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
