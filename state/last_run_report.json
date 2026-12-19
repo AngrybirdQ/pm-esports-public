@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T23:21:55Z",
+ "ts": "2026-12-19T23:38:18Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -456,7 +456,7 @@
    },
    {
     "t": "Counter-Strike: 1wing Lab vs Fortress (BO3) - CCT Europe Contenders #1",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: 9z vs ShindeN (BO3) - Punto Gamers Cup Playoffs",
@@ -759,15 +759,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: Falcons Force vs TTG Esports (BO3) - ESEA European Fin",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: Nerve of Cow vs Imperial Academy (BO1) - ESEA Advanced",
     "closed": false
    },
    {
     "t": "Counter-Strike: G2 Ares vs ENRAGE (BO3) - ESEA Advanced Europe Playoff",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Falcons Force vs TTG Esports (BO3) - ESEA European Fin",
     "closed": false
    }
   ],
@@ -809,10 +809,6 @@
   ],
   "search:CCT Europe": [
    {
-    "t": "Counter-Strike: 1wing Lab vs Fortress (BO3) - CCT Europe Contenders #1",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: ENCELADE vs POOHANK (BO3) - CCT Europe Contenders #12 ",
     "closed": false
    },
@@ -826,6 +822,10 @@
    },
    {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Favbet vs Oxuji Esports (BO3) - CCT Europe Series 1 Gr",
     "closed": false
    }
   ],
@@ -1065,10 +1065,6 @@
   ],
   "search:Falcons": [
    {
-    "t": "Bowling Green Falcons vs. Akron Zips",
-    "closed": true
-   },
-   {
     "t": "Falcons vs. Commanders",
     "closed": false
    },
@@ -1082,6 +1078,10 @@
    },
    {
     "t": "Pro Football: Falcons 2026 Win Total",
+    "closed": false
+   },
+   {
+    "t": "Pro Football: Falcons vs. Buccaneers Season Series Winner",
     "closed": false
    }
   ],
@@ -1540,9 +1540,9 @@
    ]
   }
  ],
- "events": 495,
- "markets": 2124,
- "markets_dropped_by_volume_floor": 3474,
+ "events": 494,
+ "markets": 2119,
+ "markets_dropped_by_volume_floor": 3472,
  "day_file": "data/2026/12/2026-12-19T23.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
