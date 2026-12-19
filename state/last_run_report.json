@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T16:01:36Z",
+ "ts": "2026-12-19T16:21:42Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 42,
+   "events_returned": 41,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 3,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 3,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -422,7 +422,7 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: 7Hope eSports vs Monaspa (BO3) - CIS Battle Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Yellow Submarine vs Monaspa (BO3) - CIS Battle Group Stage",
@@ -433,12 +433,12 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Monaspa vs Team Synapse (BO3) - CIS Battle Group Stage",
+    "t": "Dota 2: PuckChamp vs Kalmychata (BO3) - EPL Masters Group B",
     "closed": true
    },
    {
-    "t": "Dota 2: PuckChamp vs Kalmychata (BO3) - EPL Masters Group B",
-    "closed": false
+    "t": "Dota 2: Team Resilience vs Resp Gaming (BO3) - ESL Challenger China Pl",
+    "closed": true
    }
   ],
   "search:Counter-Strike": [
@@ -455,11 +455,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: WBT Academy vs BIG Academy (BO3) - Roman Imperium Cup ",
-    "closed": true
+    "t": "Counter-Strike: Inner Circle Esports vs Heroic (BO3) - DraculaN Playof",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: Inner Circle Esports vs Heroic (BO3) - DraculaN Playof",
+    "t": "Counter-Strike: HAVU vs MASONIC (BO3) - Epicbet Open Playoffs",
     "closed": false
    }
   ],
@@ -488,7 +488,7 @@
   "search:Valorant": [
    {
     "t": "Valorant: Eintracht Frankfurt vs FUT Esports (BO3) - Project Blender P",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: Team Liquid vs Gentle Mates (BO3) - Project Blender Phase 3 ",
@@ -570,10 +570,6 @@
    }
   ],
   "search:ESL Challenger": [
-   {
-    "t": "Dota 2: Team Resilience vs Resp Gaming (BO3) - ESL Challenger China Pl",
-    "closed": false
-   },
    {
     "t": "Dota 2: Xtreme Gaming vs Yakult Brothers (BO3) - ESL Challenger China ",
     "closed": false
@@ -985,10 +981,6 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Dota 2: Team Resilience vs Resp Gaming (BO3) - ESL Challenger China Pl",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Xtreme Gaming vs Yakult Brothers (BO3) - ESL Challenger China ",
     "closed": false
    },
@@ -1051,11 +1043,11 @@
     "closed": false
    },
    {
-    "t": "CS2 Offseason: kyousuke Next Team",
+    "t": "CS2 Offseason: m0NESY Next Team",
     "closed": false
    },
    {
-    "t": "CS2 Offseason: m0NESY Next Team",
+    "t": "CS2 Offseason: kyousuke Next Team",
     "closed": false
    },
    {
@@ -1540,9 +1532,9 @@
    ]
   }
  ],
- "events": 501,
- "markets": 2075,
- "markets_dropped_by_volume_floor": 3314,
+ "events": 499,
+ "markets": 2080,
+ "markets_dropped_by_volume_floor": 3312,
  "day_file": "data/2026/12/2026-12-19T16.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
