@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T18:11:26Z",
+ "ts": "2026-12-19T18:31:29Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 32,
+   "events_returned": 31,
    "err": null
   },
   {
@@ -452,7 +452,7 @@
    },
    {
     "t": "Counter-Strike: Inner Circle Esports vs Heroic (BO3) - DraculaN Playof",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Johnny Speeds vs Alliance (BO5) - Svenska Cupen Playof",
@@ -603,10 +603,6 @@
   ],
   "search:Worlds 2026": [
    {
-    "t": "Bin Worlds 2026 Skin Champion",
-    "closed": false
-   },
-   {
     "t": "ON Worlds 2026 Skin Champion",
     "closed": false
    },
@@ -616,6 +612,10 @@
    },
    {
     "t": "Xun Worlds 2026 Skin Champion",
+    "closed": false
+   },
+   {
+    "t": "Bin Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -787,10 +787,6 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: WIMOK vs BALU TEAM (BO3) - United21 Group C",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Young Ninjas vs Fire Flux Esports (BO3) - United21 Pla",
     "closed": false
    },
@@ -804,6 +800,10 @@
    },
    {
     "t": "Counter-Strike: MANA eSports vs Kinoa (BO3) - United21 Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Oldboys vs Passion Academy (BO3) - United21 Group A",
     "closed": false
    }
   ],
@@ -1540,9 +1540,9 @@
    ]
   }
  ],
- "events": 498,
- "markets": 2128,
- "markets_dropped_by_volume_floor": 3535,
+ "events": 496,
+ "markets": 2110,
+ "markets_dropped_by_volume_floor": 3532,
  "day_file": "data/2026/12/2026-12-19T18.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
