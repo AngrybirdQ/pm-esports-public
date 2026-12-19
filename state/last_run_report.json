@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T22:22:21Z",
+ "ts": "2026-12-19T22:41:41Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 42,
+   "events_returned": 41,
    "err": null
   },
   {
@@ -421,10 +421,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Team Lynx vs CyberHero (BO3) - EPL Masters Group A",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Indonesia vs Belarus (BO3) - IESF World Championship Playoffs",
     "closed": false
    },
@@ -439,6 +435,10 @@
    {
     "t": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - EPL Masters Group A",
     "closed": false
+   },
+   {
+    "t": "Dota 2: Xtreme Gaming vs Yakult Brothers (BO3) - ESL Challenger China ",
+    "closed": false
    }
   ],
   "search:Counter-Strike": [
@@ -451,15 +451,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Johnny Speeds vs Alliance (BO5) - Svenska Cupen Playof",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: TYLOO vs 100RA (BO3) - eXTREMESLAND Stage 2 Playoffs",
     "closed": false
    },
    {
     "t": "Counter-Strike: 1wing Lab vs Fortress (BO3) - CCT Europe Contenders #1",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: HAVU vs INFURITY Gaming (BO3) - Epicbet Open Playoffs",
     "closed": false
    }
   ],
@@ -751,11 +751,11 @@
   ],
   "search:ESEA": [
    {
-    "t": "Counter-Strike: Marsborne vs feet67 (BO3) - ESEA North American Finals",
+    "t": "Counter-Strike: FarmVille vs kairo (BO3) - ESEA North American Finals ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: FarmVille vs kairo (BO3) - ESEA North American Finals ",
+    "t": "Counter-Strike: Marsborne vs feet67 (BO3) - ESEA North American Finals",
     "closed": false
    },
    {
@@ -1536,9 +1536,9 @@
    ]
   }
  ],
- "events": 498,
- "markets": 2141,
- "markets_dropped_by_volume_floor": 3514,
+ "events": 496,
+ "markets": 2144,
+ "markets_dropped_by_volume_floor": 3509,
  "day_file": "data/2026/12/2026-12-19T22.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
