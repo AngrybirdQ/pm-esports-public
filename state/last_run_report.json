@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T12:11:33Z",
+ "ts": "2026-12-19T12:25:34Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 45,
+   "events_returned": 46,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -279,13 +279,13 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 2,
+   "events_returned": 3,
    "err": null
   },
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -425,6 +425,10 @@
     "closed": false
    },
    {
+    "t": "Dota 2: 7Hope eSports vs Monaspa (BO3) - CIS Battle Group Stage",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Team Resilience vs Cloud Rising (BO3) - ESL Challenger China P",
     "closed": false
    },
@@ -434,10 +438,6 @@
    },
    {
     "t": "Dota 2: Level UP vs Legends Gaming (BO3) - CIS Battle Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Monaspa vs Team Synapse (BO3) - CIS Battle Group Stage",
     "closed": false
    }
   ],
@@ -459,7 +459,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Lynn Vision vs 6yuBoJlbl (BO3) - eXTREMESLAND Stage 2 ",
+    "t": "Counter-Strike: STATE vs WBT (BO3) - DraculaN Playoffs",
     "closed": false
    }
   ],
@@ -488,7 +488,7 @@
   "search:Valorant": [
    {
     "t": "Valorant: Gen.G Esports vs QT DIG∞ (BO3) - Gwangju Esports Series Grou",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: Team Liquid vs Gentle Mates (BO3) - Project Blender Phase 3 ",
@@ -500,7 +500,7 @@
    },
    {
     "t": "Valorant: Sharper Esport vs Kryon Esports (BO5) - VCT Pacific Kickoff ",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: Fnatic vs LOUD (BO3) - SEN City Classic Group  Stage",
@@ -579,11 +579,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Team Resilience vs Resp Gaming (BO3) - ESL Challenger China Pl",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Xtreme Gaming vs Yakult Brothers (BO3) - ESL Challenger China ",
     "closed": false
    },
    {
-    "t": "Dota 2: Team Resilience vs Resp Gaming (BO3) - ESL Challenger China Pl",
+    "t": "Dota 2: Cloud Rising vs Team Tidebound (BO3) - ESL Challenger China Pl",
     "closed": false
    }
   ],
@@ -952,16 +956,24 @@
   "search:VCT Americas": [
    {
     "t": "Valorant: Sharper Esport vs Kryon Esports (BO5) - VCT Pacific Kickoff ",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Will Inspire's team qualify for VCT Kickoff 2027?",
+    "closed": false
+   },
+   {
+    "t": "Valorant: MeatZn vs Sharper Esport (BO5) - VCT Pacific Kickoff - Last ",
     "closed": false
    }
   ],
   "search:VCT Pacific": [
    {
     "t": "Valorant: Sharper Esport vs Kryon Esports (BO5) - VCT Pacific Kickoff ",
+    "closed": true
+   },
+   {
+    "t": "Valorant: MeatZn vs Sharper Esport (BO5) - VCT Pacific Kickoff - Last ",
     "closed": false
    }
   ],
@@ -997,11 +1009,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Team Resilience vs Resp Gaming (BO3) - ESL Challenger China Pl",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Xtreme Gaming vs Yakult Brothers (BO3) - ESL Challenger China ",
     "closed": false
    },
    {
-    "t": "Dota 2: Team Resilience vs Resp Gaming (BO3) - ESL Challenger China Pl",
+    "t": "Dota 2: Cloud Rising vs Team Tidebound (BO3) - ESL Challenger China Pl",
     "closed": false
    }
   ],
@@ -1548,9 +1564,9 @@
    ]
   }
  ],
- "events": 520,
- "markets": 2169,
- "markets_dropped_by_volume_floor": 3314,
+ "events": 519,
+ "markets": 2155,
+ "markets_dropped_by_volume_floor": 3316,
  "day_file": "data/2026/12/2026-12-19T12.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
