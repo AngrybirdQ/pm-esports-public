@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T12:25:34Z",
+ "ts": "2026-12-19T12:46:21Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 38,
+   "events_returned": 36,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 5,
+   "events_returned": 4,
    "err": null
   },
   {
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 27,
+   "events_returned": 26,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -279,13 +279,13 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 3,
+   "events_returned": 2,
    "err": null
   },
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 2,
+   "events_returned": 1,
    "err": null
   },
   {
@@ -303,7 +303,7 @@
   {
    "url": "search:Vitality",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -430,7 +430,7 @@
    },
    {
     "t": "Dota 2: Team Resilience vs Cloud Rising (BO3) - ESL Challenger China P",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Yakult Brothers.QuestionMark vs Novus Gaming (BO3) - ESL Chall",
@@ -456,7 +456,7 @@
    },
    {
     "t": "Counter-Strike: GenOne vs Nice Try (BO3) - European Pro League Playoff",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: STATE vs WBT (BO3) - DraculaN Playoffs",
@@ -487,10 +487,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Gen.G Esports vs QT DIG∞ (BO3) - Gwangju Esports Series Grou",
-    "closed": true
-   },
-   {
     "t": "Valorant: Team Liquid vs Gentle Mates (BO3) - Project Blender Phase 3 ",
     "closed": false
    },
@@ -499,11 +495,15 @@
     "closed": false
    },
    {
-    "t": "Valorant: Sharper Esport vs Kryon Esports (BO5) - VCT Pacific Kickoff ",
-    "closed": true
+    "t": "Valorant: Fnatic vs LOUD (BO3) - SEN City Classic Group  Stage",
+    "closed": false
    },
    {
-    "t": "Valorant: Fnatic vs LOUD (BO3) - SEN City Classic Group  Stage",
+    "t": "Valorant: Gen.G Esports vs Rex Regum Qeon (BO3) - Gwangju Esports Seri",
+    "closed": false
+   },
+   {
+    "t": "Valorant: LOUD vs 100 Thieves (BO3) - SEN City Classic Group  Stage",
     "closed": false
    }
   ],
@@ -570,10 +570,6 @@
    }
   ],
   "search:ESL Challenger": [
-   {
-    "t": "Dota 2: Team Resilience vs Cloud Rising (BO3) - ESL Challenger China P",
-    "closed": false
-   },
    {
     "t": "Dota 2: Yakult Brothers.QuestionMark vs Novus Gaming (BO3) - ESL Chall",
     "closed": false
@@ -741,10 +737,6 @@
   ],
   "search:European Pro League": [
    {
-    "t": "Counter-Strike: GenOne vs Nice Try (BO3) - European Pro League Playoff",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: FORZE Reload vs Fire Flux Esports (BO3) - European Pro",
     "closed": false
    },
@@ -758,6 +750,10 @@
    },
    {
     "t": "Counter-Strike: Imperial Academy vs AaB Esport (BO3) - European Pro Le",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: AaB Esport vs BIG Academy (BO3) - European Pro League ",
     "closed": false
    }
   ],
@@ -799,15 +795,15 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group B",
     "closed": false
    },
    {
     "t": "Counter-Strike: Young Ninjas vs Fire Flux Esports (BO3) - United21 Pla",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Passion Academy vs LPH Gaming (BO3) - United21 Group A",
     "closed": false
    }
   ],
@@ -955,23 +951,15 @@
   ],
   "search:VCT Americas": [
    {
-    "t": "Valorant: Sharper Esport vs Kryon Esports (BO5) - VCT Pacific Kickoff ",
-    "closed": true
+    "t": "Valorant: MeatZn vs Sharper Esport (BO5) - VCT Pacific Kickoff - Last ",
+    "closed": false
    },
    {
     "t": "Will Inspire's team qualify for VCT Kickoff 2027?",
     "closed": false
-   },
-   {
-    "t": "Valorant: MeatZn vs Sharper Esport (BO5) - VCT Pacific Kickoff - Last ",
-    "closed": false
    }
   ],
   "search:VCT Pacific": [
-   {
-    "t": "Valorant: Sharper Esport vs Kryon Esports (BO5) - VCT Pacific Kickoff ",
-    "closed": true
-   },
    {
     "t": "Valorant: MeatZn vs Sharper Esport (BO5) - VCT Pacific Kickoff - Last ",
     "closed": false
@@ -1002,7 +990,7 @@
   "search:ESL Pro League": [
    {
     "t": "Dota 2: Team Resilience vs Cloud Rising (BO3) - ESL Challenger China P",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Yakult Brothers.QuestionMark vs Novus Gaming (BO3) - ESL Chall",
@@ -1023,10 +1011,6 @@
   ],
   "search:Vitality": [
    {
-    "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
-    "closed": false
-   },
-   {
     "t": "Will Team Vitality Make a Roster Change by December 31?",
     "closed": false
    },
@@ -1040,6 +1024,10 @@
    },
    {
     "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "closed": false
+   },
+   {
+    "t": "CS2 Offseason: m0NESY Next Team",
     "closed": false
    }
   ],
@@ -1564,9 +1552,9 @@
    ]
   }
  ],
- "events": 519,
- "markets": 2155,
- "markets_dropped_by_volume_floor": 3316,
+ "events": 516,
+ "markets": 2148,
+ "markets_dropped_by_volume_floor": 3315,
  "day_file": "data/2026/12/2026-12-19T12.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
