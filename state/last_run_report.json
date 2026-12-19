@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T19:31:31Z",
+ "ts": "2026-12-19T19:51:35Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -422,10 +422,14 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: Spirit Academy vs PuckChamp (BO3) - EPL Masters Group B",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Zero Tenacity vs ggsel (BO3) - CIS Battle Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Stariy bog Team vs Gorgc Team (BO3) - 1win Streamers League #4",
     "closed": false
    },
    {
@@ -433,11 +437,7 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - CIS Battle Group Stage",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Stariy bog Team vs Gorgc Team (BO3) - 1win Streamers League #4",
+    "t": "Dota 2: Team Lynx vs CyberHero (BO3) - EPL Masters Group A",
     "closed": false
    }
   ],
@@ -487,15 +487,7 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Team Liquid vs Gentle Mates (BO3) - Project Blender Phase 3 ",
-    "closed": true
-   },
-   {
     "t": "Valorant: Fnatic vs LOUD (BO3) - SEN City Classic Group  Stage",
-    "closed": false
-   },
-   {
-    "t": "Valorant: Sentinels vs Fnatic (BO3) - SEN City Classic Group  Stage",
     "closed": false
    },
    {
@@ -503,7 +495,15 @@
     "closed": false
    },
    {
+    "t": "Valorant: Sentinels vs Fnatic (BO3) - SEN City Classic Group  Stage",
+    "closed": false
+   },
+   {
     "t": "Valorant: LOUD vs 100 Thieves (BO3) - SEN City Classic Group  Stage",
+    "closed": false
+   },
+   {
+    "t": "Valorant: MeatZn vs Sharper Esport (BO5) - VCT Pacific Kickoff - Last ",
     "closed": false
    }
   ],
@@ -821,11 +821,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: DNK vs Haze (BO3) - CCT Europe Contenders #12 Playoffs",
+    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    },
    {
-    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
+    "t": "Counter-Strike: Favbet vs Oxuji Esports (BO3) - CCT Europe Series 1 Gr",
     "closed": false
    }
   ],
@@ -1540,9 +1540,9 @@
    ]
   }
  ],
- "events": 493,
- "markets": 2104,
- "markets_dropped_by_volume_floor": 3531,
+ "events": 494,
+ "markets": 2113,
+ "markets_dropped_by_volume_floor": 3526,
  "day_file": "data/2026/12/2026-12-19T19.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
