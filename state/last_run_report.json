@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T20:11:59Z",
+ "ts": "2026-12-19T20:28:39Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 38,
+   "events_returned": 40,
    "err": null
   },
   {
@@ -421,15 +421,7 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Spirit Academy vs PuckChamp (BO3) - EPL Masters Group B",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Team Lynx vs CyberHero (BO3) - EPL Masters Group A",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Zero Tenacity vs ggsel (BO3) - CIS Battle Group Stage",
     "closed": false
    },
    {
@@ -438,6 +430,14 @@
    },
    {
     "t": "Dota 2: Level UP vs Legends Gaming (BO3) - CIS Battle Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - CIS Battle Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Indonesia vs Belarus (BO3) - IESF World Championship Playoffs",
     "closed": false
    }
   ],
@@ -491,11 +491,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: Gen.G Esports vs Rex Regum Qeon (BO3) - Gwangju Esports Seri",
+    "t": "Valorant: Sentinels vs Fnatic (BO3) - SEN City Classic Group  Stage",
     "closed": false
    },
    {
-    "t": "Valorant: Sentinels vs Fnatic (BO3) - SEN City Classic Group  Stage",
+    "t": "Valorant: Gen.G Esports vs Rex Regum Qeon (BO3) - Gwangju Esports Seri",
     "closed": false
    },
    {
@@ -1540,9 +1540,9 @@
    ]
   }
  ],
- "events": 495,
- "markets": 2118,
- "markets_dropped_by_volume_floor": 3525,
+ "events": 498,
+ "markets": 2137,
+ "markets_dropped_by_volume_floor": 3522,
  "day_file": "data/2026/12/2026-12-19T20.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
