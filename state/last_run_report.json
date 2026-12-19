@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T16:21:42Z",
+ "ts": "2026-12-19T16:41:49Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 36,
+   "events_returned": 35,
    "err": null
   },
   {
@@ -421,11 +421,11 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: 7Hope eSports vs Monaspa (BO3) - CIS Battle Group Stage",
-    "closed": true
+    "t": "Dota 2: Yellow Submarine vs Monaspa (BO3) - CIS Battle Group Stage",
+    "closed": false
    },
    {
-    "t": "Dota 2: Yellow Submarine vs Monaspa (BO3) - CIS Battle Group Stage",
+    "t": "Dota 2: Spirit Academy vs PuckChamp (BO3) - EPL Masters Group B",
     "closed": false
    },
    {
@@ -433,12 +433,12 @@
     "closed": false
    },
    {
-    "t": "Dota 2: PuckChamp vs Kalmychata (BO3) - EPL Masters Group B",
-    "closed": true
+    "t": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - CIS Battle Group Stage",
+    "closed": false
    },
    {
-    "t": "Dota 2: Team Resilience vs Resp Gaming (BO3) - ESL Challenger China Pl",
-    "closed": true
+    "t": "Dota 2: Indonesia vs Belarus (BO3) - IESF World Championship Playoffs",
+    "closed": false
    }
   ],
   "search:Counter-Strike": [
@@ -451,15 +451,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: B8 vs HOTU (BO3) - DraculaN Playoffs",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Inner Circle Esports vs Heroic (BO3) - DraculaN Playof",
     "closed": false
    },
    {
     "t": "Counter-Strike: HAVU vs MASONIC (BO3) - Epicbet Open Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: SAW vs BIG Academy (BO3) - Roman Imperium Cup Playoffs",
     "closed": false
    }
   ],
@@ -487,10 +487,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Eintracht Frankfurt vs FUT Esports (BO3) - Project Blender P",
-    "closed": true
-   },
-   {
     "t": "Valorant: Team Liquid vs Gentle Mates (BO3) - Project Blender Phase 3 ",
     "closed": false
    },
@@ -499,11 +495,15 @@
     "closed": false
    },
    {
-    "t": "Valorant: LOUD vs 100 Thieves (BO3) - SEN City Classic Group  Stage",
+    "t": "Valorant: Sentinels vs Fnatic (BO3) - SEN City Classic Group  Stage",
     "closed": false
    },
    {
-    "t": "Valorant: Sentinels vs Fnatic (BO3) - SEN City Classic Group  Stage",
+    "t": "Valorant: Gen.G Esports vs Rex Regum Qeon (BO3) - Gwangju Esports Seri",
+    "closed": false
+   },
+   {
+    "t": "Valorant: LOUD vs 100 Thieves (BO3) - SEN City Classic Group  Stage",
     "closed": false
    }
   ],
@@ -729,11 +729,11 @@
   ],
   "search:European Pro League": [
    {
-    "t": "Counter-Strike: NAVI Junior vs QUAZAR (BO3) - European Pro League Play",
+    "t": "Counter-Strike: Phantom vs GLITCH (BO3) - European Pro League Playoffs",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Phantom vs GLITCH (BO3) - European Pro League Playoffs",
+    "t": "Counter-Strike: NAVI Junior vs QUAZAR (BO3) - European Pro League Play",
     "closed": false
    },
    {
@@ -1533,8 +1533,8 @@
   }
  ],
  "events": 499,
- "markets": 2080,
- "markets_dropped_by_volume_floor": 3312,
+ "markets": 2092,
+ "markets_dropped_by_volume_floor": 3316,
  "day_file": "data/2026/12/2026-12-19T16.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
