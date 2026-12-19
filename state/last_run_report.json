@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T07:36:13Z",
+ "ts": "2026-12-19T07:56:25Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 46,
+   "events_returned": 45,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 3,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 3,
    "err": null
   },
   {
@@ -421,16 +421,12 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Mongolia vs Belarus (BO3) - IESF World Championship Playoffs",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Yakult Brothers vs Novus Gaming (BO3) - ESL Challenger China P",
     "closed": false
    },
    {
     "t": "Dota 2: Xtreme Gaming vs Yakult Brothers.QuestionMark (BO3) - ESL Chal",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Monaspa vs Team Synapse (BO3) - CIS Battle Group Stage",
@@ -438,6 +434,10 @@
    },
    {
     "t": "Dota 2: Team Tidebound vs Resp Gaming (BO3) - ESL Challenger China Pla",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Dawn Bulls vs Yellow Submarine (BO3) - EPL Masters Group B",
     "closed": false
    }
   ],
@@ -572,10 +572,6 @@
   "search:ESL Challenger": [
    {
     "t": "Dota 2: Yakult Brothers vs Novus Gaming (BO3) - ESL Challenger China P",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Xtreme Gaming vs Yakult Brothers.QuestionMark (BO3) - ESL Chal",
     "closed": false
    },
    {
@@ -993,10 +989,6 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Xtreme Gaming vs Yakult Brothers.QuestionMark (BO3) - ESL Chal",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Tidebound vs Resp Gaming (BO3) - ESL Challenger China Pla",
     "closed": false
    },
@@ -1111,7 +1103,7 @@
     "closed": false
    },
    {
-    "t": "Valorant Team to Win an International in 2027",
+    "t": "CS2 Offseason: m0NESY Next Team",
     "closed": false
    }
   ],
@@ -1548,9 +1540,9 @@
    ]
   }
  ],
- "events": 516,
- "markets": 2126,
- "markets_dropped_by_volume_floor": 3325,
+ "events": 518,
+ "markets": 2147,
+ "markets_dropped_by_volume_floor": 3326,
  "day_file": "data/2026/12/2026-12-19T07.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
