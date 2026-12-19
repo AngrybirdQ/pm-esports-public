@@ -2,13 +2,13 @@
  {
   "name": "pinnacle_api",
   "ok": false,
-  "ms": 52,
+  "ms": 42,
   "err": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons"
  },
  {
   "name": "pinnacle_guest_odds",
   "ok": false,
-  "ms": 10,
+  "ms": 11,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
  },
  {
@@ -20,7 +20,7 @@
  {
   "name": "theoddsapi",
   "ok": false,
-  "ms": 107,
+  "ms": 118,
   "err": "HTTPError: HTTP Error 401: Unauthorized"
  },
  {
@@ -32,33 +32,33 @@
  {
   "name": "bet365_home",
   "ok": false,
-  "ms": 49,
+  "ms": 71,
   "err": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "name": "marathonbet",
   "ok": false,
-  "ms": 108,
+  "ms": 164,
   "err": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "name": "ggbench",
   "ok": false,
-  "ms": 307,
+  "ms": 250,
   "err": "HTTPError: HTTP Error 404: Not Found"
  },
  {
   "name": "polymarket_gamma",
   "ok": true,
   "code": 200,
-  "ms": 31,
+  "ms": 53,
   "head": "[{\"id\":\"2890\",\"ticker\":\"nba-will-the-mavericks-beat-the-grizzlies-by-more-than-5pt5-points-in-their-december-4-matchup\",\"slug\":\"nba-will-the-mavericks-beat-the-"
  },
  {
   "name": "kalshi",
   "ok": true,
   "code": 200,
-  "ms": 90,
-  "head": "{\"cursor\":\"CgwI9P6Z2QYQyMCjpwMSMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNkxYT05aUUJWVVhWT0ZNRUMtQkU2UFhIRVFD\",\"markets\":[{\"allowed_leg_misses\":0,\"can_close_early\":true,\""
+  "ms": 94,
+  "head": "{\"cursor\":\"CgwIhIia2QYQ0JjnpwMSMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNjRUWFFKSFQyRkdXRjIyTVgtUlEyMjZETE83\",\"markets\":[{\"allowed_leg_misses\":0,\"can_close_early\":true,\""
  }
 ]
