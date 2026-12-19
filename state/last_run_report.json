@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T03:51:12Z",
+ "ts": "2026-12-19T04:11:32Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 40,
    "err": null
   },
   {
@@ -189,7 +189,7 @@
   {
    "url": "search:Predator League",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -207,7 +207,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 8,
    "err": null
   },
   {
@@ -339,7 +339,7 @@
   {
    "url": "search:G2",
    "ok": true,
-   "events_returned": 20,
+   "events_returned": 19,
    "err": null
   },
   {
@@ -451,15 +451,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: DENDELE CS vs BARCA (BO5) - ESL Challenger League Sout",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Voca vs LAG Gaming (BO5) - ESL Challenger League North",
     "closed": false
    },
    {
     "t": "Counter-Strike: LAG Gaming vs kairo (BO3) - ESEA North American Finals",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: GenOne vs Nice Try (BO3) - European Pro League Playoff",
     "closed": false
    }
   ],
@@ -513,6 +513,10 @@
     "closed": false
    },
    {
+    "t": "NBA: 2026-27 MVP",
+    "closed": false
+   },
+   {
     "t": "NBA: 2027 Western Conference Champion",
     "closed": false
    },
@@ -522,10 +526,6 @@
    },
    {
     "t": "NBA: 2026-27 Rookie of the Year",
-    "closed": false
-   },
-   {
-    "t": "NBA: 2026-27 MVP",
     "closed": false
    }
   ],
@@ -572,7 +572,7 @@
   "search:ESL Challenger": [
    {
     "t": "Counter-Strike: DENDELE CS vs BARCA (BO5) - ESL Challenger League Sout",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Voca vs LAG Gaming (BO5) - ESL Challenger League North",
@@ -697,7 +697,23 @@
   ],
   "search:Predator League": [
    {
-    "t": "Valorant: Troopers vs CECIL (BO1) - Asia Pacific Predator League Ocean",
+    "t": "Nashville Predators vs. New Jersey Devils",
+    "closed": false
+   },
+   {
+    "t": "Winnipeg Jets vs. Nashville Predators",
+    "closed": false
+   },
+   {
+    "t": "Which teams will make the NHL Playoffs?",
+    "closed": false
+   },
+   {
+    "t": "NHL: 2027 Champion",
+    "closed": false
+   },
+   {
+    "t": "NHL: Teams to Record 110+ Points",
     "closed": false
    }
   ],
@@ -787,11 +803,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group B",
+    "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Vitality Academy vs Prestige (BO3) - United21 Group B",
+    "t": "Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group B",
     "closed": false
    }
   ],
@@ -933,7 +949,7 @@
     "closed": false
    },
    {
-    "t": "Kim Jong Un visits China by...?",
+    "t": "Will China delay rare earth export controls by January 10?",
     "closed": false
    }
   ],
@@ -978,7 +994,7 @@
   "search:ESL Pro League": [
    {
     "t": "Counter-Strike: DENDELE CS vs BARCA (BO5) - ESL Challenger League Sout",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Voca vs LAG Gaming (BO5) - ESL Challenger League North",
@@ -1210,6 +1226,7 @@
   "search:NODWIN",
   "search:Natus Vincere",
   "search:PGL",
+  "search:Predator League",
   "search:Slam Group",
   "search:Stake Ranked",
   "search:Team Spirit",
@@ -1539,10 +1556,10 @@
    ]
   }
  ],
- "events": 508,
- "markets": 1997,
- "markets_dropped_by_volume_floor": 3250,
- "day_file": "data/2026/12/2026-12-19T03.jsonl",
+ "events": 519,
+ "markets": 2171,
+ "markets_dropped_by_volume_floor": 3377,
+ "day_file": "data/2026/12/2026-12-19T04.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
