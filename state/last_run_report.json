@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20T22:02:06Z",
+ "ts": "2026-12-20T22:21:43Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 46,
+   "events_returned": 45,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -421,10 +421,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: HULIGANI vs casinOK (BO3) - EPL Masters Group A",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Spirit Academy vs MODUS (BO3) - EPL Masters Group B",
     "closed": false
    },
@@ -438,6 +434,10 @@
    },
    {
     "t": "Dota 2: Zero Tenacity vs Spirit Academy (BO3) - CIS Battle Group Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: MODUS vs Legends Gaming (BO3) - CIS Battle Group Stage",
     "closed": false
    }
   ],
@@ -459,8 +459,8 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: DNK vs Haze (BO3) - CCT Europe Contenders #12 Playoffs",
-    "closed": true
+    "t": "Counter-Strike: Fortress vs ENCELADE (BO3) - CCT Europe Contenders #12",
+    "closed": false
    }
   ],
   "search:League of Legends": [
@@ -817,10 +817,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: DNK vs Haze (BO3) - CCT Europe Contenders #12 Playoffs",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: Fortress vs ENCELADE (BO3) - CCT Europe Contenders #12",
     "closed": false
    },
@@ -830,6 +826,10 @@
    },
    {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Favbet vs Oxuji Esports (BO3) - CCT Europe Series 1 Gr",
     "closed": false
    }
   ],
@@ -1576,8 +1576,8 @@
   }
  ],
  "events": 513,
- "markets": 2044,
- "markets_dropped_by_volume_floor": 3336,
+ "markets": 2051,
+ "markets_dropped_by_volume_floor": 3333,
  "day_file": "data/2026/12/2026-12-20T22.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
