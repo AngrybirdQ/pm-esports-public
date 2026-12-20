@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20T08:26:15Z",
+ "ts": "2026-12-20T08:46:31Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 33,
+   "events_returned": 32,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 32,
+   "events_returned": 33,
    "err": null
   },
   {
@@ -422,14 +422,10 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: Xtreme Gaming vs Yakult Brothers (BO3) - ESL Challenger China ",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Cloud Rising vs Team Tidebound (BO3) - ESL Challenger China Pl",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - CIS Battle Group Stage",
     "closed": false
    },
    {
@@ -438,6 +434,10 @@
    },
    {
     "t": "Dota 2: Yakult Brothers vs Team Resilience (BO3) - ESL Challenger Chin",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - CIS Battle Group Stage",
     "closed": false
    }
   ],
@@ -459,7 +459,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Kazakhstan vs Lithuania (BO3) - IESF World Championshi",
+    "t": "Counter-Strike: Phantom vs GLITCH (BO3) - European Pro League Playoffs",
     "closed": false
    }
   ],
@@ -491,10 +491,6 @@
     "closed": false
    },
    {
-    "t": "Valorant: Sentinels vs 100 Thieves (BO3) - SEN City Classic Group  Sta",
-    "closed": false
-   },
-   {
     "t": "Valorant: Nongshim RedForce vs QT DIG∞ (BO3) - Gwangju Esports Series ",
     "closed": false
    },
@@ -504,6 +500,10 @@
    },
    {
     "t": "Valorant: Gentle Mates vs Eintracht Frankfurt (BO5) - Project Blender ",
+    "closed": false
+   },
+   {
+    "t": "Valorant: FUT Esports vs BBL Esports (BO3) - TESFED Turkish Cup Playof",
     "closed": false
    }
   ],
@@ -517,11 +517,11 @@
     "closed": false
    },
    {
-    "t": "NBA: 2027 Western Conference Champion",
+    "t": "NBA: 2026-27 Rookie of the Year",
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 Rookie of the Year",
+    "t": "NBA: 2027 Western Conference Champion",
     "closed": false
    },
    {
@@ -572,7 +572,7 @@
   "search:ESL Challenger": [
    {
     "t": "Dota 2: Xtreme Gaming vs Yakult Brothers (BO3) - ESL Challenger China ",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Cloud Rising vs Team Tidebound (BO3) - ESL Challenger China Pl",
@@ -709,7 +709,7 @@
     "closed": false
    },
    {
-    "t": "NHL: Fewest Regular Season Points",
+    "t": "NHL: Teams to Record 100+ Points",
     "closed": false
    }
   ],
@@ -994,7 +994,7 @@
   "search:ESL Pro League": [
    {
     "t": "Dota 2: Xtreme Gaming vs Yakult Brothers (BO3) - ESL Challenger China ",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Cloud Rising vs Team Tidebound (BO3) - ESL Challenger China Pl",
@@ -1552,9 +1552,9 @@
    ]
   }
  ],
- "events": 494,
- "markets": 2117,
- "markets_dropped_by_volume_floor": 3465,
+ "events": 492,
+ "markets": 2115,
+ "markets_dropped_by_volume_floor": 3458,
  "day_file": "data/2026/12/2026-12-20T08.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
