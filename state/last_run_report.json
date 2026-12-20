@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20T11:31:38Z",
+ "ts": "2026-12-20T11:52:17Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 30,
+   "events_returned": 29,
    "err": null
   },
   {
@@ -279,13 +279,13 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 2,
    "err": null
   },
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 18,
    "err": null
   },
   {
@@ -437,7 +437,7 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - CIS Battle Group Stage",
+    "t": "Dota 2: Rostikfacekid Club vs Stariy Bog Club (BO3) - Winline Star Ser",
     "closed": false
    }
   ],
@@ -491,10 +491,6 @@
     "closed": false
    },
    {
-    "t": "Valorant: MeatZn vs Sharper Esport (BO5) - VCT Pacific Kickoff - Last ",
-    "closed": false
-   },
-   {
     "t": "Valorant: Gentle Mates vs Eintracht Frankfurt (BO5) - Project Blender ",
     "closed": false
    },
@@ -504,6 +500,10 @@
    },
    {
     "t": "Valorant: FUT Esports vs BBL Esports (BO3) - TESFED Turkish Cup Playof",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Misa Esports vs Fire Flux Esports (BO3) - Spike Series Conve",
     "closed": false
    }
   ],
@@ -939,13 +939,33 @@
   ],
   "search:VCT Americas": [
    {
-    "t": "Valorant: MeatZn vs Sharper Esport (BO5) - VCT Pacific Kickoff - Last ",
+    "t": "Valorant Region to Win an International in 2027",
+    "closed": false
+   },
+   {
+    "t": "Puerto Rico vs. Uruguay",
     "closed": false
    }
   ],
   "search:VCT Pacific": [
    {
-    "t": "Valorant: MeatZn vs Sharper Esport (BO5) - VCT Pacific Kickoff - Last ",
+    "t": "Life Pacific Warriors vs. Loyola Marymount Lions (W)",
+    "closed": false
+   },
+   {
+    "t": "Pacific Tigers vs. Sacramento State Hornets",
+    "closed": false
+   },
+   {
+    "t": "Pacific Tigers vs. Denver Pioneers (W)",
+    "closed": false
+   },
+   {
+    "t": "Santa Clara Broncos vs. Pacific Tigers",
+    "closed": false
+   },
+   {
+    "t": "Life Pacific Warriors vs. San Diego State Aztecs",
     "closed": false
    }
   ],
@@ -987,11 +1007,11 @@
     "closed": false
    },
    {
-    "t": "HLTV Awards 2026: Team of the Year",
+    "t": "LEC 2027 Season Winner",
     "closed": false
    },
    {
-    "t": "LEC 2027 Season Winner",
+    "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    },
    {
@@ -1196,6 +1216,8 @@
   "search:Team Spirit",
   "search:The International",
   "search:United21",
+  "search:VCT Americas",
+  "search:VCT Pacific",
   "search:Valorant",
   "search:Vitality"
  ],
@@ -1520,9 +1542,9 @@
    ]
   }
  ],
- "events": 494,
- "markets": 2104,
- "markets_dropped_by_volume_floor": 3451,
+ "events": 508,
+ "markets": 2102,
+ "markets_dropped_by_volume_floor": 3469,
  "day_file": "data/2026/12/2026-12-20T11.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
