@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20T11:52:17Z",
+ "ts": "2026-12-20T12:11:27Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 47,
+   "events_returned": 45,
    "err": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 45,
    "err": null
   },
   {
@@ -433,11 +433,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Cloud Rising vs Yakult Brothers.QuestionMark (BO3) - ESL Chall",
+    "t": "Dota 2: Rostikfacekid Club vs Stariy Bog Club (BO3) - Winline Star Ser",
     "closed": false
    },
    {
-    "t": "Dota 2: Rostikfacekid Club vs Stariy Bog Club (BO3) - Winline Star Ser",
+    "t": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - CIS Battle Group Stage",
     "closed": false
    }
   ],
@@ -456,7 +456,7 @@
    },
    {
     "t": "Counter-Strike: Phantom vs GLITCH (BO3) - European Pro League Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: ENCELADE vs POOHANK (BO3) - CCT Europe Contenders #12 ",
@@ -571,8 +571,24 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Dota 2: Cloud Rising vs Yakult Brothers.QuestionMark (BO3) - ESL Chall",
+    "t": "Will Caedrel Reach Challenger Before the End of the Year?",
     "closed": false
+   },
+   {
+    "t": "Will Caedrel reach Challenger before March 1, 2027?",
+    "closed": false
+   },
+   {
+    "t": "Sporting Hasselt vs. KSC Lokeren-Temse",
+    "closed": false
+   },
+   {
+    "t": "Koninklijke Lierse Sportkring vs. Jong KRC Genk",
+    "closed": false
+   },
+   {
+    "t": "BPL: Sylhet Strikers vs Chattogram Challengers (Game 1) - Most Sixes",
+    "closed": true
    }
   ],
   "search:PGL": [
@@ -722,7 +738,7 @@
   "search:European Pro League": [
    {
     "t": "Counter-Strike: Phantom vs GLITCH (BO3) - European Pro League Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: NAVI Junior vs QUAZAR (BO3) - European Pro League Play",
@@ -776,11 +792,11 @@
   "search:United21": [
    {
     "t": "Counter-Strike: KOMANDA vs BALU TEAM (BO3) - United21 Group C",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: MANA eSports vs ReThink (BO3) - United21 Group D",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: The Chosen Few vs THE GRIT (BO3) - United21 Group D",
@@ -929,11 +945,11 @@
     "closed": false
    },
    {
-    "t": "Will China invade Taiwan by June 30, 2027?",
+    "t": "China x Philippines military clash before 2027?",
     "closed": false
    },
    {
-    "t": "China GDP growth (Y/Y) in Q4 2026?",
+    "t": "Will China invade Taiwan by June 30, 2027?",
     "closed": false
    }
   ],
@@ -993,7 +1009,23 @@
   ],
   "search:ESL Pro League": [
    {
-    "t": "Dota 2: Cloud Rising vs Yakult Brothers.QuestionMark (BO3) - ESL Chall",
+    "t": "Belgium Pro League: Team to qualify for the 2027-28 UEFA Conference Le",
+    "closed": false
+   },
+   {
+    "t": "Belgium Pro League: Team to qualify for the 2027-28 UEFA Europa League",
+    "closed": false
+   },
+   {
+    "t": "Belgium Pro League: Team to qualify for the 2027-28 UEFA Champions Lea",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: NAVI Junior vs QUAZAR (BO3) - European Pro League Play",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Nice Try vs Fire Flux Esports (BO3) - European Pro Lea",
     "closed": false
    }
   ],
@@ -1121,11 +1153,11 @@
     "closed": false
    },
    {
-    "t": "HLTV Awards 2026: Team of the Year",
+    "t": "LEC 2027 Season Winner",
     "closed": false
    },
    {
-    "t": "LEC 2027 Season Winner",
+    "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    }
   ],
@@ -1191,11 +1223,12 @@
  "winning_sources": [
   "search:BLAST",
   "search:CCT Europe",
-  "search:CCT South America",
   "search:China National Tournament",
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
+  "search:ESL Challenger",
+  "search:ESL Pro League",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
   "search:European Pro League",
@@ -1542,10 +1575,10 @@
    ]
   }
  ],
- "events": 508,
- "markets": 2102,
- "markets_dropped_by_volume_floor": 3469,
- "day_file": "data/2026/12/2026-12-20T11.jsonl",
+ "events": 522,
+ "markets": 2114,
+ "markets_dropped_by_volume_floor": 3554,
+ "day_file": "data/2026/12/2026-12-20T12.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
