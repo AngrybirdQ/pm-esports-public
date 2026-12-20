@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20T12:11:27Z",
+ "ts": "2026-12-20T12:31:20Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 25,
+   "events_returned": 23,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 33,
+   "events_returned": 30,
    "err": null
   },
   {
@@ -455,11 +455,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Phantom vs GLITCH (BO3) - European Pro League Playoffs",
-    "closed": true
+    "t": "Counter-Strike: ENCELADE vs POOHANK (BO3) - CCT Europe Contenders #12 ",
+    "closed": false
    },
    {
-    "t": "Counter-Strike: ENCELADE vs POOHANK (BO3) - CCT Europe Contenders #12 ",
+    "t": "Counter-Strike: NAVI Junior vs QUAZAR (BO3) - European Pro League Play",
     "closed": false
    }
   ],
@@ -499,11 +499,11 @@
     "closed": false
    },
    {
-    "t": "Valorant: FUT Esports vs BBL Esports (BO3) - TESFED Turkish Cup Playof",
+    "t": "Valorant: Eternal Fire vs Pcific Esports (BO3) - TESFED Turkish Cup Pl",
     "closed": false
    },
    {
-    "t": "Valorant: Misa Esports vs Fire Flux Esports (BO3) - Spike Series Conve",
+    "t": "Valorant: FUT Esports vs BBL Esports (BO3) - TESFED Turkish Cup Playof",
     "closed": false
    }
   ],
@@ -593,11 +593,11 @@
   ],
   "search:PGL": [
    {
-    "t": "Will karrigan retire after the PGL Major Singapore 2026?",
+    "t": "Falcons lineup at PGL Bucharest 2027 includes...?",
     "closed": false
    },
    {
-    "t": "Falcons lineup at PGL Bucharest 2027 includes...?",
+    "t": "Will karrigan retire after the PGL Major Singapore 2026?",
     "closed": false
    },
    {
@@ -728,7 +728,7 @@
    },
    {
     "t": "ICC Cricket World Cup Qualifiers Playoff: Italy vs Jersey",
-    "closed": false
+    "closed": true
    },
    {
     "t": "ICC Cricket World Cup Qualifiers Playoff: Namibia vs UAE",
@@ -736,10 +736,6 @@
    }
   ],
   "search:European Pro League": [
-   {
-    "t": "Counter-Strike: Phantom vs GLITCH (BO3) - European Pro League Playoffs",
-    "closed": true
-   },
    {
     "t": "Counter-Strike: NAVI Junior vs QUAZAR (BO3) - European Pro League Play",
     "closed": false
@@ -754,6 +750,10 @@
    },
    {
     "t": "Counter-Strike: AaB Esport vs BIG Academy (BO3) - European Pro League ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: BIG Academy vs WRAITH PCIFIC (BO3) - European Pro Leag",
     "closed": false
    }
   ],
@@ -791,14 +791,6 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: KOMANDA vs BALU TEAM (BO3) - United21 Group C",
-    "closed": true
-   },
-   {
-    "t": "Counter-Strike: MANA eSports vs ReThink (BO3) - United21 Group D",
-    "closed": true
-   },
-   {
     "t": "Counter-Strike: The Chosen Few vs THE GRIT (BO3) - United21 Group D",
     "closed": false
    },
@@ -808,6 +800,14 @@
    },
    {
     "t": "Counter-Strike: Passion Academy vs LPH Gaming (BO3) - United21 Group A",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Passion Academy vs Sangal ALTERS (BO3) - United21 Grou",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: MANA eSports vs Kinoa (BO3) - United21 Playoffs",
     "closed": false
    }
   ],
@@ -1109,11 +1109,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
+    "t": "Falcons lineup at PGL Bucharest 2027 includes...?",
     "closed": false
    },
    {
-    "t": "Pro Football: Falcons 2026 Win Total",
+    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    }
   ],
@@ -1215,7 +1215,7 @@
     "closed": false
    },
    {
-    "t": "LCS 2027 Season Winner",
+    "t": "LCS 2027 Split 1: Winner",
     "closed": false
    }
   ]
@@ -1575,9 +1575,9 @@
    ]
   }
  ],
- "events": 522,
- "markets": 2114,
- "markets_dropped_by_volume_floor": 3554,
+ "events": 521,
+ "markets": 2107,
+ "markets_dropped_by_volume_floor": 3567,
  "day_file": "data/2026/12/2026-12-20T12.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
