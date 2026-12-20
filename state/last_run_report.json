@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20T18:31:41Z",
+ "ts": "2026-12-20T18:51:46Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 38,
    "err": null
   },
   {
@@ -123,7 +123,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 29,
+   "events_returned": 28,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 44,
+   "events_returned": 46,
    "err": null
   },
   {
@@ -421,8 +421,8 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: casinOK vs Team Lynx (BO3) - EPL Masters Group A",
-    "closed": true
+    "t": "Dota 2: Zero Tenacity vs 4Pirates (BO3) - CIS Battle Group Stage",
+    "closed": false
    },
    {
     "t": "Dota 2: HULIGANI vs casinOK (BO3) - EPL Masters Group A",
@@ -433,11 +433,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Zero Tenacity vs 4Pirates (BO3) - CIS Battle Group Stage",
+    "t": "Dota 2: Daxak Club vs Koma Club (BO3) - Winline Star Series Group B",
     "closed": false
    },
    {
-    "t": "Dota 2: Daxak Club vs Koma Club (BO3) - Winline Star Series Group B",
+    "t": "Dota 2: Spirit Academy vs MODUS (BO3) - EPL Masters Group B",
     "closed": false
    }
   ],
@@ -491,10 +491,6 @@
     "closed": false
    },
    {
-    "t": "Valorant: Nongshim RedForce vs QT DIG∞ (BO3) - Gwangju Esports Series ",
-    "closed": true
-   },
-   {
     "t": "Valorant: Trigon Titans vs Pcific Esports (BO3) - Spike Series Converg",
     "closed": false
    },
@@ -504,6 +500,10 @@
    },
    {
     "t": "Valorant: Eternal Fire vs Pcific Esports (BO3) - TESFED Turkish Cup Pl",
+    "closed": false
+   },
+   {
+    "t": "Valorant: Misa Esports vs Fire Flux Esports (BO3) - Spike Series Conve",
     "closed": false
    }
   ],
@@ -611,15 +611,15 @@
   ],
   "search:Worlds 2026": [
    {
-    "t": "ON Worlds 2026 Skin Champion",
-    "closed": false
-   },
-   {
     "t": "Xun Worlds 2026 Skin Champion",
     "closed": false
    },
    {
     "t": "Viper Worlds 2026 Skin Champion",
+    "closed": false
+   },
+   {
+    "t": "ON Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -791,6 +791,10 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: Fortress vs KOMANDA (BO3) - United21 Playoffs",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: Young Ninjas vs Fire Flux Esports (BO3) - United21 Pla",
     "closed": false
    },
@@ -800,10 +804,6 @@
    },
    {
     "t": "Counter-Strike: Passion Academy vs Sangal ALTERS (BO3) - United21 Grou",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: MANA eSports vs Kinoa (BO3) - United21 Playoffs",
     "closed": false
    }
   ],
@@ -1127,11 +1127,11 @@
     "closed": false
    },
    {
-    "t": "VALORANT Offseason: Demon1 Next Team",
+    "t": "CS2 Offseason: m0NESY Next Team",
     "closed": false
    },
    {
-    "t": "CS2 Offseason: m0NESY Next Team",
+    "t": "VALORANT Offseason: Skuba Next Team",
     "closed": false
    }
   ],
@@ -1571,9 +1571,9 @@
    ]
   }
  ],
- "events": 515,
- "markets": 2144,
- "markets_dropped_by_volume_floor": 3515,
+ "events": 517,
+ "markets": 2103,
+ "markets_dropped_by_volume_floor": 3523,
  "day_file": "data/2026/12/2026-12-20T18.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
