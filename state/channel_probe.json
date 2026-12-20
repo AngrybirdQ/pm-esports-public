@@ -2,63 +2,64 @@
  {
   "name": "pinnacle_api",
   "ok": false,
-  "ms": 81,
-  "err": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons"
+  "ms": 183,
+  "err": "HTTPError: HTTP Error 404: Not Found"
  },
  {
   "name": "pinnacle_guest_odds",
   "ok": false,
-  "ms": 22,
+  "ms": 71,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
  },
  {
   "name": "pinnacle_guest_matchups",
   "ok": false,
-  "ms": 15,
+  "ms": 69,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
  },
  {
   "name": "theoddsapi",
   "ok": false,
-  "ms": 113,
+  "ms": 210,
   "err": "HTTPError: HTTP Error 401: Unauthorized"
  },
  {
   "name": "sofascore_esports",
   "ok": false,
-  "ms": 76,
+  "ms": 119,
   "err": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "name": "bet365_home",
   "ok": false,
-  "ms": 70,
+  "ms": 100,
   "err": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "name": "marathonbet",
-  "ok": false,
-  "ms": 234,
-  "err": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons"
+  "ok": true,
+  "code": 200,
+  "ms": 338,
+  "head": "<!DOCTYPE html><html class=\"u-large-scrollbar u-theme-light\" lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-s"
  },
  {
   "name": "ggbench",
   "ok": false,
-  "ms": 255,
+  "ms": 537,
   "err": "HTTPError: HTTP Error 404: Not Found"
  },
  {
   "name": "polymarket_gamma",
   "ok": true,
   "code": 200,
-  "ms": 104,
+  "ms": 178,
   "head": "[{\"id\":\"2890\",\"ticker\":\"nba-will-the-mavericks-beat-the-grizzlies-by-more-than-5pt5-points-in-their-december-4-matchup\",\"slug\":\"nba-will-the-mavericks-beat-the-"
  },
  {
   "name": "kalshi",
   "ok": true,
   "code": 200,
-  "ms": 39,
-  "head": "{\"cursor\":\"CgwIhNad2QYQmPbDpgMSM0tYTVZFQ1JPU1NDQVRFR09SWTAtUzIwMjZKREtJU1E2QTI0VExNWVlXLVNWRE9SN1VITw\",\"markets\":[{\"allowed_leg_misses\":0,\"can_close_early\":true"
+  "ms": 109,
+  "head": "{\"cursor\":\"CgwI1N6d2QYQqO3jpQMSMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNlZQRUdZWFJEREpXS0hZT1AtMktFVEI1NlhW\",\"markets\":[{\"allowed_leg_misses\":0,\"can_close_early\":true,\""
  }
 ]
