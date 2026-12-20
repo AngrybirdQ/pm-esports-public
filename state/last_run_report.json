@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20T15:18:45Z",
+ "ts": "2026-12-20T15:33:01Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -213,7 +213,7 @@
   {
    "url": "search:Elisa Open Suomi",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 3,
    "err": null
   },
   {
@@ -426,7 +426,7 @@
    },
    {
     "t": "Dota 2: 7Hope eSports vs ggsel (BO3) - CIS Battle Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Stray Team vs Stariy bog Team (BO3) - 1win Streamers League #4",
@@ -451,11 +451,11 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: NAVI Junior vs QUAZAR (BO3) - European Pro League Play",
+    "t": "Counter-Strike: Inner Circle Esports vs B8 (BO3) - DraculaN Playoffs",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Inner Circle Esports vs B8 (BO3) - DraculaN Playoffs",
+    "t": "Counter-Strike: NAVI Junior vs QUAZAR (BO3) - European Pro League Play",
     "closed": false
    },
    {
@@ -777,7 +777,15 @@
   ],
   "search:Elisa Open Suomi": [
    {
-    "t": "2027 Women’s Australian Open Winner",
+    "t": "2027 PDC World Darts Championship Winner",
+    "closed": false
+   },
+   {
+    "t": "NHL Ted Lindsay Award Winner",
+    "closed": false
+   },
+   {
+    "t": "NHL Hart Memorial Trophy Winner",
     "closed": false
    }
   ],
@@ -1567,9 +1575,9 @@
    ]
   }
  ],
- "events": 517,
- "markets": 2062,
- "markets_dropped_by_volume_floor": 3324,
+ "events": 518,
+ "markets": 2118,
+ "markets_dropped_by_volume_floor": 3538,
  "day_file": "data/2026/12/2026-12-20T15.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
