@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T20:06:37Z",
+ "ts": "2026-12-21T20:27:34Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 34,
+   "events_returned": 46,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -422,15 +422,15 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: Yellow Submarine vs MODUS (BO3) - EPL Masters Group B",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Zero Tenacity vs Spirit Academy (BO3) - CIS Battle Group Stage",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Spirit Academy vs Inner Circle (BO3) - EPL Masters Group B",
     "closed": false
+   },
+   {
+    "t": "Dota 2: Zero Tenacity vs Spirit Academy (BO3) - CIS Battle Group Stage",
+    "closed": true
    },
    {
     "t": "Dota 2: Stray Team vs gpk Team (BO3) - 1win Streamers League #4 Playof",
@@ -459,7 +459,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: ENCELADE vs POOHANK (BO3) - CCT Europe Contenders #12 ",
+    "t": "Counter-Strike: VOIT vs Passion Academy (BO3) - United21 Playoffs",
     "closed": false
    }
   ],
@@ -487,10 +487,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: Eternal Fire vs Pcific Esports (BO3) - TESFED Turkish Cup Pl",
-    "closed": false
-   },
-   {
     "t": "Will Boaster Retire from Professional VALORANT in 2026?",
     "closed": false
    },
@@ -504,6 +500,10 @@
    },
    {
     "t": "Will TenZ return to professional VALORANT in 2027?",
+    "closed": false
+   },
+   {
+    "t": "Will stax retire from professional VALORANT in 2026?",
     "closed": false
    }
   ],
@@ -801,10 +801,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: ENCELADE vs POOHANK (BO3) - CCT Europe Contenders #12 ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    },
@@ -814,6 +810,10 @@
    },
    {
     "t": "Counter-Strike: HyperSpirit vs Atreides (BO3) - CCT Europe Closed Qual",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: mixmix vs CYBERSHOKE Prospects (BO3) - CCT Europe Cont",
     "closed": false
    }
   ],
@@ -1559,9 +1559,9 @@
    ]
   }
  ],
- "events": 481,
- "markets": 1885,
- "markets_dropped_by_volume_floor": 3091,
+ "events": 490,
+ "markets": 1931,
+ "markets_dropped_by_volume_floor": 3088,
  "day_file": "data/2026/12/2026-12-21T20.jsonl",
  "retention_removed_files": 119,
  "status": "ok"
