@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T16:17:56Z",
+ "ts": "2026-12-21T16:36:27Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 17,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -422,6 +422,10 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: Team Lynx vs HULIGANI (BO3) - EPL Masters Group A",
+    "closed": true
+   },
+   {
+    "t": "Dota 2: Yellow Submarine vs MODUS (BO3) - EPL Masters Group B",
     "closed": false
    },
    {
@@ -434,10 +438,6 @@
    },
    {
     "t": "Dota 2: Cooman Club vs Daxak Club (BO3) - Winline Star Series Group B",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Stariy Bog Club vs Recrent Club (BO3) - Winline Star Series Gr",
     "closed": false
    }
   ],
@@ -452,7 +452,7 @@
    },
    {
     "t": "Counter-Strike: GLITCH vs NAVI Junior (BO3) - European Pro League Play",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Team OverDrive vs Team Aunkere (BO3) - BetBoom Streame",
@@ -517,11 +517,11 @@
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 MVP",
+    "t": "NBA: 2026-27 Rookie of the Year",
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 Rookie of the Year",
+    "t": "NBA: 2026-27 MVP",
     "closed": false
    },
    {
@@ -737,7 +737,7 @@
   ],
   "search:European Pro League": [
    {
-    "t": "Counter-Strike: GLITCH vs NAVI Junior (BO3) - European Pro League Play",
+    "t": "Counter-Strike: Nice Try vs GLITCH (BO3) - European Pro League Playoff",
     "closed": false
    },
    {
@@ -1013,11 +1013,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: GLITCH vs NAVI Junior (BO3) - European Pro League Play",
+    "t": "Counter-Strike: Imperial Academy vs AaB Esport (BO3) - European Pro Le",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Imperial Academy vs AaB Esport (BO3) - European Pro Le",
+    "t": "Counter-Strike: AaB Esport vs BIG Academy (BO3) - European Pro League ",
     "closed": false
    }
   ],
@@ -1568,8 +1568,8 @@
   }
  ],
  "events": 489,
- "markets": 1993,
- "markets_dropped_by_volume_floor": 3270,
+ "markets": 2006,
+ "markets_dropped_by_volume_floor": 3265,
  "day_file": "data/2026/12/2026-12-21T16.jsonl",
  "retention_removed_files": 119,
  "status": "ok"
