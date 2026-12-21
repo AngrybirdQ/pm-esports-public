@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T12:11:36Z",
+ "ts": "2026-12-21T12:31:38Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 20,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 29,
+   "events_returned": 28,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 44,
+   "events_returned": 40,
    "err": null
   },
   {
@@ -451,15 +451,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Nice Try vs Fire Flux Esports (BO3) - European Pro Lea",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: GLITCH vs NAVI Junior (BO3) - European Pro League Play",
     "closed": false
    },
    {
     "t": "Counter-Strike: Bad Beavers vs The Chosen Few (BO3) - United21 Playoff",
+    "closed": false
+   },
+   {
+    "t": "Will s1mple retire from professional Counter-Strike in 2026?",
     "closed": false
    }
   ],
@@ -737,15 +737,7 @@
   ],
   "search:European Pro League": [
    {
-    "t": "Counter-Strike: Nice Try vs Fire Flux Esports (BO3) - European Pro Lea",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: GLITCH vs NAVI Junior (BO3) - European Pro League Play",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: BOJONG vs MANA eSports (BO3) - European Pro League Reg",
     "closed": false
    },
    {
@@ -754,6 +746,14 @@
    },
    {
     "t": "Counter-Strike: AaB Esport vs BIG Academy (BO3) - European Pro League ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: BIG Academy vs WRAITH PCIFIC (BO3) - European Pro Leag",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Prestige vs BIG Academy (BO3) - European Pro League Re",
     "closed": false
    }
   ],
@@ -1013,11 +1013,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Nice Try vs Fire Flux Esports (BO3) - European Pro Lea",
+    "t": "Counter-Strike: GLITCH vs NAVI Junior (BO3) - European Pro League Play",
     "closed": false
    },
    {
-    "t": "Counter-Strike: GLITCH vs NAVI Junior (BO3) - European Pro League Play",
+    "t": "Counter-Strike: Imperial Academy vs AaB Esport (BO3) - European Pro Le",
     "closed": false
    }
   ],
@@ -1567,9 +1567,9 @@
    ]
   }
  ],
- "events": 500,
- "markets": 2014,
- "markets_dropped_by_volume_floor": 3267,
+ "events": 495,
+ "markets": 2008,
+ "markets_dropped_by_volume_floor": 3264,
  "day_file": "data/2026/12/2026-12-21T12.jsonl",
  "retention_removed_files": 119,
  "status": "ok"
