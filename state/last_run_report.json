@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T14:56:21Z",
+ "ts": "2026-12-22T15:16:27Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -8,6 +8,12 @@
   },
   {
    "url": "tag_slug=esports",
+   "ok": false,
+   "events_returned": 0,
+   "err": "HTTP 406: HTTP Error 406: Not Acceptable"
+  },
+  {
+   "url": "tag_id[esports]",
    "ok": false,
    "events_returned": 0,
    "err": "HTTP 406: HTTP Error 406: Not Acceptable"
@@ -98,6 +104,18 @@
   },
   {
    "url": "tag_slug=basketball",
+   "ok": false,
+   "events_returned": 0,
+   "err": "HTTP 406: HTTP Error 406: Not Acceptable"
+  },
+  {
+   "url": "tag_slug=esports",
+   "ok": false,
+   "events_returned": 0,
+   "err": "HTTP 406: HTTP Error 406: Not Acceptable"
+  },
+  {
+   "url": "tag_id[esports]",
    "ok": false,
    "events_returned": 0,
    "err": "HTTP 406: HTTP Error 406: Not Acceptable"
@@ -417,7 +435,9 @@
  ],
  "errors": [],
  "stage": "snap",
- "tags_discovered": [],
+ "tags_discovered": [
+  "esports"
+ ],
  "search_samples": {
   "search:Dota 2": [
    {
@@ -1216,7 +1236,7 @@
   "search:Valorant",
   "search:Vitality"
  ],
- "n_event_queries": 58,
+ "n_event_queries": 61,
  "essential_slug_diag": [
   {
    "slug": "worlds-2026-winner",
@@ -1537,10 +1557,10 @@
    ]
   }
  ],
- "events": 438,
- "markets": 1899,
- "markets_dropped_by_volume_floor": 2982,
- "day_file": "data/2026/12/2026-12-22T14.jsonl",
+ "events": 439,
+ "markets": 1910,
+ "markets_dropped_by_volume_floor": 2974,
+ "day_file": "data/2026/12/2026-12-22T15.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
