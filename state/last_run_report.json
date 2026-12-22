@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T22:07:03Z",
+ "ts": "2026-12-22T22:26:57Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 29,
+   "events_returned": 32,
    "err": null
   },
   {
@@ -243,13 +243,13 @@
   {
    "url": "search:CCT Europe",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 4,
    "err": null
   },
   {
    "url": "search:CCT South America",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 4,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 8,
    "err": null
   },
   {
@@ -441,10 +441,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: V vs Zero Tenacity (BO3) - EPL Masters Group A",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Stariy Bog Club vs Stray Club (BO3) - Winline Star Series Grou",
     "closed": false
    },
@@ -458,6 +454,10 @@
    },
    {
     "t": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - EPL Masters Group A",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Spirit Academy vs Legends Gaming (BO3) - CIS Battle Group Stag",
     "closed": false
    }
   ],
@@ -800,11 +800,21 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Favbet vs Oxuji Esports (BO3) - CCT Europe Series 1 Gr",
+    "t": "Counter-Strike: mixmix vs CYBERSHOKE Prospects (BO3) - CCT Europe Cont",
     "closed": false
    },
    {
-    "t": "Counter-Strike: HyperSpirit vs Atreides (BO3) - CCT Europe Closed Qual",
+    "t": "Counter-Strike: ENJOY vs LFO (BO3) - CCT Europe Contenders #4 Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: CYBERSHOKE Prospects vs ENJOY (BO3) - CCT Europe Conte",
+    "closed": false
+   }
+  ],
+  "search:CCT South America": [
+   {
+    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    },
    {
@@ -814,11 +824,9 @@
    {
     "t": "Counter-Strike: ENJOY vs LFO (BO3) - CCT Europe Contenders #4 Playoffs",
     "closed": false
-   }
-  ],
-  "search:CCT South America": [
+   },
    {
-    "t": "Counter-Strike: Imperial vs Alzon (BO3) - CCT South America Series #1 ",
+    "t": "Counter-Strike: CYBERSHOKE Prospects vs ENJOY (BO3) - CCT Europe Conte",
     "closed": false
    }
   ],
@@ -898,11 +906,11 @@
     "closed": false
    },
    {
-    "t": "PDC World Championship: Dirk van Duijvenbode vs Raymond van Barneveld",
+    "t": "PDC World Championship: Ross Smith vs Robert Owen",
     "closed": false
    },
    {
-    "t": "PDC World Championship: Ross Smith vs Robert Owen",
+    "t": "Pro Football: Team to advance to AFC Championship Game",
     "closed": false
    }
   ],
@@ -1570,8 +1578,8 @@
   }
  ],
  "events": 482,
- "markets": 2252,
- "markets_dropped_by_volume_floor": 3108,
+ "markets": 2257,
+ "markets_dropped_by_volume_floor": 3133,
  "day_file": "data/2026/12/2026-12-22T22.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
