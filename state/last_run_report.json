@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T06:22:10Z",
+ "ts": "2026-12-22T06:51:36Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -147,7 +147,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -201,7 +201,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -231,7 +231,7 @@
   {
    "url": "search:CCT South America",
    "ok": true,
-   "events_returned": 2,
+   "events_returned": 1,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 31,
+   "events_returned": 29,
    "err": null
   },
   {
@@ -583,11 +583,11 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Vasco Esports vs Crashers (BO3) - CCT South America Ch",
-    "closed": false
+    "t": "WPL: Royal Challengers Bengaluru Women vs Delhi Capitals Women - Toss ",
+    "closed": true
    },
    {
-    "t": "WPL: Royal Challengers Bengaluru Women vs Delhi Capitals Women - Toss ",
+    "t": "WPL: Royal Challengers Bengaluru Women vs Delhi Capitals Women - Team ",
     "closed": true
    }
   ],
@@ -745,15 +745,15 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: AaB Esport vs BIG Academy (BO3) - European Pro League ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: BIG Academy vs Kinoa (BO3) - European Pro League Regul",
     "closed": false
    },
    {
-    "t": "Counter-Strike: ENCE vs Prestige (BO3) - European Pro League Regular G",
+    "t": "Counter-Strike: Prestige vs ALGO Esports (BO3) - European Pro League R",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: ALGO Esports vs SINQU (BO3) - European Pro League Regu",
     "closed": false
    }
   ],
@@ -783,11 +783,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: against All authority vs INFURITY Gaming (BO3) - Unite",
+    "t": "Counter-Strike: Passion Academy vs ReThink (BO3) - United21 Playoffs",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Passion Academy vs LPH Gaming (BO3) - United21 Group A",
+    "t": "Counter-Strike: Sangal ALTERS vs INFURITY Gaming (BO3) - United21 Grou",
     "closed": false
    }
   ],
@@ -816,10 +816,6 @@
   "search:CCT South America": [
    {
     "t": "Counter-Strike: Imperial vs Alzon (BO3) - CCT South America Series #1 ",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: Vasco Esports vs Crashers (BO3) - CCT South America Ch",
     "closed": false
    }
   ],
@@ -1207,7 +1203,6 @@
   "search:Counter-Strike",
   "search:Dota 2",
   "search:ESEA",
-  "search:ESL Challenger",
   "search:ESL Pro League",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
@@ -1554,9 +1549,9 @@
    ]
   }
  ],
- "events": 462,
- "markets": 1919,
- "markets_dropped_by_volume_floor": 3052,
+ "events": 455,
+ "markets": 1926,
+ "markets_dropped_by_volume_floor": 3046,
  "day_file": "data/2026/12/2026-12-22T06.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
