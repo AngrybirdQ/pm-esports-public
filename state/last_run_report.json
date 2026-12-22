@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T14:07:10Z",
+ "ts": "2026-12-22T14:26:14Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -117,7 +117,7 @@
   {
    "url": "search:League of Legends",
    "ok": true,
-   "events_returned": 31,
+   "events_returned": 30,
    "err": null
   },
   {
@@ -219,7 +219,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -303,7 +303,7 @@
   {
    "url": "search:Vitality",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -333,13 +333,13 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
    "url": "search:G2",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 17,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -452,7 +452,7 @@
    },
    {
     "t": "Counter-Strike: Invicta vs Esport Academy Copenhagen (BO3) - United21 ",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Counter-Strike: Team chopper vs Team Aunkere (BO3) - BetBoom Streamers",
@@ -481,7 +481,7 @@
     "closed": false
    },
    {
-    "t": "LoL Offseason: Diable Next Team",
+    "t": "LEC Winter 2027: Winner",
     "closed": false
    }
   ],
@@ -759,10 +759,6 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: Invicta vs Esport Academy Copenhagen (BO3) - United21 ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: The Chosen Few vs Fortress (BO3) - United21 Playoffs",
     "closed": false
    },
@@ -776,6 +772,10 @@
    },
    {
     "t": "Counter-Strike: Sangal ALTERS vs INFURITY Gaming (BO3) - United21 Grou",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: KUUSAMO.gg vs LPH Gaming (BO3) - United21 Playoffs",
     "closed": false
    }
   ],
@@ -901,6 +901,10 @@
     "closed": false
    },
    {
+    "t": "China x Philippines military clash before 2027?",
+    "closed": false
+   },
+   {
     "t": "NVIDIA resumes China AI chip shipments by...?",
     "closed": false
    },
@@ -910,10 +914,6 @@
    },
    {
     "t": "China blockades Taiwan by...?",
-    "closed": false
-   },
-   {
-    "t": "China GDP growth (Y/Y) in Q4 2026?",
     "closed": false
    }
   ],
@@ -999,10 +999,6 @@
     "closed": false
    },
    {
-    "t": "LoL Offseason: Diable Next Team",
-    "closed": false
-   },
-   {
     "t": "LEC Winter 2027: Winner",
     "closed": false
    },
@@ -1012,6 +1008,10 @@
    },
    {
     "t": "LEC 2027 Season Winner",
+    "closed": false
+   },
+   {
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ],
@@ -1113,15 +1113,15 @@
     "closed": false
    },
    {
-    "t": "LoL Offseason: Diable Next Team",
-    "closed": false
-   },
-   {
     "t": "LEC Winter 2027: Winner",
     "closed": false
    },
    {
     "t": "HLTV Awards 2026: Team of the Year",
+    "closed": false
+   },
+   {
+    "t": "LEC 2027 Season Winner",
     "closed": false
    }
   ],
@@ -1143,7 +1143,7 @@
     "closed": false
    },
    {
-    "t": "LoL Offseason: Diable Next Team",
+    "t": "LEC Winter 2027: Winner",
     "closed": false
    }
   ],
@@ -1167,10 +1167,6 @@
     "closed": true
    },
    {
-    "t": "LoL Offseason: Diable Next Team",
-    "closed": false
-   },
-   {
     "t": "LCS 2027 Split 1: Winner",
     "closed": false
    },
@@ -1180,6 +1176,10 @@
    },
    {
     "t": "LCS 2027 Season Winner",
+    "closed": false
+   },
+   {
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ]
@@ -1537,9 +1537,9 @@
    ]
   }
  ],
- "events": 441,
- "markets": 1930,
- "markets_dropped_by_volume_floor": 2995,
+ "events": 439,
+ "markets": 1904,
+ "markets_dropped_by_volume_floor": 2982,
  "day_file": "data/2026/12/2026-12-22T14.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
