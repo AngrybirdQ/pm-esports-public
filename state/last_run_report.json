@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T23:06:53Z",
+ "ts": "2026-12-22T23:27:33Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 32,
+   "events_returned": 31,
    "err": null
   },
   {
@@ -441,10 +441,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Stariy Bog Club vs Stray Club (BO3) - Winline Star Series Grou",
-    "closed": false
-   },
-   {
     "t": "Dota 2: potn9ki vs V (BO3) - Esports Pro Circuit  Seed Stage Group B",
     "closed": false
    },
@@ -458,6 +454,10 @@
    },
    {
     "t": "Dota 2: Spirit Academy vs Legends Gaming (BO3) - CIS Battle Group Stag",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Yellow Submarine vs ggsel (BO3) - CIS Battle Group Stage",
     "closed": false
    }
   ],
@@ -1578,8 +1578,8 @@
   }
  ],
  "events": 481,
- "markets": 2253,
- "markets_dropped_by_volume_floor": 3147,
+ "markets": 2250,
+ "markets_dropped_by_volume_floor": 3180,
  "day_file": "data/2026/12/2026-12-22T23.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
