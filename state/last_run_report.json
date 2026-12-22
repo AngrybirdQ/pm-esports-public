@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T23:51:57Z",
+ "ts": "2026-12-22T00:21:15Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -105,7 +105,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 43,
+   "events_returned": 42,
    "err": null
   },
   {
@@ -189,7 +189,7 @@
   {
    "url": "search:Predator League",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 40,
+   "events_returned": 39,
    "err": null
   },
   {
@@ -421,10 +421,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Spirit Academy vs Inner Circle (BO3) - EPL Masters Group B",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Synapse vs Team Lynx (BO3) - Esports Pro Circuit  Seed St",
     "closed": false
    },
@@ -438,6 +434,10 @@
    },
    {
     "t": "Dota 2: HULIGANI vs Team Synapse (BO3) - EPL Masters Group A",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Yellow Submarine vs Spirit Academy (BO3) - CIS Battle Group St",
     "closed": false
    }
   ],
@@ -697,6 +697,10 @@
     "closed": false
    },
    {
+    "t": "Detroit Red Wings vs. Nashville Predators",
+    "closed": false
+   },
+   {
     "t": "NHL: 2027 Champion",
     "closed": false
    },
@@ -706,10 +710,6 @@
    },
    {
     "t": "NHL: Teams to Record 90+ Points",
-    "closed": false
-   },
-   {
-    "t": "NHL: Teams to Record 100+ Points",
     "closed": false
    }
   ],
@@ -745,15 +745,15 @@
     "closed": false
    },
    {
+    "t": "Counter-Strike: WRAITH PCIFIC vs Prestige (BO3) - European Pro League ",
+    "closed": false
+   },
+   {
     "t": "Counter-Strike: Imperial Academy vs AaB Esport (BO3) - European Pro Le",
     "closed": false
    },
    {
     "t": "Counter-Strike: AaB Esport vs BIG Academy (BO3) - European Pro League ",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: BIG Academy vs WRAITH PCIFIC (BO3) - European Pro Leag",
     "closed": false
    }
   ],
@@ -929,7 +929,7 @@
     "closed": false
    },
    {
-    "t": "China x Philippines military clash before 2027?",
+    "t": "US x China AI safety agreement by...?",
     "closed": false
    },
    {
@@ -1081,10 +1081,6 @@
   ],
   "search:Falcons": [
    {
-    "t": "Eastern Kentucky Colonels vs. Air Force Falcons",
-    "closed": false
-   },
-   {
     "t": "Saints vs. Falcons",
     "closed": false
    },
@@ -1098,6 +1094,10 @@
    },
    {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
+    "closed": false
+   },
+   {
+    "t": "Pro Football: Falcons 2026 Win Total",
     "closed": false
    }
   ],
@@ -1560,9 +1560,9 @@
   }
  ],
  "events": 481,
- "markets": 1941,
- "markets_dropped_by_volume_floor": 3120,
- "day_file": "data/2026/12/2026-12-21T23.jsonl",
- "retention_removed_files": 119,
+ "markets": 1926,
+ "markets_dropped_by_volume_floor": 3126,
+ "day_file": "data/2026/12/2026-12-22T00.jsonl",
+ "retention_removed_files": 122,
  "status": "ok"
 }
