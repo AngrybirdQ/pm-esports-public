@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T21:36:15Z",
+ "ts": "2026-12-22T21:51:15Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 33,
+   "events_returned": 30,
    "err": null
   },
   {
@@ -189,7 +189,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 0,
    "err": null
   },
   {
@@ -273,7 +273,7 @@
   {
    "url": "search:Asgard Championship",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 50,
    "err": null
   },
   {
@@ -657,12 +657,7 @@
     "closed": false
    }
   ],
-  "search:DreamLeague": [
-   {
-    "t": "Dota 2: Amaru Gaming vs Zero Tenacity (BO3) - DreamLeague Division 2 G",
-    "closed": false
-   }
-  ],
+  "search:DreamLeague": [],
   "search:LCK": [
    {
     "t": "LCK Cup 2027: Winner",
@@ -721,11 +716,11 @@
     "closed": false
    },
    {
-    "t": "Which teams will make the NHL Playoffs?",
+    "t": "NHL: Teams to Record 90+ Points",
     "closed": false
    },
    {
-    "t": "NHL: Teams to Record 90+ Points",
+    "t": "Which teams will make the NHL Playoffs?",
     "closed": false
    }
   ],
@@ -783,11 +778,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Bad Beavers vs KOMANDA (BO3) - United21 Playoffs",
+    "t": "Counter-Strike: VOIT vs Invicta (BO3) - United21 Playoffs",
     "closed": false
    },
    {
-    "t": "Counter-Strike: VOIT vs Invicta (BO3) - United21 Playoffs",
+    "t": "Counter-Strike: Bad Beavers vs KOMANDA (BO3) - United21 Playoffs",
     "closed": false
    },
    {
@@ -891,7 +886,23 @@
   ],
   "search:Asgard Championship": [
    {
-    "t": "Dota 2: Inner Circle vs Spirit Academy (BO3) - Asgard Championship Gro",
+    "t": "2027 PDC World Darts Championship Winner",
+    "closed": false
+   },
+   {
+    "t": "PDC World Championship: Gian van Veen vs Henry Coates",
+    "closed": false
+   },
+   {
+    "t": "PDC World Championship: Gary Anderson vs Michael Smith",
+    "closed": false
+   },
+   {
+    "t": "PDC World Championship: Dirk van Duijvenbode vs Raymond van Barneveld",
+    "closed": false
+   },
+   {
+    "t": "PDC World Championship: Ross Smith vs Robert Owen",
     "closed": false
    }
   ],
@@ -1205,6 +1216,7 @@
   ]
  },
  "winning_sources": [
+  "search:Asgard Championship",
   "search:BLAST",
   "search:CCT Europe",
   "search:China National Tournament",
@@ -1557,9 +1569,9 @@
    ]
   }
  ],
- "events": 442,
- "markets": 1931,
- "markets_dropped_by_volume_floor": 2956,
+ "events": 484,
+ "markets": 2257,
+ "markets_dropped_by_volume_floor": 3104,
  "day_file": "data/2026/12/2026-12-22T21.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
