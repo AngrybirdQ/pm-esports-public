@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T17:41:31Z",
+ "ts": "2026-12-23T18:02:05Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 22,
+   "events_returned": 25,
    "err": null
   },
   {
@@ -237,7 +237,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -441,15 +441,11 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Yellow Submarine vs ggsel (BO3) - CIS Battle Group Stage",
+    "t": "Dota 2: Zero Tenacity vs MODUS (BO3) - CIS Battle Group Stage",
     "closed": false
    },
    {
     "t": "Dota 2: Eclipse vs potn9ki (BO3) - Esports Pro Circuit  Seed Stage Gro",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Zero Tenacity vs MODUS (BO3) - CIS Battle Group Stage",
     "closed": false
    },
    {
@@ -458,6 +454,10 @@
    },
    {
     "t": "Dota 2: Team Synapse vs Spirit Academy (BO3) - Esports Pro Circuit  Se",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: HULIGANI vs Team Synapse (BO3) - EPL Masters Group A",
     "closed": false
    }
   ],
@@ -758,10 +758,6 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: Passion Academy vs Esport Academy Copenhagen (BO3) - U",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Bad Beavers vs KOMANDA (BO3) - United21 Playoffs",
     "closed": false
    },
@@ -775,6 +771,10 @@
    },
    {
     "t": "Counter-Strike: KUUSAMO.gg vs LPH Gaming (BO3) - United21 Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: ReThink vs XI Esport (BO3) - United21 Group D",
     "closed": false
    }
   ],
@@ -886,15 +886,15 @@
     "closed": false
    },
    {
-    "t": "PDC World Championship: Raymond Smith vs Alan Soutar",
-    "closed": false
-   },
-   {
     "t": "PDC World Championship: Wessel Nijman vs Max Hopp",
     "closed": false
    },
    {
     "t": "NCAA Football: Team to Make National Championship",
+    "closed": false
+   },
+   {
+    "t": "PDC World Championship: Damon Heta vs Dave Chisnall",
     "closed": false
    }
   ],
@@ -1124,15 +1124,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Natus Vincere vs CyberHero (BO3) - EPL Masters Playoffs",
+    "closed": false
+   },
+   {
     "t": "Honor of Kings: Natus Vincere vs Geekay Esports (BO5) - Honor of Kings",
     "closed": false
    },
    {
     "t": "LEC Winter 2027: Winner",
-    "closed": false
-   },
-   {
-    "t": "CS2 Offseason: insani Next Team",
     "closed": false
    }
   ],
@@ -1548,10 +1548,10 @@
    ]
   }
  ],
- "events": 444,
- "markets": 2249,
- "markets_dropped_by_volume_floor": 2913,
- "day_file": "data/2026/12/2026-12-23T17.jsonl",
+ "events": 446,
+ "markets": 2256,
+ "markets_dropped_by_volume_floor": 2940,
+ "day_file": "data/2026/12/2026-12-23T18.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
