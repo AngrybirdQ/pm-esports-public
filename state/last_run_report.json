@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T18:21:44Z",
+ "ts": "2026-12-23T18:41:38Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 26,
+   "events_returned": 28,
    "err": null
   },
   {
@@ -141,7 +141,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 22,
+   "events_returned": 21,
    "err": null
   },
   {
@@ -321,7 +321,7 @@
   {
    "url": "search:Vitality",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 20,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -485,15 +485,15 @@
   ],
   "search:League of Legends": [
    {
-    "t": "Will Caedrel Reach Challenger Before the End of the Year?",
-    "closed": false
-   },
-   {
     "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
     "closed": false
    },
    {
     "t": "Hall of Legends 2027 Inductee",
+    "closed": false
+   },
+   {
+    "t": "Will Caedrel Reach Challenger Before the End of the Year?",
     "closed": false
    },
    {
@@ -506,10 +506,6 @@
    }
   ],
   "search:Valorant": [
-   {
-    "t": "Valorant: Trigon Titans vs Misa Esports (BO3) - Spike Series Convergen",
-    "closed": true
-   },
    {
     "t": "Will Boaster Retire from Professional VALORANT in 2026?",
     "closed": false
@@ -524,6 +520,10 @@
    },
    {
     "t": "Will TenZ return to professional VALORANT in 2027?",
+    "closed": false
+   },
+   {
+    "t": "Will stax retire from professional VALORANT in 2026?",
     "closed": false
    }
   ],
@@ -1018,15 +1018,19 @@
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "CS2 Offseason: m0NESY Next Team",
     "closed": false
    },
    {
-    "t": "CS2 Offseason: m0NESY Next Team",
+    "t": "LEC 2027 Season Winner",
     "closed": false
    }
   ],
   "search:MOUZ": [
+   {
+    "t": "CS2 Offseason: m0NESY Next Team",
+    "closed": false
+   },
    {
     "t": "Will MOUZ Make a Roster Change by December 31?",
     "closed": false
@@ -1037,10 +1041,6 @@
    },
    {
     "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
-    "closed": false
-   },
-   {
-    "t": "CS2 Offseason: m0NESY Next Team",
     "closed": false
    },
    {
@@ -1548,9 +1548,9 @@
    ]
   }
  ],
- "events": 445,
- "markets": 2241,
- "markets_dropped_by_volume_floor": 2955,
+ "events": 460,
+ "markets": 2259,
+ "markets_dropped_by_volume_floor": 2964,
  "day_file": "data/2026/12/2026-12-23T18.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
