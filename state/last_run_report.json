@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-23T08:02:39Z",
+ "ts": "2026-12-23T08:22:04Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 32,
+   "events_returned": 33,
    "err": null
   },
   {
@@ -165,7 +165,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -445,11 +445,11 @@
     "closed": false
    },
    {
-    "t": "Dota 2: HULIGANI vs Team Synapse (BO3) - EPL Masters Group A",
+    "t": "Dota 2: Spirit Academy vs Legends Gaming (BO3) - CIS Battle Group Stag",
     "closed": false
    },
    {
-    "t": "Dota 2: Spirit Academy vs Legends Gaming (BO3) - CIS Battle Group Stag",
+    "t": "Dota 2: HULIGANI vs Team Synapse (BO3) - EPL Masters Group A",
     "closed": false
    },
    {
@@ -479,7 +479,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: DEPO vs Chaos Enforcers (BO1) - LG UltraGear Cup Group",
+    "t": "Counter-Strike: DNK vs LUNTIKI (BO3) - LG UltraGear Cup Group A",
     "closed": false
    }
   ],
@@ -533,6 +533,10 @@
     "closed": false
    },
    {
+    "t": "NBA: 2026-27 MVP",
+    "closed": false
+   },
+   {
     "t": "NBA: 2026-27 Rookie of the Year",
     "closed": false
    },
@@ -542,10 +546,6 @@
    },
    {
     "t": "NBA: 2026-27 Rebounds Per Game Leader",
-    "closed": false
-   },
-   {
-    "t": "NBA: Team to Make Playoffs",
     "closed": false
    }
   ],
@@ -591,6 +591,10 @@
   ],
   "search:ESL Challenger": [
    {
+    "t": "Dota 2: Xtreme Gaming vs Team Tidebound (BO3) - ESL Challenger China P",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Cloud Rising vs Team Resilience (BO3) - ESL Challenger China P",
     "closed": false
    }
@@ -619,11 +623,11 @@
     "closed": false
    },
    {
-    "t": "Xun Worlds 2026 Skin Champion",
+    "t": "ON Worlds 2026 Skin Champion",
     "closed": false
    },
    {
-    "t": "ON Worlds 2026 Skin Champion",
+    "t": "Xun Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -995,6 +999,10 @@
    }
   ],
   "search:ESL Pro League": [
+   {
+    "t": "Dota 2: Xtreme Gaming vs Team Tidebound (BO3) - ESL Challenger China P",
+    "closed": false
+   },
    {
     "t": "Dota 2: Cloud Rising vs Team Resilience (BO3) - ESL Challenger China P",
     "closed": false
@@ -1545,8 +1553,8 @@
   }
  ],
  "events": 460,
- "markets": 2273,
- "markets_dropped_by_volume_floor": 2964,
+ "markets": 2284,
+ "markets_dropped_by_volume_floor": 2963,
  "day_file": "data/2026/12/2026-12-23T08.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
