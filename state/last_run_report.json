@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T13:01:42Z",
+ "ts": "2026-12-24T13:21:27Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 27,
+   "events_returned": 25,
    "err": null
   },
   {
@@ -237,7 +237,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 6,
+   "events_returned": 5,
    "err": null
   },
   {
@@ -441,14 +441,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: RISE vs V (BO3) - EPL Masters Playoffs",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Zero Tenacity vs potn9ki (BO3) - Esports Pro Circuit  Seed Sta",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Lynx vs Spirit Academy (BO3) - Esports Pro Circuit  Seed ",
     "closed": false
    },
@@ -457,7 +449,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Koma Club vs Cooman Club (BO3) - Winline Star Series Group B",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Froglings vs Kalmychata (BO3) - EPL Masters Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: HULIGANI vs Team Synapse (BO3) - EPL Masters Group A",
     "closed": false
    }
   ],
@@ -471,15 +471,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Elimai Esports vs WW Team (BO3) - LG UltraGear Cup Pla",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: LUNTIKI vs Young27 (BO3) - LG UltraGear Cup Playoffs",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Bad Beavers vs KOMANDA (BO3) - United21 Playoffs",
+    "t": "Counter-Strike: WW Team vs LUNTIKI (BO3) - CyberClash Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: The Huns Esports vs Wept Xyloid Melancholy (BO3) - VOI",
     "closed": false
    }
   ],
@@ -537,11 +537,11 @@
     "closed": false
    },
    {
-    "t": "NBA: 2027 Western Conference Champion",
+    "t": "NBA: Team to Make Playoffs",
     "closed": false
    },
    {
-    "t": "NBA: Team to Make Playoffs",
+    "t": "NBA: 2027 Western Conference Champion",
     "closed": false
    },
    {
@@ -758,10 +758,6 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: Bad Beavers vs KOMANDA (BO3) - United21 Playoffs",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Passion Academy vs ReThink (BO3) - United21 Playoffs",
     "closed": false
    },
@@ -775,6 +771,10 @@
    },
    {
     "t": "Counter-Strike: ReThink vs XI Esport (BO3) - United21 Group D",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: STATE vs B8 Academy (BO3) - United21 Playoffs",
     "closed": false
    }
   ],
@@ -1548,9 +1548,9 @@
    ]
   }
  ],
- "events": 460,
- "markets": 2310,
- "markets_dropped_by_volume_floor": 2954,
+ "events": 455,
+ "markets": 2296,
+ "markets_dropped_by_volume_floor": 2957,
  "day_file": "data/2026/12/2026-12-24T13.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
