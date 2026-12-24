@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T21:57:39Z",
+ "ts": "2026-12-24T22:16:53Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 23,
+   "events_returned": 21,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -441,14 +441,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Natus Vincere vs CyberHero (BO3) - EPL Masters Playoffs",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Recrent Club vs Stray Club (BO3) - Winline Star Series Group A",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Spirit Academy vs ggsel (BO3) - CIS Battle Group Stage",
     "closed": false
    },
@@ -457,7 +449,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: RISE vs LEGION (BO3) - EPL Masters Playoffs",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Froglings vs CyberHero (BO3) - EPL Masters Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Zero Tenacity vs Monaspa (BO3) - CIS Battle Group Stage",
     "closed": false
    }
   ],
@@ -1014,11 +1014,11 @@
     "closed": false
    },
    {
-    "t": "LEC Winter 2027: Winner",
+    "t": "LEC 2027 Season Winner",
     "closed": false
    },
    {
-    "t": "LEC 2027 Season Winner",
+    "t": "LEC Winter 2027: Winner",
     "closed": false
    },
    {
@@ -1116,10 +1116,6 @@
   ],
   "search:Natus Vincere": [
    {
-    "t": "Dota 2: Natus Vincere vs CyberHero (BO3) - EPL Masters Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Kalmychata vs Natus Vincere (BO3) - EPL Masters Playoffs",
     "closed": false
    },
@@ -1133,6 +1129,10 @@
    },
    {
     "t": "Honor of Kings: Natus Vincere vs Geekay Esports (BO5) - Honor of Kings",
+    "closed": false
+   },
+   {
+    "t": "LEC Winter 2027: Winner",
     "closed": false
    }
   ],
@@ -1548,10 +1548,10 @@
    ]
   }
  ],
- "events": 452,
- "markets": 2280,
- "markets_dropped_by_volume_floor": 2963,
- "day_file": "data/2026/12/2026-12-24T21.jsonl",
+ "events": 450,
+ "markets": 2277,
+ "markets_dropped_by_volume_floor": 2966,
+ "day_file": "data/2026/12/2026-12-24T22.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
