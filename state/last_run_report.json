@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-25T15:36:11Z",
+ "ts": "2026-12-25T15:51:14Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 22,
+   "events_returned": 21,
    "err": null
   },
   {
@@ -279,7 +279,7 @@
   {
    "url": "search:BLAST Slam",
    "ok": true,
-   "events_returned": 2,
+   "events_returned": 1,
    "err": null
   },
   {
@@ -449,15 +449,15 @@
     "closed": false
    },
    {
-    "t": "Dota 2: Spirit Academy vs Legends Gaming (BO3) - Esports Pro Circuit  ",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Stariy Bog Club vs Daxak Club (BO3) - Winline Star Series Play",
     "closed": false
    },
    {
     "t": "Dota 2: Kalmychata vs Natus Vincere (BO3) - EPL Masters Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Team Lynx vs Pandilo Brothers (BO3) - Esports Pro Circuit  See",
     "closed": false
    }
   ],
@@ -900,11 +900,7 @@
   ],
   "search:BLAST Slam": [
    {
-    "t": "BLAST Bounty 2027 Season 1: Winner",
-    "closed": false
-   },
-   {
-    "t": "Natus Vincere lineup at BLAST Bounty 2027 Season 1 includes...?",
+    "t": "UEFA Champions League: League Phase Last Place",
     "closed": false
    }
   ],
@@ -1198,6 +1194,7 @@
  "winning_sources": [
   "search:Asgard Championship",
   "search:BLAST",
+  "search:BLAST Slam",
   "search:CCT Europe",
   "search:China National Tournament",
   "search:Counter-Strike",
@@ -1549,8 +1546,8 @@
   }
  ],
  "events": 437,
- "markets": 2276,
- "markets_dropped_by_volume_floor": 2948,
+ "markets": 2282,
+ "markets_dropped_by_volume_floor": 2951,
  "day_file": "data/2026/12/2026-12-25T15.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
