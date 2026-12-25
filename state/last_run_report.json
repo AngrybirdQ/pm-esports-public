@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-25T18:56:29Z",
+ "ts": "2026-12-25T19:16:08Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 20,
+   "events_returned": 18,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -441,10 +441,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Kalmychata vs Natus Vincere (BO3) - EPL Masters Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Yellow Submarine vs 4Pirates (BO3) - CIS Battle Group Stage",
     "closed": false
    },
@@ -453,11 +449,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Froglings vs CyberHero (BO3) - EPL Masters Playoffs",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Zero Tenacity vs Monaspa (BO3) - CIS Battle Group Stage",
     "closed": false
    },
    {
-    "t": "Dota 2: Froglings vs CyberHero (BO3) - EPL Masters Playoffs",
+    "t": "Dota 2: Team Lynx vs Pandilo Brothers (BO3) - Esports Pro Circuit  See",
     "closed": false
    }
   ],
@@ -475,11 +475,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: KOMANDA vs Esport Academy Copenhagen (BO3) - United21 ",
+    "t": "Counter-Strike: Lynn Vision vs Morningstar (BO3) - VOID Masters Group ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Lynn Vision vs Morningstar (BO3) - VOID Masters Group ",
+    "t": "Counter-Strike: KOMANDA vs Esport Academy Copenhagen (BO3) - United21 ",
     "closed": false
    }
   ],
@@ -1102,19 +1102,15 @@
     "closed": false
    },
    {
-    "t": "HLTV Awards 2026: Team of the Year",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    }
   ],
   "search:Natus Vincere": [
-   {
-    "t": "Dota 2: Kalmychata vs Natus Vincere (BO3) - EPL Masters Playoffs",
-    "closed": false
-   },
    {
     "t": "Honor of Kings: Natus Vincere vs Geekay Esports (BO5) - Honor of Kings",
     "closed": false
@@ -1129,6 +1125,10 @@
    },
    {
     "t": "LEC Winter 2027: Winner",
+    "closed": false
+   },
+   {
+    "t": "LEC 2027 Season Winner",
     "closed": false
    }
   ],
@@ -1178,11 +1178,11 @@
     "closed": false
    },
    {
-    "t": "HLTV Awards 2026: Team of the Year",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    },
    {
@@ -1545,10 +1545,10 @@
    ]
   }
  ],
- "events": 436,
- "markets": 2270,
- "markets_dropped_by_volume_floor": 2951,
- "day_file": "data/2026/12/2026-12-25T18.jsonl",
+ "events": 434,
+ "markets": 2261,
+ "markets_dropped_by_volume_floor": 2950,
+ "day_file": "data/2026/12/2026-12-25T19.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
