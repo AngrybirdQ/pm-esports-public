@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-26T20:31:30Z",
+ "ts": "2026-12-26T20:51:20Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 23,
+   "events_returned": 21,
    "err": null
   },
   {
@@ -441,15 +441,7 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Daxak Club vs GPK Club (BO3) - Winline Star Series Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: NS Club vs Stariy Bog Club (BO3) - Winline Star Series Playoff",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: MODUS vs ggsel (BO3) - CIS Battle Playoffs",
     "closed": false
    },
    {
@@ -457,8 +449,16 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Monaspa vs 4Pirates (BO3) - CIS Battle Playoffs",
+    "closed": false
+   },
+   {
     "t": "Dota 2: PlayTime vs HULIGANI (BO3) - 1win Essence Play-in Group B",
     "closed": false
+   },
+   {
+    "t": "Dota 2: Team Liquid vs. Team Tidebound",
+    "closed": true
    }
   ],
   "search:Counter-Strike": [
@@ -1006,11 +1006,11 @@
     "closed": false
    },
    {
-    "t": "LEC 2027 Season Winner",
+    "t": "LEC Winter 2027: Winner",
     "closed": false
    },
    {
-    "t": "LEC Winter 2027: Winner",
+    "t": "LEC 2027 Season Winner",
     "closed": false
    },
    {
@@ -1116,15 +1116,15 @@
     "closed": false
    },
    {
-    "t": "LEC 2027 Season Winner",
-    "closed": false
-   },
-   {
     "t": "LEC Winter 2027: Winner",
     "closed": false
    },
    {
     "t": "HLTV Awards 2026: Team of the Year",
+    "closed": false
+   },
+   {
+    "t": "CS2 Offseason: m0NESY Next Team",
     "closed": false
    }
   ],
@@ -1540,9 +1540,9 @@
    ]
   }
  ],
- "events": 441,
- "markets": 2367,
- "markets_dropped_by_volume_floor": 3101,
+ "events": 439,
+ "markets": 2323,
+ "markets_dropped_by_volume_floor": 3075,
  "day_file": "data/2026/12/2026-12-26T20.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
