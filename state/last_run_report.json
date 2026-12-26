@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-26T18:01:49Z",
+ "ts": "2026-12-26T18:21:35Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -457,7 +457,7 @@
     "closed": false
    },
    {
-    "t": "Dota 2: V vs Pandilo Brothers (BO3) - Esports Pro Circuit  Decider Sta",
+    "t": "Dota 2: MODUS vs ggsel (BO3) - CIS Battle Playoffs",
     "closed": false
    }
   ],
@@ -479,7 +479,7 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: mskLANERS vs VP.Prodigy (BO3) - GLuck Community RAVE P",
+    "t": "Counter-Strike: Lunacy Team vs APG (BO3) - GLuck Community RAVE Playof",
     "closed": false
    }
   ],
@@ -1024,23 +1024,19 @@
     "closed": false
    },
    {
-    "t": "HLTV Awards 2026: Team of the Year",
-    "closed": false
-   },
-   {
     "t": "CS2 Offseason: m0NESY Next Team",
     "closed": false
    },
    {
     "t": "PGL Bucharest 2027 Winner",
     "closed": false
+   },
+   {
+    "t": "HLTV Awards 2026: Team of the Year",
+    "closed": false
    }
   ],
   "search:Team Spirit": [
-   {
-    "t": "Will Team Spirit Make a Roster Change by December 31?",
-    "closed": true
-   },
    {
     "t": "Will Team Spirit sign a Deadlock roster before 2028?",
     "closed": false
@@ -1055,6 +1051,10 @@
    },
    {
     "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "closed": false
+   },
+   {
+    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
     "closed": false
    }
   ],
@@ -1170,15 +1170,15 @@
     "closed": false
    },
    {
-    "t": "HLTV Awards 2026: Team of the Year",
-    "closed": false
-   },
-   {
     "t": "LCS 2027 Split 1: Winner",
     "closed": false
    },
    {
     "t": "LCS 2027 Season Winner",
+    "closed": false
+   },
+   {
+    "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    }
   ]
@@ -1187,6 +1187,7 @@
   "search:Asgard Championship",
   "search:BLAST",
   "search:BLAST Slam",
+  "search:CCT Europe",
   "search:China National Tournament",
   "search:Counter-Strike",
   "search:Dota 2",
@@ -1537,8 +1538,8 @@
   }
  ],
  "events": 431,
- "markets": 2339,
- "markets_dropped_by_volume_floor": 3299,
+ "markets": 2333,
+ "markets_dropped_by_volume_floor": 3270,
  "day_file": "data/2026/12/2026-12-26T18.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
