@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-26T14:36:26Z",
+ "ts": "2026-12-26T14:51:34Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -165,7 +165,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -441,15 +441,7 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: RISE vs Froglings (BO3) - EPL Masters Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Team Resilience vs Team Tidebound (BO3) - ESL Challenger China",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: Yellow Submarine vs 4Pirates (BO3) - CIS Battle Playoffs",
     "closed": false
    },
    {
@@ -457,7 +449,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Yellow Submarine vs 4Pirates (BO3) - CIS Battle Playoffs",
+    "closed": false
+   },
+   {
     "t": "Dota 2: NS Club vs Stariy Bog Club (BO3) - Winline Star Series Playoff",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Zero Tenacity vs Spirit Academy (BO3) - CIS Battle Playoffs",
     "closed": false
    }
   ],
@@ -545,7 +545,7 @@
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 Eastern Conference #1 Seed",
+    "t": "NBA: 2027 Eastern Conference Champion",
     "closed": false
    }
   ],
@@ -592,6 +592,10 @@
   "search:ESL Challenger": [
    {
     "t": "Dota 2: Team Resilience vs Team Tidebound (BO3) - ESL Challenger China",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Xtreme Gaming vs Team Tidebound (BO5) - ESL Challenger China P",
     "closed": false
    }
   ],
@@ -882,7 +886,7 @@
     "closed": false
    },
    {
-    "t": "Honor of Kings: Influence Rage vs BOOM Esports (BO5) - Honor of Kings ",
+    "t": "United Rugby Championship: Dragons vs Cardiff Rugby",
     "closed": false
    },
    {
@@ -989,6 +993,10 @@
   "search:ESL Pro League": [
    {
     "t": "Dota 2: Team Resilience vs Team Tidebound (BO3) - ESL Challenger China",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Xtreme Gaming vs Team Tidebound (BO5) - ESL Challenger China P",
     "closed": false
    }
   ],
@@ -1538,8 +1546,8 @@
   }
  ],
  "events": 439,
- "markets": 2298,
- "markets_dropped_by_volume_floor": 3336,
+ "markets": 2303,
+ "markets_dropped_by_volume_floor": 3341,
  "day_file": "data/2026/12/2026-12-26T14.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
