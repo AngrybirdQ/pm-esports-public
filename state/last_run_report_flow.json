@@ -1,22 +1,17 @@
 {
- "ts": "2026-12-26T08:11:11Z",
+ "ts": "2026-12-26T08:26:06Z",
  "sources": [],
  "errors": [
-  "API-DEPRECATED 34 urls: 410 https://clob.polymarket.com/prices-history?market=713592411702576503756426098246834028557292256952431219611825"
+  "API-DEPRECATED 34 urls: 410 https://clob.polymarket.com/prices-history?market=562058729966841714529359044497773196609595442128444256789947"
  ],
  "stage": "flow",
- "markets": 2284,
+ "markets": 2283,
  "trades_markets_queried": 173,
  "trades_watchlist_markets": 115,
- "trades_collected": 1109,
- "anomalies_detected": 54,
- "anomalies_new": 54,
+ "trades_collected": 1248,
+ "anomalies_detected": 28,
+ "anomalies_new": 28,
  "history_debug": [
-  {
-   "cid": "0x0193e105",
-   "pts": 0,
-   "variant": "none"
-  },
   {
    "cid": "0x013e1d2c",
    "pts": 0,
@@ -51,24 +46,25 @@
    "cid": "0x0197efc0",
    "pts": 0,
    "variant": "none"
+  },
+  {
+   "cid": "0x01f39031",
+   "pts": 0,
+   "variant": "none"
   }
  ],
  "history_conditions_new": 0,
- "books_errors": [
-  "7135924117: HTTP 404 (api deprecated)",
-  "7135924117: HTTP 404 (api deprecated)"
- ],
- "books_markets": 147,
- "books_rows": 274,
+ "books_markets": 146,
+ "books_rows": 276,
  "status": "ok",
  "api_deprecated": [
-  "410 https://clob.polymarket.com/prices-history?market=713592411702576503756426098246834028557292256952431219611825",
   "410 https://clob.polymarket.com/prices-history?market=562058729966841714529359044497773196609595442128444256789947",
   "410 https://clob.polymarket.com/prices-history?market=841510590484379069836686338773200731682594503467240981452264",
   "410 https://clob.polymarket.com/prices-history?market=633849327503239103866898803047775693120202969136533278313705",
   "410 https://clob.polymarket.com/prices-history?market=635501261055881878970073907840205515394768534215238383184585",
   "410 https://clob.polymarket.com/prices-history?market=553817463890320377305120981895650649068873374712218123644882",
   "410 https://clob.polymarket.com/prices-history?market=590808622153459528488695532956839562639952138257204329999300",
-  "410 https://clob.polymarket.com/prices-history?market=720761472305063439595262941551608920260504798539947526651137"
+  "410 https://clob.polymarket.com/prices-history?market=720761472305063439595262941551608920260504798539947526651137",
+  "410 https://clob.polymarket.com/prices-history?market=882651872977879891868480325764091713971845083343052421292586"
  ]
 }
