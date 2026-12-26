@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-26T20:01:27Z",
+ "ts": "2026-12-26T20:16:43Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -297,7 +297,7 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 2,
+   "events_returned": 3,
    "err": null
   },
   {
@@ -508,7 +508,7 @@
   "search:Valorant": [
    {
     "t": "Valorant: Pcific Esports vs Trigon Titans (BO5) - Spike Series Converg",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Valorant: FUT Esports vs Eternal Fire (BO5) - TESFED Turkish Cup Playo",
@@ -933,6 +933,10 @@
    }
   ],
   "search:VCT Americas": [
+   {
+    "t": "What will Trump say during the Shield of the Americas dinner?",
+    "closed": false
+   },
    {
     "t": "Valorant Region to Win an International in 2027",
     "closed": false
@@ -1537,8 +1541,8 @@
   }
  ],
  "events": 436,
- "markets": 2376,
- "markets_dropped_by_volume_floor": 3125,
+ "markets": 2362,
+ "markets_dropped_by_volume_floor": 3116,
  "day_file": "data/2026/12/2026-12-26T20.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
