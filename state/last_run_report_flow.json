@@ -1,16 +1,16 @@
 {
- "ts": "2026-12-27T15:17:39Z",
+ "ts": "2026-12-27T15:36:32Z",
  "sources": [],
  "errors": [
-  "API-DEPRECATED 29 urls: 410 https://clob.polymarket.com/prices-history?market=750280230378112983072732680137269347022477757314090813230703"
+  "API-DEPRECATED 31 urls: 410 https://clob.polymarket.com/prices-history?market=750280230378112983072732680137269347022477757314090813230703"
  ],
  "stage": "flow",
- "markets": 2456,
- "trades_markets_queried": 141,
+ "markets": 2449,
+ "trades_markets_queried": 149,
  "trades_watchlist_markets": 52,
- "trades_collected": 3163,
- "anomalies_detected": 123,
- "anomalies_new": 123,
+ "trades_collected": 3319,
+ "anomalies_detected": 74,
+ "anomalies_new": 74,
  "history_debug": [
   {
    "cid": "0x01a8a4c0",
@@ -62,12 +62,10 @@
   "5225490476: HTTP 404 (api deprecated)",
   "5225490476: HTTP 404 (api deprecated)",
   "4621141781: HTTP 404 (api deprecated)",
-  "4621141781: HTTP 404 (api deprecated)",
-  "5425857053: HTTP 404 (api deprecated)",
-  "5425857053: HTTP 404 (api deprecated)"
+  "4621141781: HTTP 404 (api deprecated)"
  ],
  "books_markets": 74,
- "books_rows": 116,
+ "books_rows": 104,
  "status": "ok",
  "api_deprecated": [
   "410 https://clob.polymarket.com/prices-history?market=750280230378112983072732680137269347022477757314090813230703",
