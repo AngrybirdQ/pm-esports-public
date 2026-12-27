@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-27T20:16:37Z",
+ "ts": "2026-12-27T20:31:40Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -351,7 +351,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -442,7 +442,7 @@
   "search:Dota 2": [
    {
     "t": "Dota 2: LEGION vs Yellow Submarine (BO3) - EPL Masters Playoffs",
-    "closed": false
+    "closed": true
    },
    {
     "t": "Dota 2: Spirit Academy vs ggsel (BO3) - CIS Battle Playoffs",
@@ -930,7 +930,7 @@
     "closed": false
    },
    {
-    "t": "FIDE World Blitz Championship Winner 2026",
+    "t": "PDC World Championship: Luke Littler vs Scott Williams",
     "closed": false
    }
   ],
@@ -1066,15 +1066,15 @@
     "closed": false
    },
    {
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "closed": false
+   },
+   {
     "t": "LEC Winter 2027: Winner",
     "closed": false
    },
    {
     "t": "LEC 2027 Season Winner",
-    "closed": false
-   },
-   {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ],
@@ -1168,6 +1168,10 @@
   ],
   "search:Natus Vincere": [
    {
+    "t": "Dota 2: Natus Vincere vs LEGION (BO5) - EPL Masters Playoffs",
+    "closed": false
+   },
+   {
     "t": "Will Natus Vincere Make a Roster Change by December 31?",
     "closed": false
    },
@@ -1181,10 +1185,6 @@
    },
    {
     "t": "LEC Winter 2027: Winner",
-    "closed": false
-   },
-   {
-    "t": "CS2 Offseason: insani Next Team",
     "closed": false
    }
   ],
@@ -1202,11 +1202,11 @@
     "closed": false
    },
    {
-    "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
     "closed": false
    }
   ],
@@ -1600,9 +1600,9 @@
    ]
   }
  ],
- "events": 480,
- "markets": 2581,
- "markets_dropped_by_volume_floor": 3385,
+ "events": 479,
+ "markets": 2587,
+ "markets_dropped_by_volume_floor": 3396,
  "day_file": "data/2026/12/2026-12-27T20.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
