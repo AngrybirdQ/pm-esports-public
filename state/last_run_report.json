@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-27T20:31:40Z",
+ "ts": "2026-12-27T20:52:24Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -441,14 +441,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: LEGION vs Yellow Submarine (BO3) - EPL Masters Playoffs",
-    "closed": true
-   },
-   {
-    "t": "Dota 2: Spirit Academy vs ggsel (BO3) - CIS Battle Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit",
     "closed": false
    },
@@ -458,6 +450,14 @@
    },
    {
     "t": "Dota 2: GPK Club vs Daxak Club (BO5) - Winline Star Series Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Yellow Submarine vs Zero Tenacity (BO3) - CIS Battle Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Natus Vincere vs LEGION (BO5) - EPL Masters Playoffs",
     "closed": false
    }
   ],
@@ -471,15 +471,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Young27 vs LUNTIKI (BO3) - CyberClash Playoffs",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Team Aunkere vs Team Shadowkek (BO5) - BetBoom Streame",
     "closed": false
    },
    {
     "t": "Counter-Strike: 5star vs Morningstar (BO3) - VOID Masters Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Lynn Vision vs Wept Xyloid Melancholy (BO3) - VOID Mas",
     "closed": false
    }
   ],
@@ -1128,19 +1128,19 @@
     "closed": false
    },
    {
+    "t": "Pro Football: Falcons 2026 Win Total",
+    "closed": false
+   },
+   {
+    "t": "Pro Football: Falcons vs. Buccaneers Season Series Winner",
+    "closed": false
+   },
+   {
     "t": "Falcons lineup at PGL Bucharest 2027 includes...?",
     "closed": false
    },
    {
     "t": "Fresno State Bulldogs vs. Bowling Green Falcons (W)",
-    "closed": false
-   },
-   {
-    "t": "Saints vs. Falcons",
-    "closed": false
-   },
-   {
-    "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
     "closed": false
    }
   ],
@@ -1257,7 +1257,6 @@
   "search:ESL Pro League",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
-  "search:Exort Fiesta",
   "search:FURIA",
   "search:Falcons",
   "search:G2",
@@ -1600,9 +1599,9 @@
    ]
   }
  ],
- "events": 479,
- "markets": 2587,
- "markets_dropped_by_volume_floor": 3396,
+ "events": 476,
+ "markets": 2590,
+ "markets_dropped_by_volume_floor": 3356,
  "day_file": "data/2026/12/2026-12-27T20.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
