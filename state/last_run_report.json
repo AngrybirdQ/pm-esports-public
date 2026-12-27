@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-27T16:31:18Z",
+ "ts": "2026-12-27T16:51:35Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -141,7 +141,7 @@
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 22,
+   "events_returned": 21,
    "err": null
   },
   {
@@ -441,10 +441,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Yellow Submarine vs RISE (BO3) - EPL Masters Playoffs",
-    "closed": true
-   },
-   {
     "t": "Dota 2: Monaspa vs 4Pirates (BO3) - CIS Battle Playoffs",
     "closed": false
    },
@@ -459,6 +455,10 @@
    {
     "t": "Dota 2: Spirit Academy vs ggsel (BO3) - CIS Battle Playoffs",
     "closed": false
+   },
+   {
+    "t": "Dota 2: Legends Gaming vs V (BO3) - Esports Pro Circuit  Decider Stage",
+    "closed": false
    }
   ],
   "search:Counter-Strike": [
@@ -471,15 +471,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: LUNTIKI vs Team Nemesis (BO3) - CyberClash Playoffs",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Team Aunkere vs Team Shadowkek (BO5) - BetBoom Streame",
     "closed": false
    },
    {
     "t": "Counter-Strike: Young27 vs LUNTIKI (BO3) - CyberClash Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: 5star vs Morningstar (BO3) - VOID Masters Playoffs",
     "closed": false
    }
   ],
@@ -507,10 +507,6 @@
   ],
   "search:Valorant": [
    {
-    "t": "Valorant: FUT Esports vs Eternal Fire (BO5) - TESFED Turkish Cup Playo",
-    "closed": false
-   },
-   {
     "t": "Will Boaster Retire from Professional VALORANT in 2026?",
     "closed": false
    },
@@ -525,6 +521,10 @@
    {
     "t": "Will TenZ return to professional VALORANT in 2027?",
     "closed": false
+   },
+   {
+    "t": "Will stax retire from professional VALORANT in 2026?",
+    "closed": false
    }
   ],
   "search:NBA": [
@@ -537,11 +537,11 @@
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 MVP",
+    "t": "NBA: 2026-27 Rookie of the Year",
     "closed": false
    },
    {
-    "t": "NBA: 2026-27 Rookie of the Year",
+    "t": "NBA: 2026-27 MVP",
     "closed": false
    },
    {
@@ -1589,9 +1589,9 @@
    ]
   }
  ],
- "events": 482,
+ "events": 480,
  "markets": 2464,
- "markets_dropped_by_volume_floor": 3446,
+ "markets_dropped_by_volume_floor": 3440,
  "day_file": "data/2026/12/2026-12-27T16.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
