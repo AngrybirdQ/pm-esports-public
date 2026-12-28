@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-28T20:32:35Z",
+ "ts": "2026-12-28T20:51:45Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -225,7 +225,7 @@
   {
    "url": "search:ESEA",
    "ok": true,
-   "events_returned": 41,
+   "events_returned": 42,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -441,10 +441,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Natus Vincere vs LEGION (BO5) - EPL Masters Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Yellow Submarine vs Zero Tenacity (BO3) - CIS Battle Playoffs",
     "closed": false
    },
@@ -459,6 +455,10 @@
    {
     "t": "Dota 2: PlayTime vs HULIGANI (BO3) - 1win Essence Play-in Group B",
     "closed": false
+   },
+   {
+    "t": "Dota 2: Team Liquid vs. Team Tidebound",
+    "closed": true
    }
   ],
   "search:Counter-Strike": [
@@ -712,11 +712,11 @@
     "closed": false
    },
    {
-    "t": "Florida Panthers vs. Nashville Predators",
+    "t": "Nashville Predators vs. Tampa Bay Lightning",
     "closed": false
    },
    {
-    "t": "Nashville Predators vs. Tampa Bay Lightning",
+    "t": "Florida Panthers vs. Nashville Predators",
     "closed": false
    },
    {
@@ -930,11 +930,11 @@
     "closed": false
    },
    {
-    "t": "PDC World Championship: Gian van Veen vs Daryl Gurney",
+    "t": "PDC World Championship: Luke Humphries vs Ritchie Edhouse",
     "closed": false
    },
    {
-    "t": "PDC World Championship: Luke Humphries vs Ritchie Edhouse",
+    "t": "PDC World Championship: Gian van Veen vs Daryl Gurney",
     "closed": false
    }
   ],
@@ -1160,10 +1160,6 @@
   ],
   "search:Natus Vincere": [
    {
-    "t": "Dota 2: Natus Vincere vs LEGION (BO5) - EPL Masters Playoffs",
-    "closed": false
-   },
-   {
     "t": "Will Natus Vincere Make a Roster Change by December 31?",
     "closed": false
    },
@@ -1176,7 +1172,11 @@
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "LEC Winter 2027: Winner",
+    "closed": false
+   },
+   {
+    "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    }
   ],
@@ -1593,7 +1593,7 @@
  ],
  "events": 431,
  "markets": 2240,
- "markets_dropped_by_volume_floor": 3363,
+ "markets_dropped_by_volume_floor": 3469,
  "day_file": "data/2026/12/2026-12-28T20.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
