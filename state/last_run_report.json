@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-28T14:52:15Z",
+ "ts": "2026-12-28T15:11:57Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -297,7 +297,7 @@
   {
    "url": "search:VCT Americas",
    "ok": true,
-   "events_returned": 3,
+   "events_returned": 4,
    "err": null
   },
   {
@@ -449,15 +449,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: MODUS vs Monaspa (BO3) - CIS Battle Playoffs",
+    "closed": true
+   },
+   {
     "t": "Dota 2: Natus Vincere vs LEGION (BO5) - EPL Masters Playoffs",
     "closed": false
    },
    {
     "t": "Dota 2: Yellow Submarine vs Zero Tenacity (BO3) - CIS Battle Playoffs",
-    "closed": false
-   },
-   {
-    "t": "Dota 2: V vs Troll Division (BO3) - Esports Pro Circuit  Decider Stage",
     "closed": false
    }
   ],
@@ -983,6 +983,10 @@
   "search:VCT Americas": [
    {
     "t": "What will Trump say during the Shield of the Americas dinner?",
+    "closed": false
+   },
+   {
+    "t": "Where will the next US-Cuba diplomatic meeting take place?",
     "closed": false
    },
    {
@@ -1603,10 +1607,10 @@
    ]
   }
  ],
- "events": 479,
- "markets": 2393,
- "markets_dropped_by_volume_floor": 3305,
- "day_file": "data/2026/12/2026-12-28T14.jsonl",
+ "events": 480,
+ "markets": 2370,
+ "markets_dropped_by_volume_floor": 3324,
+ "day_file": "data/2026/12/2026-12-28T15.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
