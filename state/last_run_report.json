@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-28T14:36:54Z",
+ "ts": "2026-12-28T14:52:15Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -207,7 +207,7 @@
   {
    "url": "search:Predator League",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -445,10 +445,6 @@
     "closed": false
    },
    {
-    "t": "Dota 2: MODUS vs Monaspa (BO3) - CIS Battle Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Spirit Academy vs Team Synapse (BO3) - Esports Pro Circuit  De",
     "closed": false
    },
@@ -458,6 +454,10 @@
    },
    {
     "t": "Dota 2: Yellow Submarine vs Zero Tenacity (BO3) - CIS Battle Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: V vs Troll Division (BO3) - Esports Pro Circuit  Decider Stage",
     "closed": false
    }
   ],
@@ -712,6 +712,10 @@
     "closed": false
    },
    {
+    "t": "Florida Panthers vs. Nashville Predators",
+    "closed": false
+   },
+   {
     "t": "Nashville Predators vs. Tampa Bay Lightning",
     "closed": false
    },
@@ -721,10 +725,6 @@
    },
    {
     "t": "Which teams will make the NHL Playoffs?",
-    "closed": false
-   },
-   {
-    "t": "NHL: Fewest Regular Season Points",
     "closed": false
    }
   ],
@@ -1180,15 +1180,15 @@
     "closed": false
    },
    {
+    "t": "Honor of Kings: Nongshim RedForce vs Natus Vincere (BO5) - Honor of Ki",
+    "closed": false
+   },
+   {
     "t": "Natus Vincere lineup at BLAST Bounty 2027 Season 1 includes...?",
     "closed": false
    },
    {
     "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
-    "closed": false
-   },
-   {
-    "t": "LEC Winter 2027: Winner",
     "closed": false
    }
   ],
@@ -1604,8 +1604,8 @@
   }
  ],
  "events": 479,
- "markets": 2396,
- "markets_dropped_by_volume_floor": 3290,
+ "markets": 2393,
+ "markets_dropped_by_volume_floor": 3305,
  "day_file": "data/2026/12/2026-12-28T14.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
