@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-28T16:21:24Z",
+ "ts": "2026-12-28T16:41:59Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -441,14 +441,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Spirit Academy vs Team Synapse (BO3) - Esports Pro Circuit  De",
-    "closed": true
-   },
-   {
-    "t": "Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit",
-    "closed": false
-   },
-   {
     "t": "Dota 2: MODUS vs Legends Gaming (BO3) - CIS Battle Playoffs",
     "closed": false
    },
@@ -457,7 +449,15 @@
     "closed": false
    },
    {
+    "t": "Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit",
+    "closed": false
+   },
+   {
     "t": "Dota 2: V vs Troll Division (BO3) - Esports Pro Circuit  Decider Stage",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Yellow Submarine vs Zero Tenacity (BO3) - CIS Battle Playoffs",
     "closed": false
    }
   ],
@@ -639,11 +639,11 @@
     "closed": false
    },
    {
-    "t": "ON Worlds 2026 Skin Champion",
+    "t": "Viper Worlds 2026 Skin Champion",
     "closed": false
    },
    {
-    "t": "Viper Worlds 2026 Skin Champion",
+    "t": "ON Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -922,11 +922,11 @@
     "closed": false
    },
    {
-    "t": "2027 PDC World Darts Championship Winner",
+    "t": "FIDE World Rapid Championship Winner 2026",
     "closed": false
    },
    {
-    "t": "FIDE World Rapid Championship Winner 2026",
+    "t": "2027 PDC World Darts Championship Winner",
     "closed": false
    },
    {
@@ -1124,11 +1124,11 @@
     "closed": false
    },
    {
-    "t": "Falcons lineup at PGL Bucharest 2027 includes...?",
+    "t": "Saints vs. Falcons",
     "closed": false
    },
    {
-    "t": "Saints vs. Falcons",
+    "t": "Falcons lineup at PGL Bucharest 2027 includes...?",
     "closed": false
    },
    {
@@ -1592,8 +1592,8 @@
   }
  ],
  "events": 430,
- "markets": 2175,
- "markets_dropped_by_volume_floor": 3346,
+ "markets": 2178,
+ "markets_dropped_by_volume_floor": 3340,
  "day_file": "data/2026/12/2026-12-28T16.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
