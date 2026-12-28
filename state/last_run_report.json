@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-28T15:11:57Z",
+ "ts": "2026-12-28T15:31:12Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -441,16 +441,12 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Spirit Academy vs Team Synapse (BO3) - Esports Pro Circuit  De",
     "closed": false
    },
    {
-    "t": "Dota 2: MODUS vs Monaspa (BO3) - CIS Battle Playoffs",
-    "closed": true
+    "t": "Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit",
+    "closed": false
    },
    {
     "t": "Dota 2: Natus Vincere vs LEGION (BO5) - EPL Masters Playoffs",
@@ -458,6 +454,10 @@
    },
    {
     "t": "Dota 2: Yellow Submarine vs Zero Tenacity (BO3) - CIS Battle Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: V vs Troll Division (BO3) - Esports Pro Circuit  Decider Stage",
     "closed": false
    }
   ],
@@ -904,11 +904,11 @@
     "closed": false
    },
    {
-    "t": "US takes a stake in NVIDIA by...?",
+    "t": "Which companies will the US take a stake in?",
     "closed": false
    },
    {
-    "t": "Which companies will the US take a stake in?",
+    "t": "US takes a stake in NVIDIA by...?",
     "closed": false
    },
    {
@@ -1608,8 +1608,8 @@
   }
  ],
  "events": 480,
- "markets": 2370,
- "markets_dropped_by_volume_floor": 3324,
+ "markets": 2372,
+ "markets_dropped_by_volume_floor": 3338,
  "day_file": "data/2026/12/2026-12-28T15.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
