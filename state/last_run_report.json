@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-28T23:21:44Z",
+ "ts": "2026-12-28T23:51:48Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -279,7 +279,7 @@
   {
    "url": "search:BLAST Slam",
    "ok": true,
-   "events_returned": 2,
+   "events_returned": 1,
    "err": null
   },
   {
@@ -930,21 +930,17 @@
     "closed": false
    },
    {
-    "t": "PDC World Championship: Luke Humphries vs Ritchie Edhouse",
-    "closed": true
+    "t": "PDC World Championship: Cameron Crabtree vs Man Lok Leung",
+    "closed": false
    },
    {
-    "t": "PDC World Championship: Cameron Crabtree vs Man Lok Leung",
+    "t": "Will the 2027 Pro Football Championship be headlined by a woman?",
     "closed": false
    }
   ],
   "search:BLAST Slam": [
    {
-    "t": "BLAST Bounty 2027 Season 1: Winner",
-    "closed": false
-   },
-   {
-    "t": "Natus Vincere lineup at BLAST Bounty 2027 Season 1 includes...?",
+    "t": "UEFA Champions League: League Phase Last Place",
     "closed": false
    }
   ],
@@ -1238,6 +1234,7 @@
  "winning_sources": [
   "search:Asgard Championship",
   "search:BLAST",
+  "search:BLAST Slam",
   "search:China National Tournament",
   "search:Counter-Strike",
   "search:Dota 2",
@@ -1587,9 +1584,9 @@
    ]
   }
  ],
- "events": 428,
- "markets": 2267,
- "markets_dropped_by_volume_floor": 3480,
+ "events": 429,
+ "markets": 2278,
+ "markets_dropped_by_volume_floor": 3469,
  "day_file": "data/2026/12/2026-12-28T23.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
