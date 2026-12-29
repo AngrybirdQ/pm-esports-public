@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-29T23:06:32Z",
+ "ts": "2026-12-29T23:21:39Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -237,7 +237,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 5,
+   "events_returned": 4,
    "err": null
   },
   {
@@ -441,10 +441,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit",
     "closed": false
    },
@@ -459,6 +455,10 @@
    {
     "t": "Will Collapse return to competitive Dota 2 before 2027?",
     "closed": false
+   },
+   {
+    "t": "Will gpk return to competitive Dota 2 before 2027?",
+    "closed": false
    }
   ],
   "search:Counter-Strike": [
@@ -471,15 +471,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Prestige Academy vs Bad Beavers (BO3) - United21 Chris",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Lynn Vision vs Wept Xyloid Melancholy (BO3) - VOID Mas",
     "closed": false
    },
    {
     "t": "Counter-Strike: TOOBISIE vs BALU TEAM (BO3) - United21 Christmas Cup P",
+    "closed": false
+   },
+   {
+    "t": "Will s1mple retire from professional Counter-Strike in 2026?",
     "closed": false
    }
   ],
@@ -656,11 +656,11 @@
   "search:DreamLeague": [],
   "search:LCK": [
    {
-    "t": "LCK Cup 2027: Winner",
+    "t": "LCK 2027 Season Winner",
     "closed": false
    },
    {
-    "t": "LCK 2027 Season Winner",
+    "t": "LCK Cup 2027: Winner",
     "closed": false
    },
    {
@@ -785,10 +785,6 @@
    }
   ],
   "search:United21": [
-   {
-    "t": "Counter-Strike: Prestige Academy vs Bad Beavers (BO3) - United21 Chris",
-    "closed": false
-   },
    {
     "t": "Counter-Strike: TOOBISIE vs BALU TEAM (BO3) - United21 Christmas Cup P",
     "closed": false
@@ -1549,9 +1545,9 @@
    ]
   }
  ],
- "events": 426,
- "markets": 2293,
- "markets_dropped_by_volume_floor": 3525,
+ "events": 424,
+ "markets": 2287,
+ "markets_dropped_by_volume_floor": 3524,
  "day_file": "data/2026/12/2026-12-29T23.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
