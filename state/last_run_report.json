@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-29T16:21:40Z",
+ "ts": "2026-12-29T16:36:27Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -219,7 +219,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 2,
+   "events_returned": 1,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:Slam Group",
    "ok": true,
-   "events_returned": 2,
+   "events_returned": 4,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 19,
+   "events_returned": 18,
    "err": null
   },
   {
@@ -441,11 +441,11 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit",
+    "t": "Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs",
     "closed": false
    },
    {
-    "t": "Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs",
+    "t": "Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit",
     "closed": false
    },
    {
@@ -471,11 +471,11 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Prestige Academy vs Bad Beavers (BO3) - United21 Chris",
+    "t": "Counter-Strike: KOMANDA vs Fortress (BO3) - United21 Christmas Cup Pla",
     "closed": false
    },
    {
-    "t": "Counter-Strike: KOMANDA vs Fortress (BO3) - United21 Christmas Cup Pla",
+    "t": "Counter-Strike: Prestige Academy vs Bad Beavers (BO3) - United21 Chris",
     "closed": false
    },
    {
@@ -748,10 +748,6 @@
   ],
   "search:European Pro League": [
    {
-    "t": "Counter-Strike: Esport Academy Copenhagen vs OldMix (BO3) - European P",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: BIG Academy vs Kinoa (BO3) - European Pro League Regul",
     "closed": false
    }
@@ -794,11 +790,11 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: Prestige Academy vs Bad Beavers (BO3) - United21 Chris",
+    "t": "Counter-Strike: KOMANDA vs Fortress (BO3) - United21 Christmas Cup Pla",
     "closed": false
    },
    {
-    "t": "Counter-Strike: KOMANDA vs Fortress (BO3) - United21 Christmas Cup Pla",
+    "t": "Counter-Strike: Prestige Academy vs Bad Beavers (BO3) - United21 Chris",
     "closed": false
    },
    {
@@ -934,7 +930,7 @@
     "closed": false
    },
    {
-    "t": "Honor of Kings: S8UL Esports vs Team Stallions (BO5) - Honor of Kings ",
+    "t": "Will the 2027 Pro Football Championship be headlined by a woman?",
     "closed": false
    }
   ],
@@ -945,6 +941,14 @@
    }
   ],
   "search:Slam Group": [
+   {
+    "t": "Six Kings Slam: Lorenzo Musetti vs. Novak Djokovic",
+    "closed": false
+   },
+   {
+    "t": "Six Kings Slam: Carlos Alcaraz vs. Alexander Zverev",
+    "closed": false
+   },
    {
     "t": "Will an American man win a Grand Slam in 2027?",
     "closed": false
@@ -1024,10 +1028,6 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Esport Academy Copenhagen vs OldMix (BO3) - European P",
-    "closed": false
-   },
-   {
     "t": "Honor of Kings: AG Super Play vs TOP Esports Armor (BO5) - King Pro Le",
     "closed": false
    },
@@ -1037,6 +1037,10 @@
    },
    {
     "t": "Honor of Kings: Hero JiuJing vs Team WE (BO5) - King Pro League Stage ",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: BIG Academy vs Kinoa (BO3) - European Pro League Regul",
     "closed": false
    }
   ],
@@ -1585,9 +1589,9 @@
    ]
   }
  ],
- "events": 440,
- "markets": 2293,
- "markets_dropped_by_volume_floor": 3476,
+ "events": 441,
+ "markets": 2283,
+ "markets_dropped_by_volume_floor": 3506,
  "day_file": "data/2026/12/2026-12-29T16.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
