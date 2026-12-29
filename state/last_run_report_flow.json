@@ -1,16 +1,16 @@
 {
- "ts": "2026-12-29T14:12:40Z",
+ "ts": "2026-12-29T14:53:02Z",
  "sources": [],
  "errors": [
-  "API-DEPRECATED 21 urls: 410 https://clob.polymarket.com/prices-history?market=463288037402857080545651814529049084797997784574477869262189"
+  "API-DEPRECATED 20 urls: 410 https://clob.polymarket.com/prices-history?market=463288037402857080545651814529049084797997784574477869262189"
  ],
  "stage": "flow",
- "markets": 2283,
- "trades_markets_queried": 78,
+ "markets": 2280,
+ "trades_markets_queried": 74,
  "trades_watchlist_markets": 10,
- "trades_collected": 2089,
- "anomalies_detected": 46,
- "anomalies_new": 46,
+ "trades_collected": 2100,
+ "anomalies_detected": 23,
+ "anomalies_new": 23,
  "history_debug": [
   {
    "cid": "0x01063634",
@@ -43,19 +43,19 @@
    "variant": "none"
   },
   {
-   "cid": "0x01517e53",
+   "cid": "0x0185f1f3",
    "pts": 0,
    "variant": "none"
   },
   {
-   "cid": "0x0185f1f3",
+   "cid": "0x019b74dd",
    "pts": 0,
    "variant": "none"
   }
  ],
  "history_conditions_new": 0,
  "books_markets": 46,
- "books_rows": 72,
+ "books_rows": 64,
  "status": "ok",
  "api_deprecated": [
   "410 https://clob.polymarket.com/prices-history?market=463288037402857080545651814529049084797997784574477869262189",
@@ -64,7 +64,7 @@
   "410 https://clob.polymarket.com/prices-history?market=515960691568059455531040357510132397691897166000470821145410",
   "410 https://clob.polymarket.com/prices-history?market=778793397514079841385282712062969419404789882727666154050861",
   "410 https://clob.polymarket.com/prices-history?market=558608281084648854772316788147804069643299448222341104788629",
-  "410 https://clob.polymarket.com/prices-history?market=596299339038367772652592905905462467512088619707071210943678",
-  "410 https://clob.polymarket.com/prices-history?market=688973393695536537029282642645385416303962898368280922312661"
+  "410 https://clob.polymarket.com/prices-history?market=688973393695536537029282642645385416303962898368280922312661",
+  "410 https://clob.polymarket.com/prices-history?market=726980707822737614773480841826530579864753403328484152287098"
  ]
 }
