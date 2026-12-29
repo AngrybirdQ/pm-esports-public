@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-29T13:32:24Z",
+ "ts": "2026-12-29T13:51:47Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -195,7 +195,7 @@
   {
    "url": "search:LCK",
    "ok": true,
-   "events_returned": 5,
+   "events_returned": 20,
    "err": null
   },
   {
@@ -267,7 +267,7 @@
   {
    "url": "search:Stake Ranked",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -668,15 +668,15 @@
     "closed": false
    },
    {
+    "t": "Worlds 2027: Winning Region",
+    "closed": false
+   },
+   {
     "t": "First Stand 2027: Winning Region",
     "closed": false
    },
    {
     "t": "MSI 2027: Winning Region",
-    "closed": false
-   },
-   {
-    "t": "Worlds 2027: Winning Region",
     "closed": false
    }
   ],
@@ -896,19 +896,23 @@
   ],
   "search:Stake Ranked": [
    {
-    "t": "Which companies will the US take a stake in by December 31, 2027?",
+    "t": "Which companies will be acquired before 2028?",
     "closed": false
    },
    {
-    "t": "Which companies will the US take a stake in?",
+    "t": "Will GameStop acquire eBay by...?",
     "closed": false
    },
    {
-    "t": "US takes a stake in NVIDIA by...?",
+    "t": "Will Sherritt be acquired by June 30, 2027?",
     "closed": false
    },
    {
-    "t": "Dem sweep & US stake in OpenAI or Anthropic by end of 2027?",
+    "t": "Will Stripe acquire or merge with PayPal in 2027?",
+    "closed": false
+   },
+   {
+    "t": "Will Starbucks acquire Chipotle in 2027?",
     "closed": false
    }
   ],
@@ -1241,6 +1245,7 @@
   "search:FURIA",
   "search:Falcons",
   "search:G2",
+  "search:LCK",
   "search:League of Legends",
   "search:Liquid",
   "search:MOUZ",
@@ -1580,9 +1585,9 @@
    ]
   }
  ],
- "events": 433,
- "markets": 2273,
- "markets_dropped_by_volume_floor": 2930,
+ "events": 440,
+ "markets": 2288,
+ "markets_dropped_by_volume_floor": 3417,
  "day_file": "data/2026/12/2026-12-29T13.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
