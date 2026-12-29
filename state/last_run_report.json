@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-29T05:51:14Z",
+ "ts": "2026-12-29T06:11:21Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -303,7 +303,7 @@
   {
    "url": "search:VCT Pacific",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 18,
+   "events_returned": 19,
    "err": null
   },
   {
@@ -471,15 +471,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: 5star vs Lynn Vision (BO3) - VOID Masters Playoffs",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Morningstar vs Wept Xyloid Melancholy (BO3) - VOID Mas",
     "closed": false
    },
    {
     "t": "Counter-Strike: AM Gaming vs Falcons Force (BO3) - CCT Europe Series 2",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Spirit Academy vs Wave Esports (BO3) - Exort Series Ma",
     "closed": false
    }
   ],
@@ -976,10 +976,6 @@
     "closed": false
    },
    {
-    "t": "Pacific Union Pioneers vs. UC Davis Aggies",
-    "closed": false
-   },
-   {
     "t": "Life Pacific Warriors vs. San Diego State Aztecs",
     "closed": false
    },
@@ -989,6 +985,10 @@
    },
    {
     "t": "San Francisco Dons vs. Pacific Tigers (W)",
+    "closed": false
+   },
+   {
+    "t": "Pepperdine Waves vs. Pacific Tigers (W)",
     "closed": false
    }
   ],
@@ -1253,7 +1253,6 @@
   "search:Stake Ranked",
   "search:Team Spirit",
   "search:The International",
-  "search:United21",
   "search:VCT Americas",
   "search:VCT Pacific",
   "search:Valorant",
@@ -1580,10 +1579,10 @@
    ]
   }
  ],
- "events": 430,
- "markets": 2362,
- "markets_dropped_by_volume_floor": 3257,
- "day_file": "data/2026/12/2026-12-29T05.jsonl",
+ "events": 429,
+ "markets": 2354,
+ "markets_dropped_by_volume_floor": 3234,
+ "day_file": "data/2026/12/2026-12-29T06.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
