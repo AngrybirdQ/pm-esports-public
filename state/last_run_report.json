@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-29T16:02:15Z",
+ "ts": "2026-12-29T16:21:40Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -237,7 +237,7 @@
   {
    "url": "search:United21",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -441,10 +441,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit",
     "closed": false
    },
@@ -459,6 +455,10 @@
    {
     "t": "Dota 2: Team Liquid vs. Team Tidebound",
     "closed": true
+   },
+   {
+    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
+    "closed": false
    }
   ],
   "search:Counter-Strike": [
@@ -471,15 +471,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: NEXT vs Esport Academy Copenhagen (BO3) - United21 Chr",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Prestige Academy vs Bad Beavers (BO3) - United21 Chris",
     "closed": false
    },
    {
     "t": "Counter-Strike: KOMANDA vs Fortress (BO3) - United21 Christmas Cup Pla",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Lynn Vision vs Wept Xyloid Melancholy (BO3) - VOID Mas",
     "closed": false
    }
   ],
@@ -631,11 +631,11 @@
   ],
   "search:Worlds 2026": [
    {
-    "t": "ON Worlds 2026 Skin Champion",
+    "t": "Knight Worlds 2026 Skin Champion",
     "closed": false
    },
    {
-    "t": "Knight Worlds 2026 Skin Champion",
+    "t": "ON Worlds 2026 Skin Champion",
     "closed": false
    },
    {
@@ -794,10 +794,6 @@
   ],
   "search:United21": [
    {
-    "t": "Counter-Strike: NEXT vs Esport Academy Copenhagen (BO3) - United21 Chr",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Prestige Academy vs Bad Beavers (BO3) - United21 Chris",
     "closed": false
    },
@@ -811,6 +807,10 @@
    },
    {
     "t": "Counter-Strike: Passion Academy vs ReThink (BO3) - United21 Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: KUUSAMO.gg vs LPH Gaming (BO3) - United21 Playoffs",
     "closed": false
    }
   ],
@@ -1585,9 +1585,9 @@
    ]
   }
  ],
- "events": 442,
- "markets": 2295,
- "markets_dropped_by_volume_floor": 3401,
+ "events": 440,
+ "markets": 2293,
+ "markets_dropped_by_volume_floor": 3476,
  "day_file": "data/2026/12/2026-12-29T16.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
