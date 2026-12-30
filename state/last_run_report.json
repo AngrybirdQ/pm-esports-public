@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-30T21:51:29Z",
+ "ts": "2026-12-30T22:06:58Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -165,7 +165,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 16,
    "err": null
   },
   {
@@ -285,7 +285,7 @@
   {
    "url": "search:Slam Group",
    "ok": true,
-   "events_returned": 3,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -445,16 +445,16 @@
     "closed": false
    },
    {
+    "t": "Will Collapse return to competitive Dota 2 before 2027?",
+    "closed": false
+   },
+   {
     "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
     "closed": false
    },
    {
     "t": "Dota 2: Team Liquid vs. Team Tidebound",
     "closed": true
-   },
-   {
-    "t": "Will Collapse return to competitive Dota 2 before 2027?",
-    "closed": false
    },
    {
     "t": "Will gpk return to competitive Dota 2 before 2027?",
@@ -599,16 +599,16 @@
     "closed": false
    },
    {
-    "t": "BPL: Sylhet Strikers vs Chattogram Challengers (Game 1) - Most Sixes",
-    "closed": true
+    "t": "Counter-Strike: NEXVOID vs Morningstar (BO3) - Asian Champions League ",
+    "closed": false
    },
    {
-    "t": "WPL: Royal Challengers Bengaluru Women vs Delhi Capitals Women - Toss ",
-    "closed": true
+    "t": "Counter-Strike: TYLOO vs madlikewizards (BO3) - Asian Champions League",
+    "closed": false
    },
    {
-    "t": "WPL: Royal Challengers Bengaluru Women vs Delhi Capitals Women - Team ",
-    "closed": true
+    "t": "Counter-Strike: 5star vs The Huns Esports (BO3) - Asian Champions Leag",
+    "closed": false
    }
   ],
   "search:PGL": [
@@ -802,8 +802,8 @@
     "closed": false
    },
    {
-    "t": "Newcastle United FC vs. Nottingham Forest FC",
-    "closed": true
+    "t": "Dundee United FC vs. Celtic FC",
+    "closed": false
    }
   ],
   "search:CCT Europe": [
@@ -909,10 +909,6 @@
    }
   ],
   "search:Slam Group": [
-   {
-    "t": "Six Kings Slam: Lorenzo Musetti vs. Novak Djokovic",
-    "closed": false
-   },
    {
     "t": "Will an American man win a Grand Slam in 2027?",
     "closed": false
@@ -1193,6 +1189,7 @@
   "search:Liquid",
   "search:NBA",
   "search:NODWIN",
+  "search:PGL",
   "search:Predator League",
   "search:Slam Group",
   "search:Stake Ranked",
@@ -1524,9 +1521,9 @@
   }
  ],
  "events": 416,
- "markets": 2162,
- "markets_dropped_by_volume_floor": 3459,
- "day_file": "data/2026/12/2026-12-30T21.jsonl",
+ "markets": 2175,
+ "markets_dropped_by_volume_floor": 3444,
+ "day_file": "data/2026/12/2026-12-30T22.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
