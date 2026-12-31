@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-31T05:51:13Z",
+ "ts": "2026-12-31T06:06:32Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -189,7 +189,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 0,
+   "events_returned": 1,
    "err": null
   },
   {
@@ -653,7 +653,12 @@
     "closed": false
    }
   ],
-  "search:DreamLeague": [],
+  "search:DreamLeague": [
+   {
+    "t": "Honor of Kings: Dream Maker Gaming vs SYGaming (BO5) - KPL Growth Leag",
+    "closed": false
+   }
+  ],
   "search:LCK": [
    {
     "t": "LCK 2027 Season Winner",
@@ -1186,6 +1191,7 @@
   "search:China National Tournament",
   "search:Counter-Strike",
   "search:Dota 2",
+  "search:DreamLeague",
   "search:ESEA",
   "search:ESL Pro League",
   "search:Elisa Open Suomi",
@@ -1528,10 +1534,10 @@
    ]
   }
  ],
- "events": 417,
- "markets": 2172,
+ "events": 418,
+ "markets": 2178,
  "markets_dropped_by_volume_floor": 3588,
- "day_file": "data/2026/12/2026-12-31T05.jsonl",
+ "day_file": "data/2026/12/2026-12-31T06.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
