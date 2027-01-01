@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-01T10:51:04Z",
+ "ts": "2027-01-01T11:21:23Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -135,7 +135,7 @@
   {
    "url": "search:League of Legends",
    "ok": true,
-   "events_returned": 26,
+   "events_returned": 24,
    "err": null
   },
   {
@@ -357,7 +357,7 @@
   {
    "url": "search:G2",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -410,6 +410,12 @@
   },
   {
    "url": "slug:pgl-major-singapore-2026-winner-1793811600000",
+   "ok": true,
+   "events_returned": 1,
+   "err": null
+  },
+  {
+   "url": "slug:league-of-legends-global-power-rankings-post-worlds-rank-1-20260729165154424",
    "ok": true,
    "events_returned": 1,
    "err": null
@@ -485,10 +491,6 @@
   ],
   "search:League of Legends": [
    {
-    "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
-    "closed": false
-   },
-   {
     "t": "Hall of Legends 2027 Inductee",
     "closed": false
    },
@@ -502,6 +504,10 @@
    },
    {
     "t": "LPL 2027 Split 1: Winner",
+    "closed": false
+   },
+   {
+    "t": "Bin Worlds 2026 Skin Champion",
     "closed": false
    }
   ],
@@ -541,11 +547,11 @@
     "closed": false
    },
    {
-    "t": "NBA: Team to Make Play-In",
+    "t": "NBA: Team to Make Playoffs",
     "closed": false
    },
    {
-    "t": "NBA: Team to Make Playoffs",
+    "t": "NBA: Team to Make Play-In",
     "closed": false
    }
   ],
@@ -1131,7 +1137,7 @@
     "closed": false
    },
    {
-    "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
+    "t": "LEC Winter 2027: Winner",
     "closed": false
    }
   ],
@@ -1429,6 +1435,40 @@
    ]
   },
   {
+   "slug": "league-of-legends-global-power-rankings-post-worlds-rank-1-20260729165154424",
+   "closed": true,
+   "active": true,
+   "n_markets": 31,
+   "mkts_closed": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "mkts_active": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
    "slug": "most-banned-champion-at-worlds-2026",
    "closed": true,
    "active": true,
@@ -1519,10 +1559,10 @@
    ]
   }
  ],
- "events": 370,
- "markets": 1980,
- "markets_dropped_by_volume_floor": 3389,
- "day_file": "data/2027/01/2027-01-01T10.jsonl",
+ "events": 368,
+ "markets": 1966,
+ "markets_dropped_by_volume_floor": 3390,
+ "day_file": "data/2027/01/2027-01-01T11.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
