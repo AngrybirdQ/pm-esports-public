@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-01T11:36:31Z",
+ "ts": "2027-01-01T11:50:58Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -333,7 +333,7 @@
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 5,
+   "events_returned": 4,
    "err": null
   },
   {
@@ -351,7 +351,7 @@
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 12,
+   "events_returned": 11,
    "err": null
   },
   {
@@ -369,7 +369,7 @@
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 10,
+   "events_returned": 9,
    "err": null
   },
   {
@@ -447,10 +447,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
-    "closed": false
-   },
-   {
     "t": "Will a Tier 1 or Tier 2 Dota 2 tournament be canceled or postponed bef",
     "closed": false
    },
@@ -465,6 +461,10 @@
    {
     "t": "Dota 2: V vs Eclipse (BO3) - Esports Pro Circuit  Last Chance Qualifie",
     "closed": false
+   },
+   {
+    "t": "Dota 2: Team Liquid vs. Team Tidebound",
+    "closed": true
    }
   ],
   "search:Counter-Strike": [
@@ -701,11 +701,11 @@
     "closed": false
    },
    {
-    "t": "First Stand 2027: Winning Region",
+    "t": "Worlds 2027: Winning Region",
     "closed": false
    },
    {
-    "t": "MSI 2027: Winning Region",
+    "t": "First Stand 2027: Winning Region",
     "closed": false
    }
   ],
@@ -773,15 +773,15 @@
     "closed": false
    },
    {
+    "t": "Worlds 2027: Winning Region",
+    "closed": false
+   },
+   {
     "t": "First Stand 2027: Winning Region",
     "closed": false
    },
    {
     "t": "MSI 2027: Winning Region",
-    "closed": false
-   },
-   {
-    "t": "Worlds 2027: Winning Region",
     "closed": false
    }
   ],
@@ -879,11 +879,11 @@
     "closed": false
    },
    {
-    "t": "Will GameStop acquire eBay by...?",
+    "t": "Will Sherritt be acquired by June 30, 2027?",
     "closed": false
    },
    {
-    "t": "Will Sherritt be acquired by June 30, 2027?",
+    "t": "Will GameStop acquire eBay by...?",
     "closed": false
    },
    {
@@ -1049,10 +1049,6 @@
     "closed": false
    },
    {
-    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
-    "closed": false
-   },
-   {
     "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
@@ -1119,7 +1115,7 @@
     "closed": false
    },
    {
-    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
+    "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    }
   ],
@@ -1165,10 +1161,6 @@
     "closed": true
    },
    {
-    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
-    "closed": false
-   },
-   {
     "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    },
@@ -1178,6 +1170,10 @@
    },
    {
     "t": "LCS 2027 Season Winner",
+    "closed": false
+   },
+   {
+    "t": "LCS 2027 Split 1: Winner",
     "closed": false
    }
   ]
@@ -1194,7 +1190,6 @@
   "search:ESL Pro League",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
-  "search:European Pro League",
   "search:Falcons",
   "search:LCK",
   "search:League of Legends",
@@ -1564,9 +1559,9 @@
    ]
   }
  ],
- "events": 369,
- "markets": 1971,
- "markets_dropped_by_volume_floor": 3389,
+ "events": 367,
+ "markets": 1967,
+ "markets_dropped_by_volume_floor": 3388,
  "day_file": "data/2027/01/2027-01-01T11.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
