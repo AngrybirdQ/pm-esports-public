@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-01T13:18:39Z",
+ "ts": "2027-01-01T13:36:07Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -447,10 +447,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Will a Tier 1 or Tier 2 Dota 2 tournament be canceled or postponed bef",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Spirit Academy vs Troll Division (BO3) - Esports Pro Circuit  ",
     "closed": false
    },
@@ -465,6 +461,10 @@
    {
     "t": "Dota 2: Team Liquid vs. Team Tidebound",
     "closed": true
+   },
+   {
+    "t": "Will Collapse return to competitive Dota 2 before 2027?",
+    "closed": false
    }
   ],
   "search:Counter-Strike": [
@@ -1558,9 +1558,9 @@
    ]
   }
  ],
- "events": 364,
- "markets": 1987,
- "markets_dropped_by_volume_floor": 3387,
+ "events": 363,
+ "markets": 1984,
+ "markets_dropped_by_volume_floor": 3389,
  "day_file": "data/2027/01/2027-01-01T13.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
