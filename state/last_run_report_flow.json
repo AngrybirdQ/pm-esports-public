@@ -1,16 +1,16 @@
 {
- "ts": "2027-01-01T16:11:05Z",
+ "ts": "2027-01-01T16:27:02Z",
  "sources": [],
  "errors": [
   "API-DEPRECATED 40 urls: 410 https://clob.polymarket.com/prices-history?market=563681787545555569994767679840106646436582758872321652128672"
  ],
  "stage": "flow",
- "markets": 1949,
- "trades_markets_queried": 119,
+ "markets": 1946,
+ "trades_markets_queried": 118,
  "trades_watchlist_markets": 72,
- "trades_collected": 340,
- "anomalies_detected": 18,
- "anomalies_new": 18,
+ "trades_collected": 265,
+ "anomalies_detected": 6,
+ "anomalies_new": 6,
  "history_debug": [
   {
    "cid": "0x013f0857",
@@ -55,7 +55,7 @@
  ],
  "history_conditions_new": 0,
  "books_markets": 104,
- "books_rows": 204,
+ "books_rows": 206,
  "status": "ok",
  "api_deprecated": [
   "410 https://clob.polymarket.com/prices-history?market=563681787545555569994767679840106646436582758872321652128672",
