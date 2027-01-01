@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-01T20:36:28Z",
+ "ts": "2027-01-01T20:55:16Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 8,
    "err": null
   },
   {
@@ -279,7 +279,7 @@
   {
    "url": "search:BLAST Slam",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -447,10 +447,6 @@
  "search_samples": {
   "search:Dota 2": [
    {
-    "t": "Will gpk return to competitive Dota 2 before 2027?",
-    "closed": false
-   },
-   {
     "t": "Dota 2: Spirit Academy vs Troll Division (BO3) - Esports Pro Circuit  ",
     "closed": false
    },
@@ -464,6 +460,10 @@
    },
    {
     "t": "Will a $1M+ Dota 2 team disband before 2027?",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: potn9ki vs Eclipse (BO3) - Esports Pro Circuit  Last Chance Qu",
     "closed": false
    }
   ],
@@ -901,15 +901,15 @@
   ],
   "search:Asgard Championship": [
    {
+    "t": "PDC World Championship: Luke Littler vs Rob Cross",
+    "closed": false
+   },
+   {
     "t": "PDC World Championship: Luke Humphries vs Andrew Gilding",
     "closed": false
    },
    {
     "t": "2027 PDC World Darts Championship Winner",
-    "closed": false
-   },
-   {
-    "t": "PDC World Championship: Luke Littler vs Rob Cross",
     "closed": false
    },
    {
@@ -923,7 +923,11 @@
   ],
   "search:BLAST Slam": [
    {
-    "t": "UEFA Champions League: League Phase Last Place",
+    "t": "BLAST Bounty 2027 Season 1: Winner",
+    "closed": false
+   },
+   {
+    "t": "Natus Vincere lineup at BLAST Bounty 2027 Season 1 includes...?",
     "closed": false
    }
   ],
@@ -1178,7 +1182,6 @@
   "search:1win Essence",
   "search:Asgard Championship",
   "search:BLAST",
-  "search:BLAST Slam",
   "search:China National Tournament",
   "search:Counter-Strike",
   "search:Dota 2",
@@ -1555,8 +1558,8 @@
    ]
   }
  ],
- "events": 359,
- "markets": 1996,
+ "events": 357,
+ "markets": 1987,
  "markets_dropped_by_volume_floor": 3429,
  "day_file": "data/2027/01/2027-01-01T20.jsonl",
  "retention_removed_files": 122,
