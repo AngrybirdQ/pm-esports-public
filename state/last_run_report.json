@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-01T06:51:06Z",
+ "ts": "2027-01-01T07:06:14Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -135,13 +135,13 @@
   {
    "url": "search:League of Legends",
    "ok": true,
-   "events_returned": 29,
+   "events_returned": 27,
    "err": null
   },
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 25,
+   "events_returned": 23,
    "err": null
   },
   {
@@ -165,7 +165,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 16,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -327,13 +327,13 @@
   {
    "url": "search:MOUZ",
    "ok": true,
-   "events_returned": 5,
+   "events_returned": 4,
    "err": null
   },
   {
    "url": "search:Team Spirit",
    "ok": true,
-   "events_returned": 7,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -345,31 +345,31 @@
   {
    "url": "search:FURIA",
    "ok": true,
-   "events_returned": 9,
+   "events_returned": 8,
    "err": null
   },
   {
    "url": "search:Natus Vincere",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 12,
    "err": null
   },
   {
    "url": "search:G2",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 15,
    "err": null
   },
   {
    "url": "search:TheMongolz",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 3,
    "err": null
   },
   {
    "url": "search:Liquid",
    "ok": true,
-   "events_returned": 11,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -485,10 +485,6 @@
   ],
   "search:League of Legends": [
    {
-    "t": "Will Caedrel Reach Challenger Before the End of the Year?",
-    "closed": false
-   },
-   {
     "t": "League of Legends Global Power Rankings Post Worlds: Rank 1",
     "closed": false
    },
@@ -502,6 +498,10 @@
    },
    {
     "t": "LPL 2027 Split 1: Winner",
+    "closed": false
+   },
+   {
+    "t": "LCK Cup 2027: Winner",
     "closed": false
    }
   ],
@@ -541,11 +541,11 @@
     "closed": false
    },
    {
-    "t": "NBA: Team to Make Play-In",
+    "t": "NBA: Team to Make Playoffs",
     "closed": false
    },
    {
-    "t": "NBA: Team to Make Playoffs",
+    "t": "NBA: Team to Make Play-In",
     "closed": false
    }
   ],
@@ -599,15 +599,15 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: NEXVOID vs Morningstar (BO3) - Asian Champions League ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: 5star vs The Huns Esports (BO3) - Asian Champions Leag",
     "closed": false
    },
    {
-    "t": "Will Caedrel Reach Challenger Before the End of the Year?",
+    "t": "Counter-Strike: NEXVOID vs Morningstar (BO3) - Asian Champions League ",
+    "closed": false
+   },
+   {
+    "t": "Will Caedrel reach Challenger before March 1, 2027?",
     "closed": false
    }
   ],
@@ -999,25 +999,21 @@
     "closed": false
    },
    {
-    "t": "CS2 Offseason: m0NESY Next Team",
-    "closed": false
-   },
-   {
     "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    },
    {
-    "t": "VALORANT Offseason: Chronicle Next Team",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
+   },
+   {
+    "t": "VALORANT Offseason: Chronicle Next Team",
+    "closed": true
    }
   ],
   "search:MOUZ": [
    {
     "t": "Will MOUZ Make a Roster Change by December 31?",
-    "closed": false
-   },
-   {
-    "t": "CS2 Offseason: m0NESY Next Team",
     "closed": false
    },
    {
@@ -1047,11 +1043,11 @@
     "closed": false
    },
    {
-    "t": "CS2 Offseason: m0NESY Next Team",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
     "closed": false
    }
   ],
@@ -1095,7 +1091,7 @@
     "closed": false
    },
    {
-    "t": "CS2 Offseason: m0NESY Next Team",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ],
@@ -1153,10 +1149,6 @@
     "closed": false
    },
    {
-    "t": "CS2 Offseason: m0NESY Next Team",
-    "closed": false
-   },
-   {
     "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
@@ -1179,7 +1171,7 @@
     "closed": false
    },
    {
-    "t": "VALORANT Offseason: Chronicle Next Team",
+    "t": "LCS 2027 Season Winner",
     "closed": false
    }
   ]
@@ -1534,10 +1526,10 @@
    ]
   }
  ],
- "events": 385,
- "markets": 2135,
- "markets_dropped_by_volume_floor": 3309,
- "day_file": "data/2027/01/2027-01-01T06.jsonl",
+ "events": 380,
+ "markets": 2071,
+ "markets_dropped_by_volume_floor": 3371,
+ "day_file": "data/2027/01/2027-01-01T07.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
 }
