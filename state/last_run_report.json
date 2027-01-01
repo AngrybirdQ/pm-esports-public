@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-01T11:21:23Z",
+ "ts": "2027-01-01T11:36:31Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -219,7 +219,7 @@
   {
    "url": "search:European Pro League",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 20,
+   "events_returned": 21,
    "err": null
   },
   {
@@ -451,6 +451,10 @@
     "closed": false
    },
    {
+    "t": "Will a Tier 1 or Tier 2 Dota 2 tournament be canceled or postponed bef",
+    "closed": false
+   },
+   {
     "t": "Dota 2: Spirit Academy vs Troll Division (BO3) - Esports Pro Circuit  ",
     "closed": false
    },
@@ -461,10 +465,6 @@
    {
     "t": "Dota 2: V vs Eclipse (BO3) - Esports Pro Circuit  Last Chance Qualifie",
     "closed": false
-   },
-   {
-    "t": "Dota 2: Team Liquid vs. Team Tidebound",
-    "closed": true
    }
   ],
   "search:Counter-Strike": [
@@ -485,17 +485,13 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Chinggis Warriors vs Avengers (BO3) - Asian Champions ",
+    "t": "Counter-Strike: 5star vs The Huns Esports (BO3) - Asian Champions Leag",
     "closed": false
    }
   ],
   "search:League of Legends": [
    {
     "t": "Hall of Legends 2027 Inductee",
-    "closed": false
-   },
-   {
-    "t": "LCK 2027 Season Winner",
     "closed": false
    },
    {
@@ -508,6 +504,10 @@
    },
    {
     "t": "Bin Worlds 2026 Skin Champion",
+    "closed": false
+   },
+   {
+    "t": "ON Worlds 2026 Skin Champion",
     "closed": false
    }
   ],
@@ -601,11 +601,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: Chinggis Warriors vs Avengers (BO3) - Asian Champions ",
+    "t": "Counter-Strike: 5star vs The Huns Esports (BO3) - Asian Champions Leag",
     "closed": false
    },
    {
-    "t": "Counter-Strike: 5star vs The Huns Esports (BO3) - Asian Champions Leag",
+    "t": "Counter-Strike: Chinggis Warriors vs Avengers (BO3) - Asian Champions ",
     "closed": false
    },
    {
@@ -667,11 +667,11 @@
   ],
   "search:LCK": [
    {
-    "t": "LCK 2027 Season Winner",
+    "t": "LCK Cup 2027: Winner",
     "closed": false
    },
    {
-    "t": "LCK Cup 2027: Winner",
+    "t": "LCK 2027 Season Winner",
     "closed": false
    },
    {
@@ -757,6 +757,10 @@
    {
     "t": "Counter-Strike: BIG Academy vs Kinoa (BO3) - European Pro League Regul",
     "closed": false
+   },
+   {
+    "t": "Counter-Strike: WRAITH PCIFIC vs Fortress (BO3) - European Pro League ",
+    "closed": false
    }
   ],
   "search:ESEA": [
@@ -809,11 +813,11 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: TOOBISIE vs Passion Academy (BO3) - United21 Christmas",
+    "t": "Counter-Strike: Esport Academy Copenhagen vs KOMANDA (BO3) - United21 ",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Esport Academy Copenhagen vs KOMANDA (BO3) - United21 ",
+    "t": "Counter-Strike: TOOBISIE vs Passion Academy (BO3) - United21 Christmas",
     "closed": false
    },
    {
@@ -1190,6 +1194,7 @@
   "search:ESL Pro League",
   "search:Elisa Open Suomi",
   "search:Esports World Cup",
+  "search:European Pro League",
   "search:Falcons",
   "search:LCK",
   "search:League of Legends",
@@ -1559,9 +1564,9 @@
    ]
   }
  ],
- "events": 368,
- "markets": 1966,
- "markets_dropped_by_volume_floor": 3390,
+ "events": 369,
+ "markets": 1971,
+ "markets_dropped_by_volume_floor": 3389,
  "day_file": "data/2027/01/2027-01-01T11.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
