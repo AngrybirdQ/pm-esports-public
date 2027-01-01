@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-01T07:06:14Z",
+ "ts": "2027-01-01T07:21:02Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -135,13 +135,13 @@
   {
    "url": "search:League of Legends",
    "ok": true,
-   "events_returned": 27,
+   "events_returned": 26,
    "err": null
   },
   {
    "url": "search:Valorant",
    "ok": true,
-   "events_returned": 23,
+   "events_returned": 22,
    "err": null
   },
   {
@@ -345,7 +345,7 @@
   {
    "url": "search:FURIA",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -357,7 +357,7 @@
   {
    "url": "search:G2",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -887,6 +887,10 @@
   ],
   "search:Asgard Championship": [
    {
+    "t": "Honor of Kings: Dominator Esports vs Natus Vincere (BO7) - Honor of Ki",
+    "closed": false
+   },
+   {
     "t": "PDC World Championship: Alan Soutar vs Ryan Joyce",
     "closed": false
    },
@@ -896,10 +900,6 @@
    },
    {
     "t": "PDC World Championship: Gary Anderson vs Ross Smith",
-    "closed": false
-   },
-   {
-    "t": "Honor of Kings: Geekay Esports vs S8UL Esports (BO7) - Honor of Kings ",
     "closed": false
    },
    {
@@ -1007,8 +1007,8 @@
     "closed": false
    },
    {
-    "t": "VALORANT Offseason: Chronicle Next Team",
-    "closed": true
+    "t": "LEC Winter 2027: Winner",
+    "closed": false
    }
   ],
   "search:MOUZ": [
@@ -1043,11 +1043,11 @@
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
     "closed": false
    },
    {
-    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ],
@@ -1083,15 +1083,15 @@
     "closed": false
    },
    {
-    "t": "VALORANT Offseason: Marved Next Team",
-    "closed": false
-   },
-   {
     "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    },
    {
     "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "closed": false
+   },
+   {
+    "t": "PGL Bucharest 2027 Winner",
     "closed": false
    }
   ],
@@ -1163,11 +1163,11 @@
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
     "closed": false
    },
    {
-    "t": "Which Dota 2 Teams Will Make a Roster Change Before 2027?",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
    {
@@ -1526,9 +1526,9 @@
    ]
   }
  ],
- "events": 380,
- "markets": 2071,
- "markets_dropped_by_volume_floor": 3371,
+ "events": 381,
+ "markets": 2069,
+ "markets_dropped_by_volume_floor": 3373,
  "day_file": "data/2027/01/2027-01-01T07.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
