@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-02T13:36:09Z",
+ "ts": "2027-01-02T13:51:28Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -129,7 +129,7 @@
   {
    "url": "search:Counter-Strike",
    "ok": true,
-   "events_returned": 43,
+   "events_returned": 47,
    "err": null
   },
   {
@@ -159,7 +159,7 @@
   {
    "url": "search:BLAST",
    "ok": true,
-   "events_returned": 4,
+   "events_returned": 8,
    "err": null
   },
   {
@@ -279,7 +279,7 @@
   {
    "url": "search:BLAST Slam",
    "ok": true,
-   "events_returned": 2,
+   "events_returned": 6,
    "err": null
   },
   {
@@ -579,19 +579,23 @@
   ],
   "search:BLAST": [
    {
+    "t": "Counter-Strike: Voca vs Elusive (BO3) - BLAST Bounty North American Qu",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: LAG Gaming vs Chicken Coop Esports (BO3) - BLAST Bount",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Without a Roof vs regain (BO3) - BLAST Bounty North Am",
+    "closed": false
+   },
+   {
     "t": "BLAST Bounty 2027 Season 1: Winner",
     "closed": false
    },
    {
     "t": "Natus Vincere lineup at BLAST Bounty 2027 Season 1 includes...?",
-    "closed": false
-   },
-   {
-    "t": "Mohun Bagan Super Giant vs. Kerala Blasters FC",
-    "closed": false
-   },
-   {
-    "t": "Bengaluru FC vs. Kerala Blasters FC",
     "closed": false
    }
   ],
@@ -922,6 +926,18 @@
    }
   ],
   "search:BLAST Slam": [
+   {
+    "t": "Counter-Strike: Voca vs Elusive (BO3) - BLAST Bounty North American Qu",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: LAG Gaming vs Chicken Coop Esports (BO3) - BLAST Bount",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: Without a Roof vs regain (BO3) - BLAST Bounty North Am",
+    "closed": false
+   },
    {
     "t": "BLAST Bounty 2027 Season 1: Winner",
     "closed": false
@@ -1558,9 +1574,9 @@
    ]
   }
  ],
- "events": 348,
- "markets": 1969,
- "markets_dropped_by_volume_floor": 3426,
+ "events": 352,
+ "markets": 1973,
+ "markets_dropped_by_volume_floor": 3435,
  "day_file": "data/2027/01/2027-01-02T13.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
