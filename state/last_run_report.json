@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-02T18:16:06Z",
+ "ts": "2027-01-02T18:31:35Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -88,7 +88,7 @@
    "url": "tag_slug=the-international",
    "ok": false,
    "events_returned": 0,
-   "err": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+   "err": "HTTP 406: HTTP Error 406: Not Acceptable"
   },
   {
    "url": "tag_slug=ti",
@@ -315,7 +315,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -687,11 +687,11 @@
     "closed": false
    },
    {
-    "t": "LEC Winter 2027: Winner",
+    "t": "Counter-Strike: Virtus.pro vs LUNTIKI (BO3) - RES Showdown Europe Play",
     "closed": false
    },
    {
-    "t": "Counter-Strike: Virtus.pro vs LUNTIKI (BO3) - RES Showdown Europe Play",
+    "t": "LEC Winter 2027: Winner",
     "closed": false
    }
   ],
@@ -1577,9 +1577,9 @@
    ]
   }
  ],
- "events": 382,
- "markets": 1974,
- "markets_dropped_by_volume_floor": 3541,
+ "events": 381,
+ "markets": 1964,
+ "markets_dropped_by_volume_floor": 3538,
  "day_file": "data/2027/01/2027-01-02T18.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
