@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-02T15:26:04Z",
+ "ts": "2027-01-02T15:41:10Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -123,7 +123,7 @@
   {
    "url": "search:Dota 2",
    "ok": true,
-   "events_returned": 8,
+   "events_returned": 10,
    "err": null
   },
   {
@@ -189,7 +189,7 @@
   {
    "url": "search:DreamLeague",
    "ok": true,
-   "events_returned": 1,
+   "events_returned": 2,
    "err": null
   },
   {
@@ -315,7 +315,7 @@
   {
    "url": "search:ESL Pro League",
    "ok": true,
-   "events_returned": 17,
+   "events_returned": 15,
    "err": null
   },
   {
@@ -665,7 +665,11 @@
   ],
   "search:DreamLeague": [
    {
-    "t": "Honor of Kings: Dream Maker Gaming vs SYGaming (BO5) - KPL Growth Leag",
+    "t": "Dota 2: Ryvex Esports vs Team Kinetix (BO1) - DreamLeague Southeast As",
+    "closed": false
+   },
+   {
+    "t": "Dota 2: Execration vs Team Imperial Power (BO1) - DreamLeague Southeas",
     "closed": false
    }
   ],
@@ -1029,11 +1033,11 @@
     "closed": false
    },
    {
-    "t": "HLTV Awards 2026: Team of the Year",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    },
    {
@@ -1043,11 +1047,11 @@
   ],
   "search:MOUZ": [
    {
-    "t": "HLTV Awards 2026: Team of the Year",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "HLTV Awards 2026: Team of the Year",
     "closed": false
    },
    {
@@ -1201,7 +1205,6 @@
   "search:China National Tournament",
   "search:Counter-Strike",
   "search:Dota 2",
-  "search:DreamLeague",
   "search:ESEA",
   "search:ESL Pro League",
   "search:Elisa Open Suomi",
@@ -1574,9 +1577,9 @@
    ]
   }
  ],
- "events": 352,
- "markets": 1969,
- "markets_dropped_by_volume_floor": 3430,
+ "events": 351,
+ "markets": 1958,
+ "markets_dropped_by_volume_floor": 3406,
  "day_file": "data/2027/01/2027-01-02T15.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
