@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-02T11:06:36Z",
+ "ts": "2027-01-02T11:20:49Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -129,7 +129,7 @@
   {
    "url": "search:Counter-Strike",
    "ok": true,
-   "events_returned": 46,
+   "events_returned": 45,
    "err": null
   },
   {
@@ -165,7 +165,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 14,
+   "events_returned": 13,
    "err": null
   },
   {
@@ -477,15 +477,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: 5star vs The Huns Esports (BO3) - Asian Champions Leag",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: TYLOO vs madlikewizards (BO3) - Asian Champions League",
     "closed": false
    },
    {
     "t": "Counter-Strike: BIG vs 1113 (BO3) - RES Showdown Europe Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: DENDELE CS vs FAKEDOI (BO3) - RES Showdown South Ameri",
     "closed": false
    }
   ],
@@ -597,10 +597,6 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: 5star vs The Huns Esports (BO3) - Asian Champions Leag",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: TYLOO vs madlikewizards (BO3) - Asian Champions League",
     "closed": false
    },
@@ -614,6 +610,10 @@
    },
    {
     "t": "BPL: Sylhet Strikers vs Chattogram Challengers (Game 1) - Most Sixes",
+    "closed": true
+   },
+   {
+    "t": "WPL: Royal Challengers Bengaluru Women vs Delhi Capitals Women - Toss ",
     "closed": true
    }
   ],
@@ -1017,11 +1017,11 @@
     "closed": false
    },
    {
-    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
+    "t": "LEC 2027 Season Winner",
     "closed": false
    },
    {
-    "t": "LEC 2027 Season Winner",
+    "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    }
   ],
@@ -1558,9 +1558,9 @@
    ]
   }
  ],
- "events": 351,
- "markets": 1991,
- "markets_dropped_by_volume_floor": 3422,
+ "events": 350,
+ "markets": 1989,
+ "markets_dropped_by_volume_floor": 3420,
  "day_file": "data/2027/01/2027-01-02T11.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
