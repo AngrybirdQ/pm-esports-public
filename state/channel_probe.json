@@ -2,56 +2,56 @@
  {
   "name": "pinnacle_api",
   "ok": false,
-  "ms": 69,
+  "ms": 91,
   "err": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons"
  },
  {
   "name": "pinnacle_guest_odds",
   "ok": false,
-  "ms": 83,
+  "ms": 65,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
  },
  {
   "name": "pinnacle_guest_matchups",
   "ok": false,
-  "ms": 82,
+  "ms": 33,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
  },
  {
   "name": "theoddsapi",
   "ok": false,
-  "ms": 113,
+  "ms": 117,
   "err": "HTTPError: HTTP Error 401: Unauthorized"
  },
  {
   "name": "sofascore_esports",
   "ok": false,
-  "ms": 84,
+  "ms": 90,
   "err": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "name": "bet365_home",
   "ok": false,
-  "ms": 76,
+  "ms": 121,
   "err": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "name": "marathonbet",
   "ok": false,
-  "ms": 884,
+  "ms": 287,
   "err": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons"
  },
  {
   "name": "ggbench",
   "ok": false,
-  "ms": 351,
+  "ms": 479,
   "err": "HTTPError: HTTP Error 404: Not Found"
  },
  {
   "name": "polymarket_gamma",
   "ok": true,
   "code": 200,
-  "ms": 89,
+  "ms": 160,
   "head": "[{\"id\":\"2890\",\"ticker\":\"nba-will-the-mavericks-beat-the-grizzlies-by-more-than-5pt5-points-in-their-december-4-matchup\",\"slug\":\"nba-will-the-mavericks-beat-the-"
  },
  {
@@ -59,6 +59,6 @@
   "ok": true,
   "code": 200,
   "ms": 77,
-  "head": "{\"cursor\":\"CgwIx5zj2QYQsNel-wISMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNjRTQk1FTVZWVUxJVUtYV1UtN0xSTzVSS0FT\",\"markets\":[{\"allowed_leg_misses\":0,\"can_close_early\":true,\""
+  "head": "{\"cursor\":\"CgwIzKPj2QYQ0P7n8gISMktYTVZFQ1JPU1NDQVRFR09SWS1TMjAyNlI3QjZFRFBQWjJJTU00VEktVFFVNzVEQjVL\",\"markets\":[{\"allowed_leg_misses\":0,\"can_close_early\":true,\""
  }
 ]
