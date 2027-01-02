@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-02T08:20:53Z",
+ "ts": "2027-01-02T08:36:24Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -129,7 +129,7 @@
   {
    "url": "search:Counter-Strike",
    "ok": true,
-   "events_returned": 47,
+   "events_returned": 46,
    "err": null
   },
   {
@@ -165,7 +165,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 15,
+   "events_returned": 14,
    "err": null
   },
   {
@@ -477,15 +477,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: Chinggis Warriors vs Avengers (BO3) - Asian Champions ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: 5star vs The Huns Esports (BO3) - Asian Champions Leag",
     "closed": false
    },
    {
     "t": "Counter-Strike: BIG vs 1113 (BO3) - RES Showdown Europe Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: DENDELE CS vs FAKEDOI (BO3) - RES Showdown South Ameri",
     "closed": false
    }
   ],
@@ -597,10 +597,6 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: Chinggis Warriors vs Avengers (BO3) - Asian Champions ",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: 5star vs The Huns Esports (BO3) - Asian Champions Leag",
     "closed": false
    },
@@ -615,6 +611,10 @@
    {
     "t": "Will Caedrel reach Challenger before March 1, 2027?",
     "closed": false
+   },
+   {
+    "t": "BPL: Sylhet Strikers vs Chattogram Challengers (Game 1) - Most Sixes",
+    "closed": true
    }
   ],
   "search:PGL": [
@@ -737,12 +737,12 @@
     "closed": false
    },
    {
-    "t": "Women's T20 World Cup Qualifier: Papua New Guinea Women vs Bangladesh ",
-    "closed": true
-   },
-   {
     "t": "FIFA Women's World Cup 2027 Winner",
     "closed": false
+   },
+   {
+    "t": "Women's T20 World Cup Qualifier: Papua New Guinea Women vs Bangladesh ",
+    "closed": true
    },
    {
     "t": "Women's T20 World Cup Qualifier: Namibia Women vs USA Women - Most Six",
@@ -1558,9 +1558,9 @@
    ]
   }
  ],
- "events": 354,
- "markets": 1985,
- "markets_dropped_by_volume_floor": 3413,
+ "events": 352,
+ "markets": 1977,
+ "markets_dropped_by_volume_floor": 3414,
  "day_file": "data/2027/01/2027-01-02T08.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
