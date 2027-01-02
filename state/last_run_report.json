@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-02T12:35:53Z",
+ "ts": "2027-01-02T12:51:22Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -129,7 +129,7 @@
   {
    "url": "search:Counter-Strike",
    "ok": true,
-   "events_returned": 45,
+   "events_returned": 44,
    "err": null
   },
   {
@@ -165,7 +165,7 @@
   {
    "url": "search:ESL Challenger",
    "ok": true,
-   "events_returned": 13,
+   "events_returned": 12,
    "err": null
   },
   {
@@ -477,15 +477,15 @@
     "closed": true
    },
    {
-    "t": "Counter-Strike: TYLOO vs madlikewizards (BO3) - Asian Champions League",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: Inner Circle Esports vs Movistar KOI (BO3) - RES Showd",
     "closed": false
    },
    {
     "t": "Counter-Strike: BIG vs 1113 (BO3) - RES Showdown Europe Playoffs",
+    "closed": false
+   },
+   {
+    "t": "Counter-Strike: NEXVOID vs Morningstar (BO3) - Asian Champions League ",
     "closed": false
    }
   ],
@@ -597,10 +597,6 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: TYLOO vs madlikewizards (BO3) - Asian Champions League",
-    "closed": false
-   },
-   {
     "t": "Counter-Strike: NEXVOID vs Morningstar (BO3) - Asian Champions League ",
     "closed": false
    },
@@ -614,6 +610,10 @@
    },
    {
     "t": "WPL: Royal Challengers Bengaluru Women vs Delhi Capitals Women - Toss ",
+    "closed": true
+   },
+   {
+    "t": "WPL: Royal Challengers Bengaluru Women vs Delhi Capitals Women - Team ",
     "closed": true
    }
   ],
@@ -675,15 +675,15 @@
     "closed": false
    },
    {
-    "t": "Counter-Strike: TYLOO vs madlikewizards (BO3) - Asian Champions League",
-    "closed": false
-   },
-   {
     "t": "LCS 2027 Season Winner",
     "closed": false
    },
    {
     "t": "Honor of Kings: Geekay Esports vs S8UL Esports (BO7) - Honor of Kings ",
+    "closed": false
+   },
+   {
+    "t": "Worlds 2027: Winning Region",
     "closed": false
    }
   ],
@@ -1107,15 +1107,15 @@
     "closed": false
    },
    {
+    "t": "LEC Winter 2027: Winner",
+    "closed": false
+   },
+   {
     "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
    {
     "t": "HLTV Awards 2026: Team of the Year",
-    "closed": false
-   },
-   {
-    "t": "LEC Winter 2027: Winner",
     "closed": false
    }
   ],
@@ -1125,15 +1125,15 @@
     "closed": false
    },
    {
+    "t": "LEC Winter 2027: Winner",
+    "closed": false
+   },
+   {
     "t": "Which CS2 Teams Will Make a Roster Change Before IEM Kraków 2027?",
     "closed": false
    },
    {
     "t": "HLTV Awards 2026: Team of the Year",
-    "closed": false
-   },
-   {
-    "t": "LEC Winter 2027: Winner",
     "closed": false
    },
    {
@@ -1558,8 +1558,8 @@
    ]
   }
  ],
- "events": 351,
- "markets": 1986,
+ "events": 350,
+ "markets": 1983,
  "markets_dropped_by_volume_floor": 3419,
  "day_file": "data/2027/01/2027-01-02T12.jsonl",
  "retention_removed_files": 122,
