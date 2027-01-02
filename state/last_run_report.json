@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-02T18:01:13Z",
+ "ts": "2027-01-02T18:16:06Z",
  "sources": [
   {
    "url": "/tags?limit=500",
@@ -88,7 +88,7 @@
    "url": "tag_slug=the-international",
    "ok": false,
    "events_returned": 0,
-   "err": "HTTP 406: HTTP Error 406: Not Acceptable"
+   "err": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
   },
   {
    "url": "tag_slug=ti",
@@ -601,11 +601,11 @@
   ],
   "search:ESL Challenger": [
    {
-    "t": "Counter-Strike: Avengers vs 5star (BO3) - Asian Champions League Chall",
+    "t": "Counter-Strike: TYLOO vs Morningstar (BO3) - Asian Champions League Ch",
     "closed": false
    },
    {
-    "t": "Counter-Strike: TYLOO vs Morningstar (BO3) - Asian Champions League Ch",
+    "t": "Counter-Strike: Avengers vs 5star (BO3) - Asian Champions League Chall",
     "closed": false
    },
    {
@@ -1579,7 +1579,7 @@
  ],
  "events": 382,
  "markets": 1974,
- "markets_dropped_by_volume_floor": 3542,
+ "markets_dropped_by_volume_floor": 3541,
  "day_file": "data/2027/01/2027-01-02T18.jsonl",
  "retention_removed_files": 122,
  "status": "ok"
